@@ -1,84 +1,58 @@
-{% extends "_base.html" %}
-{% from "_kalkulacka.html" import kalkulacka %}
-{% block telo %}str-pod{% endblock %}
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, kalk_sekce, faq_sekce, souvisejici, cta, kroky_seznam with context %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
 {% block obsah %}
-<section class="pod-hero">
-  <div class="pod-hero-text">
-    <p class="nadtitul">{{ s.eyebrow }}</p>
-    <h1>{{ s.h1 }}</h1>
-    <p class="perex">{{ s.lead }}</p>
-    <div class="akce">
-      <a class="tl" href="#kalkulacka">Spočítat splátku <span aria-hidden="true">→</span></a>
-      <a class="tl tl-obrys" href="{{ url('kalkulacka') }}#poptavka">Prověřit možnosti</a>
-    </div>
-  </div>
-  <figure class="pod-hero-foto">{{ img(s.foto, s.foto_alt, sizes='(max-width: 820px) 100vw, 50vw', eager=true) }}</figure>
-</section>
-<div class="wrap">{% include "_trasa.html" %}</div>
 
-<section class="sekce" aria-labelledby="proc-h">
+{% call pod_hero(s.eyebrow, s.h1, s.lead, foto=None, em=s.em, drobky=[(s.eyebrow, None)], ikona=s.ikona, karta=s.foto, karta_alt=s.foto_alt, karta_stitek=s.stitek) %}
+  <a class="tl tl-fia tl-velke" href="#kalkulacka">Zjistit orientační splátku{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+
+{# PROČ + CO BUDETE POTŘEBOVAT #}
+<section class="sekce seg-sekce" aria-labelledby="proc-h">
   <div class="wrap">
-    <p class="vyrok">{{ s.uvod }}</p>
-    <div class="dva-seznamy">
-      <div>
-        <h2 id="proc-h" class="h3">Proč přes Lízingovku</h2>
-        <ul class="carky carky-velke">{% for t in s.proc %}<li>{{ t }}</li>{% endfor %}</ul>
-      </div>
-      <div>
-        <h2 class="h3">Co budete potřebovat</h2>
-        <ul class="carky carky-velke">{% for t in s.potreba %}<li>{{ t }}</li>{% endfor %}</ul>
-        <p class="drobne">Přesný seznam podkladů záleží na poskytovateli a konkrétní nabídce.</p>
-      </div>
+    <p class="seg-vyrok">{{ s.uvod }}</p>
+    <div class="seg-mrizka">
+      <article class="seg-karta">
+        <span class="ik-box ik-box-velky">{{ ik('stit') }}</span>
+        <h2 id="proc-h">Proč financování přes Lízingovku?</h2>
+        <ul class="seg-body">
+          {% for t in s.proc %}<li><span class="seg-ik">{{ ik(s.ikony_proc[loop.index0]) }}</span><span>{{ t }}</span></li>{% endfor %}
+        </ul>
+      </article>
+      <article class="seg-karta seg-karta-tmava">
+        <span class="ik-box ik-box-velky">{{ ik('dokument') }}</span>
+        <h2>Co budete potřebovat?</h2>
+        <ul class="seg-body">
+          {% for t in s.potreba %}<li><span class="seg-ik">{{ ik('check') }}</span><span>{{ t }}</span></li>{% endfor %}
+        </ul>
+        <p class="seg-pozn">{{ ik('info') }}Přesný seznam podkladů záleží na poskytovateli a konkrétní nabídce.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sekce sekce-pisek" aria-labelledby="kroky-h">
-  <div class="wrap">
-    <div class="hlava"><h2 id="kroky-h">Jak to proběhne</h2></div>
-    <ol class="zastavky zastavky-vodorovne">
-      {% for t, p in s.kroky %}<li><h3>{{ t }}</h3><p>{{ p }}</p></li>{% endfor %}
-    </ol>
+{# JAK ZÍSKÁTE NABÍDKU #}
+<section class="sekce jak-sekce" aria-labelledby="jak-h">
+  <div class="wrap jak-mrizka">
+    <div class="jak-bok">
+      <p class="eyebrow">Postup</p>
+      <h2 id="jak-h">Jak získáte nabídku</h2>
+      <a class="tl tl-fia" href="{{ url('kalkulacka#poptavka') }}">Ověřit financování{{ ik('sipka') }}</a>
+    </div>
+    {{ kroky_seznam(s.kroky, ['rozpocet', 'porovnat', 'klic']) }}
   </div>
 </section>
 
-<section class="sekce blok-fial" id="kalkulacka" aria-labelledby="kalk-h">
-  <div class="wrap">
-    <div class="hlava hlava-kalk">
-      <p class="nadtitul">Orientační kalkulačka</p>
-      <h2 id="kalk-h">Kolik čárek a&nbsp;po kolika korunách?</h2>
-      <p>Nastavte cenu auta, akontaci a dobu splácení. Výsledek je orientační základ, ne nabídka.</p>
-    </div>
-    {{ kalkulacka('kalk-' ~ s.slug) }}
-  </div>
-</section>
+{{ kalk_sekce(pref='k-' ~ s.slug) }}
 
-<section class="sekce" aria-labelledby="faq-h">
-  <div class="wrap faq-mrizka">
-    <div class="faq-hlava">
-      <h2 id="faq-h">{{ s.faq_h }}</h2>
-      <a class="tl-text tl-text-tmavy" href="{{ url('caste-otazky') }}">Všechny otázky <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="faq-seznam">
-      {% for q, a in s.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
-    </div>
-  </div>
-</section>
+{{ faq_sekce(s.faq_h, s.faq, odkazy=[('Všechny otázky a odpovědi', 'caste-otazky'), ('Auto na splátky', 'auto-na-splatky'), ('Leasing auta', 'leasing-na-auto'), ('Autoúvěr', 'autouver')]) }}
 
-<section class="sekce sekce-pisek pod-zaver" aria-labelledby="zaver-h">
-  <div class="wrap">
-    <nav class="souvisejici" aria-label="Související">
-      <p class="nadtitul">Související</p>
-      <ul>{% for t, h in s.souv %}<li><a href="{{ url(h) }}">{{ t }} <span aria-hidden="true">→</span></a></li>{% endfor %}</ul>
-    </nav>
-    <div class="cta-pruh">
-      <h2 id="zaver-h">{{ s.cta }}</h2>
-      <p>Pošlete nám základní údaje. Obvykle se ozveme do 30 minut během pracovní doby.</p>
-      <div class="akce">
-        <a class="tl" href="{{ url('kalkulacka') }}#poptavka">Poslat poptávku <span aria-hidden="true">→</span></a>
-        <a class="tl tl-obrys" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat {{ site.kontakt.telefon }}</a>
-      </div>
-    </div>
-  </div>
-</section>
+{{ souvisejici(s.souv, 'Přečtěte si v poradně') }}
+
+{% call cta(s.cta, 'Pošlete nám základní údaje. Obvykle se ozveme do 30 minut během pracovní doby.', gigi=s.cta_gigi, gigi_alt=s.cta_gigi_alt) %}
+  <a class="tl tl-lime tl-velke" href="{{ url('kalkulacka#poptavka') }}">Ověřit financování{{ ik('sipka') }}</a>
+  <a class="tl tl-bily tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
 {% endblock %}

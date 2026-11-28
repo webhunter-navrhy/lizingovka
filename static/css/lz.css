@@ -586,3 +586,20 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
   .pata-mrizka{grid-template-columns:1fr 1fr;gap:30px 18px}
   .pata-znacka,.pata-sloupec:last-child{grid-column:1/-1}
 }
+
+/* ===== SEGMENTY ===== */
+.seg-vyrok{font-size:clamp(26px,3.2vw,44px);line-height:1.18;letter-spacing:-.025em;font-weight:500;max-width:22ch;margin:0 0 clamp(40px,5vw,64px)}
+.seg-mrizka{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2vw,28px)}
+.seg-karta{background:var(--paper);border-radius:var(--r-xl);padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;gap:18px}
+.seg-karta h2{font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:6px 0 4px}
+.seg-body{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.seg-body li{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:var(--r-m);padding:16px 18px;font-size:16.5px;line-height:1.5}
+.seg-ik{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--soft2);color:var(--fia)}
+.seg-ik .ik{width:18px;height:18px}
+.seg-karta-tmava{background:var(--ink);color:#fff}
+.seg-karta-tmava .ik-box{background:rgba(196,244,50,.14);color:var(--lime)}
+.seg-karta-tmava .seg-body li{background:rgba(255,255,255,.06);color:#EDEDF2}
+.seg-karta-tmava .seg-ik{background:var(--lime);color:var(--ink)}
+.seg-pozn{display:flex;gap:10px;align-items:flex-start;margin:auto 0 0;padding-top:6px;font-size:14.5px;color:#B9B9C6}
+.seg-pozn .ik{flex:none;width:18px;height:18px;margin-top:2px;color:var(--lime)}
+@media (max-width:820px){.seg-mrizka{grid-template-columns:1fr}.seg-karta{border-radius:var(--r-l)}}

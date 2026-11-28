@@ -1,188 +1,218 @@
 {
- "zamestnanci": {
-  "slug": "leasing-pro-zamestnance",
-  "kratce": "Zaměstnanec",
-  "titulek": "Leasing auta pro zaměstnance | Lízingovka",
-  "popis": "Leasing auta pro zaměstnance. Porovnáme financování nového i ojetého auta podle vašeho příjmu a měsíčního rozpočtu.",
-  "eyebrow": "Leasing pro zaměstnance",
-  "h1": "Leasing auta pro zaměstnance. Jasně a bez chaosu.",
-  "lead": "Porovnáme možnosti financování nového i ojetého auta podle vašeho příjmu a měsíčního rozpočtu.",
-  "uvod": "Financování auta pro každodenní život. Srozumitelně a podle vašich možností.",
-  "foto": "ridicka.jpg",
-  "foto_alt": "Řidička za volantem při západu slunce",
-  "proc": [
-   "Možnosti pro klienty s pravidelným příjmem.",
-   "Financování nových i ojetých vozidel.",
-   "Porovnání nabídek podle vaší konkrétní situace."
-  ],
-  "potreba": [
-   "Doklad totožnosti.",
-   "Základní informace o pracovním poměru a příjmu.",
-   "Další podklady podle požadavků poskytovatele."
-  ],
-  "kroky": [
-   [
-    "Zadáte představu o autě",
-    "Cenu vozidla, akontaci a dobu splácení."
-   ],
-   [
-    "Porovnáme možnosti",
-    "Posoudíme možnosti podle vašeho příjmu a potřeb."
-   ],
-   [
-    "Vyberete si řešení",
-    "Společně projdeme podmínky dalšího postupu."
-   ]
-  ],
-  "faq_h": "Časté otázky zaměstnanců",
-  "faq": [
-   [
-    "Mohu žádat i ve zkušební době?",
-    "Žádat můžete, schválení však není automatické. Někteří poskytovatelé vyžadují ukončenou zkušební dobu nebo minimální délku pracovního poměru, jiní posuzují příjem, předchozí zaměstnání, akontaci a celkovou bonitu individuálně."
-   ],
-   [
-    "Dá se financovat ojeté auto?",
-    "Ano. Financovat lze i ojeté vozidlo, pokud splňuje podmínky konkrétního poskytovatele. Posuzuje se stáří při koupi i při doplacení, technický stav, původ, kupní cena a to, zda je prodejce akceptován."
-   ],
-   [
-    "Je akontace vždy povinná?",
-    "Ne. Některé bankovní i nebankovní produkty umožňují akontaci od 0 %, ale jen při schválení konkrétního klienta a vozidla. Nulová akontace neznamená nulové poplatky ani automatické schválení."
-   ]
-  ],
-  "souv": [
-   [
-    "Jak funguje leasing auta",
-    "leasing-na-auto"
-   ],
-   [
-    "Ojeté auto na leasing",
-    "auto-na-splatky#ojete"
-   ]
-  ],
-  "cta": "Máte vybrané auto? Pojďme najít vhodné financování."
- },
- "osvc": {
-  "slug": "leasing-pro-osvc",
-  "kratce": "OSVČ",
-  "titulek": "Leasing auta pro OSVČ a živnostníky | Lízingovka",
-  "popis": "Leasing auta pro OSVČ podle reality vašeho podnikání: příjmy, délka podnikání a plánovaná měsíční zátěž.",
-  "eyebrow": "Financování pro OSVČ a živnostníky",
-  "h1": "Leasing auta pro OSVČ. Podle reality vašeho podnikání.",
-  "lead": "Pomůžeme vám porovnat možnosti financování vozidla podle příjmů, délky podnikání a plánované měsíční zátěže.",
-  "uvod": "Řešení pro podnikatele, kteří potřebují auto do práce i k osobnímu využití.",
-  "foto": "predani-klicu.jpg",
-  "foto_alt": "Ruka podává klíček od auta",
-  "proc": [
-   "Individuální posouzení příjmů a délky podnikání.",
-   "Nová i ojetá vozidla k podnikání.",
-   "Pomoc s výběrem vhodného typu financování."
-  ],
-  "potreba": [
-   "IČO a identifikační údaje OSVČ.",
-   "Informace o příjmech nebo podnikání podle požadavků poskytovatele.",
-   "Doklad totožnosti a další podklady podle konkrétní nabídky."
-  ],
-  "kroky": [
-   [
-    "Řeknete nám svůj plán",
-    "Typ vozidla, přibližnou cenu a představu o splácení."
-   ],
-   [
-    "Prověříme možnosti",
-    "Porovnáme řešení podle vaší konkrétní situace."
-   ],
-   [
-    "Vyberete další postup",
-    "Přehledně vysvětlíme dostupné možnosti a podmínky."
-   ]
-  ],
-  "faq_h": "Nejčastější otázky",
-  "faq": [
-   [
-    "Mohu žádat i při krátké historii podnikání?",
-    "Žádat můžete, ale minimální historie podnikání se liší. Někteří poskytovatelé požadují uzavřené zdaňovací období nebo i dva roky podnikání, jiní posuzují obraty, akontaci, příjmy a další zajištění individuálně."
-   ],
-   [
-    "Je možné financování bez akontace?",
-    "Některé produkty umožňují akontaci od 0 %, její dostupnost však závisí na historii podnikání, příjmech, vozidle a schválení poskytovatelem. U kratšího podnikání nebo rizikovějšího profilu může být požadována vyšší vstupní splátka."
-   ],
-   [
-    "Jak se posuzují příjmy OSVČ?",
-    "Poskytovatel může vyžadovat daňové přiznání, potvrzení o jeho podání, výpisy z podnikatelského účtu, údaje o obratech nebo kombinaci těchto podkladů. Přesný způsob výpočtu příjmu a požadované období se mezi bankami a nebankovními společnostmi liší."
-   ]
-  ],
-  "souv": [
-   [
-    "Financování pro firmy a s.r.o.",
-    "financovani-auta-pro-firmy"
-   ],
-   [
-    "Podmínky financování bez akontace",
-    "caste-otazky#akontace"
-   ]
-  ],
-  "cta": "Vybrali jste vozidlo? Pojďme prověřit možnosti."
- },
- "firmy": {
-  "slug": "financovani-auta-pro-firmy",
-  "kratce": "Firma",
-  "titulek": "Financování auta pro firmy a s.r.o. | Lízingovka",
-  "popis": "Financování osobního nebo užitkového vozidla pro firmy a s.r.o. podle potřeb firmy a plánovaného cash flow.",
-  "eyebrow": "Financování pro firmy a s.r.o.",
-  "h1": "Financování auta pro firmy. Rozumně a přehledně.",
-  "lead": "Najdeme možnosti financování osobního nebo užitkového vozidla podle potřeb vaší firmy a plánovaného cash flow.",
-  "uvod": "Financování vozidla podle potřeb vaší společnosti a individuálního posouzení.",
-  "foto": "alej-louka.jpg",
-  "foto_alt": "Silnice lemovaná stromy mezi loukami",
-  "proc": [
-   "Řešení pro s.r.o. a další podnikatelské subjekty.",
-   "Osobní i užitková vozidla podle potřeb firmy.",
-   "Porovnání financování s ohledem na firemní rozpočet."
-  ],
-  "potreba": [
-   "IČO a identifikační údaje společnosti.",
-   "Údaje o jednateli nebo oprávněné osobě.",
-   "Finanční podklady podle požadavků konkrétního poskytovatele."
-  ],
-  "kroky": [
-   [
-    "Řeknete nám svůj plán",
-    "Typ vozidla, přibližnou cenu a představu o splácení."
-   ],
-   [
-    "Prověříme možnosti",
-    "Porovnáme řešení podle vaší konkrétní situace."
-   ],
-   [
-    "Vyberete další postup",
-    "Přehledně vysvětlíme dostupné možnosti a podmínky."
-   ]
-  ],
-  "faq_h": "Nejčastější otázky",
-  "faq": [
-   [
-    "Může žádat i nová společnost?",
-    "Žádat může i nová společnost, ale schválení není automatické. Posuzuje se délka podnikání, účetní výsledky, obrat, osoba jednatele, akontace a vozidlo. Někteří poskytovatelé vyžadují uzavřené účetní období nebo dodatečné zajištění."
-   ],
-   [
-    "Jak funguje DPH a účtování?",
-    "Odpočet DPH, účtování a daňová uznatelnost závisejí na typu smlouvy, postavení firmy jako plátce DPH, způsobu využití vozidla a aktuálních daňových pravidlech. Leasing není automaticky daňově výhodnější; konkrétní případ ověřte s účetním."
-   ],
-   [
-    "Je možné financovat více vozidel?",
-    "Ano, firmy mohou žádat i o financování více vozidel. Poskytovatel však posuzuje celkovou zadluženost, příjmy, účetní výsledky, cash flow a limity financování. Každé vozidlo nebo rámec podléhá samostatnému schválení."
-   ]
-  ],
-  "souv": [
-   [
-    "Financování pro OSVČ",
-    "leasing-pro-osvc"
-   ],
-   [
-    "Leasing, nebo úvěr na auto",
-    "autouver#porovnani"
-   ]
-  ],
-  "cta": "Vybrali jste vozidlo? Pojďme prověřit možnosti."
- }
+  "zamestnanci": {
+    "slug": "leasing-pro-zamestnance",
+    "kratce": "Zaměstnanec",
+    "titulek": "Leasing auta pro zaměstnance | Lízingovka",
+    "popis": "Leasing auta pro zaměstnance. Porovnáme financování nového i ojetého auta podle vašeho příjmu a měsíčního rozpočtu.",
+    "eyebrow": "Leasing pro zaměstnance",
+    "h1": "Leasing auta pro zaměstnance. Jasně a bez chaosu.",
+    "lead": "Porovnáme možnosti financování nového i ojetého auta podle vašeho příjmu a měsíčního rozpočtu.",
+    "uvod": "Financování auta pro každodenní život. Srozumitelně a podle vašich možností.",
+    "foto": "ridicka.jpg",
+    "foto_alt": "Řidička za volantem při západu slunce",
+    "proc": [
+      "Možnosti pro klienty s pravidelným příjmem.",
+      "Financování nových i ojetých vozidel.",
+      "Porovnání nabídek podle vaší konkrétní situace."
+    ],
+    "potreba": [
+      "Doklad totožnosti.",
+      "Základní informace o pracovním poměru a příjmu.",
+      "Další podklady podle požadavků poskytovatele."
+    ],
+    "kroky": [
+      [
+        "Zadáte představu o autě",
+        "Cenu vozidla, akontaci a dobu splácení."
+      ],
+      [
+        "Porovnáme možnosti",
+        "Posoudíme možnosti podle vašeho příjmu a potřeb."
+      ],
+      [
+        "Vyberete si řešení",
+        "Společně projdeme podmínky dalšího postupu."
+      ]
+    ],
+    "faq_h": "Časté otázky zaměstnanců",
+    "faq": [
+      [
+        "Mohu žádat i ve zkušební době?",
+        "Žádat můžete, schválení však není automatické. Někteří poskytovatelé vyžadují ukončenou zkušební dobu nebo minimální délku pracovního poměru, jiní posuzují příjem, předchozí zaměstnání, akontaci a celkovou bonitu individuálně."
+      ],
+      [
+        "Dá se financovat ojeté auto?",
+        "Ano. Financovat lze i ojeté vozidlo, pokud splňuje podmínky konkrétního poskytovatele. Posuzuje se stáří při koupi i při doplacení, technický stav, původ, kupní cena a to, zda je prodejce akceptován."
+      ],
+      [
+        "Je akontace vždy povinná?",
+        "Ne. Některé bankovní i nebankovní produkty umožňují akontaci od 0 %, ale jen při schválení konkrétního klienta a vozidla. Nulová akontace neznamená nulové poplatky ani automatické schválení."
+      ]
+    ],
+    "souv": [
+      [
+        "Jak funguje leasing auta",
+        "blog/leasing-auta-jak-funguje-a-jak-vybrat"
+      ],
+      [
+        "Ojeté auto na leasing",
+        "blog/ojete-auto-na-leasing-podminky"
+      ]
+    ],
+    "cta": "Máte vybrané auto? Pojďme najít vhodné financování.",
+    "em": "Jasně a bez chaosu.",
+    "ikona": "uzivatel",
+    "stitek": "Nová i ojetá auta",
+    "cta_gigi": "gigi-hero.png",
+    "cta_gigi_alt": "GIGI s telefonem v ruce",
+    "ikony_proc": [
+      "check",
+      "auto",
+      "porovnat"
+    ]
+  },
+  "osvc": {
+    "slug": "leasing-pro-osvc",
+    "kratce": "OSVČ",
+    "titulek": "Leasing auta pro OSVČ a živnostníky | Lízingovka",
+    "popis": "Leasing auta pro OSVČ podle reality vašeho podnikání: příjmy, délka podnikání a plánovaná měsíční zátěž.",
+    "eyebrow": "Financování pro OSVČ a živnostníky",
+    "h1": "Leasing auta pro OSVČ. Podle reality vašeho podnikání.",
+    "lead": "Pomůžeme vám porovnat možnosti financování vozidla podle příjmů, délky podnikání a plánované měsíční zátěže.",
+    "uvod": "Řešení pro podnikatele, kteří potřebují auto do práce i k osobnímu využití.",
+    "foto": "predani-klicu.jpg",
+    "foto_alt": "Ruka podává klíček od auta",
+    "proc": [
+      "Individuální posouzení příjmů a délky podnikání.",
+      "Nová i ojetá vozidla k podnikání.",
+      "Pomoc s výběrem vhodného typu financování."
+    ],
+    "potreba": [
+      "IČO a identifikační údaje OSVČ.",
+      "Informace o příjmech nebo podnikání podle požadavků poskytovatele.",
+      "Doklad totožnosti a další podklady podle konkrétní nabídky."
+    ],
+    "kroky": [
+      [
+        "Řeknete nám svůj plán",
+        "Typ vozidla, přibližnou cenu a představu o splácení."
+      ],
+      [
+        "Prověříme možnosti",
+        "Porovnáme řešení podle vaší konkrétní situace."
+      ],
+      [
+        "Vyberete další postup",
+        "Přehledně vysvětlíme dostupné možnosti a podmínky."
+      ]
+    ],
+    "faq_h": "Nejčastější otázky",
+    "faq": [
+      [
+        "Mohu žádat i při krátké historii podnikání?",
+        "Žádat můžete, ale minimální historie podnikání se liší. Někteří poskytovatelé požadují uzavřené zdaňovací období nebo i dva roky podnikání, jiní posuzují obraty, akontaci, příjmy a další zajištění individuálně."
+      ],
+      [
+        "Je možné financování bez akontace?",
+        "Některé produkty umožňují akontaci od 0 %, její dostupnost však závisí na historii podnikání, příjmech, vozidle a schválení poskytovatelem. U kratšího podnikání nebo rizikovějšího profilu může být požadována vyšší vstupní splátka."
+      ],
+      [
+        "Jak se posuzují příjmy OSVČ?",
+        "Poskytovatel může vyžadovat daňové přiznání, potvrzení o jeho podání, výpisy z podnikatelského účtu, údaje o obratech nebo kombinaci těchto podkladů. Přesný způsob výpočtu příjmu a požadované období se mezi bankami a nebankovními společnostmi liší."
+      ]
+    ],
+    "souv": [
+      [
+        "Leasing pro OSVČ a firmy",
+        "blog/leasing-pro-osvc-a-firmy"
+      ],
+      [
+        "Podmínky leasingu bez akontace",
+        "blog/leasing-bez-akontace-podminky"
+      ]
+    ],
+    "cta": "Vybrali jste vozidlo? Pojďme prověřit možnosti.",
+    "em": "Podle reality vašeho podnikání.",
+    "ikona": "kufr",
+    "stitek": "Nová i ojetá vozidla k podnikání",
+    "cta_gigi": "gigi-tablet.png",
+    "cta_gigi_alt": "GIGI s tabletem",
+    "ikony_proc": [
+      "uzivatel",
+      "auto",
+      "porovnat"
+    ]
+  },
+  "firmy": {
+    "slug": "financovani-auta-pro-firmy",
+    "kratce": "Firma",
+    "titulek": "Financování auta pro firmy a s.r.o. | Lízingovka",
+    "popis": "Financování osobního nebo užitkového vozidla pro firmy a s.r.o. podle potřeb firmy a plánovaného cash flow.",
+    "eyebrow": "Financování pro firmy a s.r.o.",
+    "h1": "Financování auta pro firmy. Rozumně a přehledně.",
+    "lead": "Najdeme možnosti financování osobního nebo užitkového vozidla podle potřeb vaší firmy a plánovaného cash flow.",
+    "uvod": "Financování vozidla podle potřeb vaší společnosti a individuálního posouzení.",
+    "foto": "alej-louka.jpg",
+    "foto_alt": "Silnice lemovaná stromy mezi loukami",
+    "proc": [
+      "Řešení pro s.r.o. a další podnikatelské subjekty.",
+      "Osobní i užitková vozidla podle potřeb firmy.",
+      "Porovnání financování s ohledem na firemní rozpočet."
+    ],
+    "potreba": [
+      "IČO a identifikační údaje společnosti.",
+      "Údaje o jednateli nebo oprávněné osobě.",
+      "Finanční podklady podle požadavků konkrétního poskytovatele."
+    ],
+    "kroky": [
+      [
+        "Řeknete nám svůj plán",
+        "Typ vozidla, přibližnou cenu a představu o splácení."
+      ],
+      [
+        "Prověříme možnosti",
+        "Porovnáme řešení podle vaší konkrétní situace."
+      ],
+      [
+        "Vyberete další postup",
+        "Přehledně vysvětlíme dostupné možnosti a podmínky."
+      ]
+    ],
+    "faq_h": "Nejčastější otázky",
+    "faq": [
+      [
+        "Může žádat i nová společnost?",
+        "Žádat může i nová společnost, ale schválení není automatické. Posuzuje se délka podnikání, účetní výsledky, obrat, osoba jednatele, akontace a vozidlo. Někteří poskytovatelé vyžadují uzavřené účetní období nebo dodatečné zajištění."
+      ],
+      [
+        "Jak funguje DPH a účtování?",
+        "Odpočet DPH, účtování a daňová uznatelnost závisejí na typu smlouvy, postavení firmy jako plátce DPH, způsobu využití vozidla a aktuálních daňových pravidlech. Leasing není automaticky daňově výhodnější; konkrétní případ ověřte s účetním."
+      ],
+      [
+        "Je možné financovat více vozidel?",
+        "Ano, firmy mohou žádat i o financování více vozidel. Poskytovatel však posuzuje celkovou zadluženost, příjmy, účetní výsledky, cash flow a limity financování. Každé vozidlo nebo rámec podléhá samostatnému schválení."
+      ]
+    ],
+    "souv": [
+      [
+        "Financování auta pro podnikatele",
+        "blog/leasing-pro-osvc-a-firmy"
+      ],
+      [
+        "Leasing, nebo úvěr na auto",
+        "blog/leasing-nebo-uver-na-auto-porovnani"
+      ]
+    ],
+    "cta": "Vybrali jste vozidlo? Pojďme prověřit možnosti.",
+    "em": "Rozumně a přehledně.",
+    "ikona": "budova",
+    "stitek": "Osobní i užitková vozidla",
+    "cta_gigi": "gigi-poradce.png",
+    "cta_gigi_alt": "GIGI se složkou s nabídkou",
+    "ikony_proc": [
+      "budova",
+      "auto",
+      "rozpocet"
+    ]
+  }
 }
