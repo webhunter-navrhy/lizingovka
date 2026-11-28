@@ -43,14 +43,15 @@
     <nav class="nav" aria-label="Hlavní">
       {% for n in site.nav %}<a href="{{ url(n.href) }}">{{ n.text }}</a>{% endfor %}
     </nav>
-    <a class="tl tl-lime tl-hlava" href="{{ url('') }}#kalkulacka">{{ ik('kalkulacka') }}Kalkulačka</a>
+    <a class="tl tl-lime tl-hlava" href="{{ url('kalkulacka') }}">{{ ik('kalkulacka') }}Kalkulačka</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="mobilmenu" aria-label="Menu">{{ ik('menu', 'ik ik-otevrit') }}{{ ik('zavrit', 'ik ik-zavrit') }}</button>
   </div>
   <div class="mobilmenu" id="mobilmenu" hidden>
     <nav aria-label="Menu">
       {% for n in site.nav %}<a href="{{ url(n.href) }}">{{ n.text }}{{ ik('sipka') }}</a>{% endfor %}
+      <a href="{{ url('kontakt') }}">Kontakt{{ ik('sipka') }}</a>
     </nav>
-    <a class="tl tl-lime" href="{{ url('') }}#kalkulacka">{{ ik('kalkulacka') }}Spočítat splátku</a>
+    <a class="tl tl-lime" href="{{ url('kalkulacka') }}">{{ ik('kalkulacka') }}Spočítat splátku</a>
     <p class="mobilmenu-kontakt"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ ik('telefon') }}{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ ik('mail') }}{{ site.kontakt.email }}</a></p>
   </div>
 </header>
@@ -65,7 +66,7 @@
       <div class="pata-znacka">
         <img src="{{ asset('logo-light.svg') }}" alt="{{ site.nazev }}" width="278" height="44" loading="lazy">
         <p>Financování auta přehledně. Porovnáme možnosti leasingu a autoúvěru pro zaměstnance, OSVČ i firmy.</p>
-        <a class="tl tl-lime" href="{{ url('') }}#kalkulacka">Spočítat splátku{{ ik('sipka') }}</a>
+        <a class="tl tl-lime" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
       </div>
       <nav class="pata-sloupec" aria-label="Financování">
         <p class="pata-nadpis">Financování</p>
@@ -80,7 +81,14 @@
         <a href="{{ url('leasing-pro-zamestnance') }}">Pro zaměstnance</a>
         <a href="{{ url('leasing-pro-osvc') }}">Pro OSVČ</a>
         <a href="{{ url('financovani-auta-pro-firmy') }}">Pro firmy</a>
+        <a href="{{ url('pro-maklere') }}">Pro makléře</a>
+      </nav>
+      <nav class="pata-sloupec" aria-label="Pomoc">
+        <p class="pata-nadpis">Pomoc</p>
         <a href="{{ url('caste-otazky') }}">Časté otázky</a>
+        <a href="{{ url('blog') }}">Poradna Lízingovky</a>
+        <a href="{{ url('kontakt') }}">Kontakt</a>
+        <a href="{{ url('doplnenie-dokladov') }}">Doplnění dokladů</a>
       </nav>
       <div class="pata-sloupec">
         <p class="pata-nadpis">Kontakt</p>

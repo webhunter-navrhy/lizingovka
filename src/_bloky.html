@@ -1,0 +1,202 @@
+{# Sdílené bloky podstránek – vše ve stylu homepage. Import: {% from "_bloky.html" import … with context %} #}
+{% from "_ikony.html" import ik %}
+
+{# Nadpis s limetkovým zvýrazněním: em = část, která se zvýrazní; jinak se dělí na první „. “ #}
+{% macro nadpis(text, em=None) -%}
+{%- if em and em in text -%}
+{%- set i = text.find(em) -%}{{ text[:i] }}<em>{{ em }}</em>{{ text[i + em|length:] }}
+{%- elif '. ' in text -%}
+{%- set c = text.split('. ', 1) -%}{{ c[0] }}. <em>{{ c[1] }}</em>
+{%- else -%}{{ text }}{%- endif -%}
+{%- endmacro %}
+
+{# HERO podstránky: fotka pod fialovým závojem, text vlevo, GIGI vpravo, drobečky nad nadpisem #}
+{% macro pod_hero(eyebrow, h1, lead=None, foto='hero-noc.png', foto_alt='', gigi=None, gigi_alt='', em=None, drobky=[], ikona='auto', bublina=None, odznaky=[], foto_pos=None, varianta='', pozn=None, karta=None, karta_alt='', karta_stitek=None) -%}
+<section class="hero-obal" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero hero-pod{% if not gigi and not karta %} hero-bez-gigi{% endif %}{% if karta %} hero-s-kartou{% endif %}{% if varianta %} {{ varianta }}{% endif %}">
+      {% if foto %}<div class="hero-foto"{% if foto_pos %} style="--fp:{{ foto_pos }}"{% endif %}>
+        {{ img(foto, foto_alt, sizes='(max-width: 820px) 100vw, 1360px', eager=true) }}
+      </div>{% endif %}
+      <div class="hero-zare" aria-hidden="true"></div>
+      <div class="hero-text">
+        <nav class="drobky" aria-label="Drobečková navigace">
+          <a href="{{ url('') }}">Úvod</a>
+          {%- for t, h in drobky %}<span aria-hidden="true">/</span>{% if h %}<a href="{{ url(h) }}">{{ t }}</a>{% else %}<span aria-current="page">{{ t }}</span>{% endif %}{% endfor %}
+        </nav>
+        <p class="cip">{{ ik(ikona) }}{{ eyebrow }}</p>
+        <h1 id="hero-h">{{ nadpis(h1, em) }}</h1>
+        {% if lead %}<p class="hero-lead">{{ lead }}</p>{% endif %}
+        {% if caller is defined %}<div class="hero-akce">{{ caller() }}</div>{% endif %}
+        {% if pozn %}<p class="hero-pozn">{{ ik('info') }}{{ pozn }}</p>{% endif %}
+        {% if odznaky %}<ul class="odznaky">{% for o in odznaky %}<li>{{ ik('check') }}{{ o }}</li>{% endfor %}</ul>{% endif %}
+      </div>
+      {% if gigi %}
+      <figure class="hero-gigi">
+        <span class="hero-gigi-zare" aria-hidden="true"></span>
+        {{ img(gigi, gigi_alt, sizes='(max-width: 820px) 60vw, 440px') }}
+        {% if bublina %}<figcaption class="gigi-bublina"><strong>{{ bublina[0] }}</strong> {{ bublina[1] }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+      {% if karta %}
+      <figure class="hero-karta">
+        {{ img(karta, karta_alt, sizes='(max-width: 820px) 92vw, 560px', eager=true) }}
+        {% if karta_stitek %}<figcaption>{{ ik('check') }}{{ karta_stitek }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{%- endmacro %}
+
+{# Pás 4 (nebo 3) „čipů“ pod hero: položky [nadpis, popis], ikony zvlášť #}
+{% macro pruh(polozky, ikony, popisek='V kostce') -%}
+<div class="wrap">
+  <ul class="fakta fakta-{{ polozky|length }} fakta-text" aria-label="{{ popisek }}">
+    {% for t, s in polozky %}<li><span class="fakta-ik">{{ ik(ikony[loop.index0 % ikony|length]) }}</span><strong>{{ t }}</strong><span>{{ s }}</span></li>{% endfor %}
+  </ul>
+</div>
+{%- endmacro %}
+
+{# Kalkulačka – formulář (stejný jako na homepage), id předpona kvůli více instancím #}
+{% macro kalk_form(pref='k', cena=450000, ak=10, doba=60, akmax=50, odkaz=None, url_param=False) -%}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% set fin = cena - cena * ak // 100 %}
+<form class="kalk" data-kalk{% if url_param %} data-z-url{% endif %} onsubmit="return false" aria-label="Kalkulačka splátky">
+  <div class="kalk-pole">
+    <div class="pole">
+      <div class="pole-hlava"><label for="{{ pref }}-cena">Cena vozidla s DPH</label><span class="pole-hodnota"><input id="{{ pref }}-cena-v" data-cislo="cena" inputmode="numeric" value="{{ '{:,}'.format(cena)|replace(',', ' ') }}" aria-label="Cena vozidla v korunách"><span>Kč</span></span></div>
+      <input type="range" id="{{ pref }}-cena" data-posuvnik="cena" min="100000" max="3000000" step="10000" value="{{ cena }}">
+      <div class="pole-meze"><span>100 tis.</span><span>3 mil. Kč</span></div>
+    </div>
+    <div class="pole">
+      <div class="pole-hlava"><label for="{{ pref }}-ako">Akontace</label><span class="pole-hodnota"><output data-vystup="akontace">{{ ak }}</output><span>%</span></span></div>
+      <input type="range" id="{{ pref }}-ako" data-posuvnik="akontace" min="0" max="{{ akmax }}" step="5" value="{{ ak }}">
+      <div class="pole-meze"><span>0&nbsp;%</span><span>{{ akmax }}&nbsp;%</span></div>
+    </div>
+    <div class="pole">
+      <div class="pole-hlava"><label for="{{ pref }}-doba">Doba splácení</label><span class="pole-hodnota"><output data-vystup="doba">{{ doba }}</output><span>měsíců</span></span></div>
+      <input type="range" id="{{ pref }}-doba" data-posuvnik="doba" min="12" max="96" step="12" value="{{ doba }}">
+      <div class="pole-meze"><span>12 měsíců</span><span>96 měsíců</span></div>
+    </div>
+  </div>
+
+  <div class="kalk-vysledek" aria-live="polite">
+    <p class="kv-stitek">Orientační měsíční základ</p>
+    <p class="kv-castka"><strong data-vysledek="splatka">{{ '{:,}'.format((fin / doba)|round|int)|replace(',', ' ') }}</strong> <span>Kč<br>měsíčně</span></p>
+    <div class="kv-pomer" aria-hidden="true"><span data-pomer></span></div>
+    <dl class="kv-radky">
+      <div><dt><i class="tecka tecka-lime"></i>Akontace</dt><dd data-vysledek="akontace">{{ '{:,}'.format(cena * ak // 100)|replace(',', ' ') }} Kč</dd></div>
+      <div><dt><i class="tecka tecka-fia"></i>Financovaná částka</dt><dd data-vysledek="financovano">{{ '{:,}'.format(fin)|replace(',', ' ') }} Kč</dd></div>
+    </dl>
+    <p class="kv-disclaimer">{{ ik('info') }}<span>Výpočet představuje financovanou částku rozdělenou na počet měsíců. Nezahrnuje úroky, poplatky ani pojištění; skutečnou splátku určí konkrétní poskytovatel.</span></p>
+    <div class="kv-akce">
+      {% if caller is defined %}{{ caller() }}{% else %}
+      <a class="tl tl-lime" href="{{ odkaz or url('kalkulacka#poptavka') }}" data-predat>Chci přesnou nabídku{{ ik('sipka') }}</a>
+      <a class="tl tl-obrys-svetly" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat</a>
+      {% endif %}
+    </div>
+  </div>
+</form>
+{%- endmacro %}
+
+{# Sekce s kalkulačkou: úvod vlevo, formulář vpravo #}
+{% macro kalk_sekce(eyebrow='Orientační kalkulačka', h='Spočítejte si orientační splátku', sub='Nastavte cenu auta, akontaci a dobu splácení. Výsledek je orientační základ, ne nabídka.', pref='k', cena=450000, ak=10, doba=60, id='kalkulacka') -%}
+<section class="sekce kalk-sekce" id="{{ id }}" aria-labelledby="{{ id }}-h">
+  <div class="wrap kalk-mrizka">
+    <div class="kalk-uvod">
+      <p class="eyebrow">{{ eyebrow }}</p>
+      <h2 id="{{ id }}-h">{{ h }}</h2>
+      <p class="sub">{{ sub }}</p>
+      <ol class="kalk-kroky">
+        <li><span>1</span>Nastavíte parametry</li>
+        <li><span>2</span>Podíváte se na splátku</li>
+        <li><span>3</span>Požádáte o nabídku</li>
+      </ol>
+      <p class="kalk-pozn">{{ ik('blesk') }}Splátku si spočítáte hned, bez registrace.</p>
+    </div>
+    {{ kalk_form(pref, cena, ak, doba) }}
+  </div>
+</section>
+{%- endmacro %}
+
+{# Seznam otázek (details) – položky [otázka, odpověď]; html=True pustí odkazy v odpovědích #}
+{% macro faq_seznam(polozky, otevrit=True, html=False, start=1) -%}
+<div class="faq">
+  {% for q, a in polozky %}
+  <details{% if otevrit and loop.first %} open{% endif %}>
+    <summary><span class="faq-c">{{ '%02d'|format(loop.index0 + start) }}</span><span class="faq-o">{{ q }}</span><span class="faq-plus">{{ ik('plus') }}</span></summary>
+    <div class="faq-odp"><p>{% if html %}{{ a|safe }}{% else %}{{ a }}{% endif %}</p></div>
+  </details>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{# FAQ sekce: bok s nadpisem a odkazy, vpravo otázky #}
+{% macro faq_sekce(h, polozky, eyebrow='Otázky a odpovědi', odkazy=[('Další otázky a odpovědi', 'caste-otazky')], html=False, trida='') -%}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+<section class="sekce faq-sekce{% if trida %} {{ trida }}{% endif %}" aria-labelledby="faq-h">
+  <div class="wrap faq-mrizka">
+    <div class="faq-bok">
+      <p class="eyebrow">{{ eyebrow }}</p>
+      <h2 id="faq-h">{{ h }}</h2>
+      {% if odkazy %}<nav class="faq-odkazy" aria-label="Další otázky">
+        {% for t, h2 in odkazy %}<a href="{{ url(h2) }}">{{ t }}{{ ik('sipka') }}</a>{% endfor %}
+      </nav>{% endif %}
+      <a class="faq-kontakt" href="tel:{{ tel }}">
+        <span class="ik-box">{{ ik('telefon') }}</span>
+        <span><small>Nenašli jste odpověď?</small><strong>{{ site.kontakt.telefon }}</strong></span>
+      </a>
+    </div>
+    {{ faq_seznam(polozky, html=html) }}
+  </div>
+</section>
+{%- endmacro %}
+
+{# Související odkazy jako řada karet #}
+{% macro souvisejici(polozky, h='Související') -%}
+<section class="sekce souv-sekce" aria-labelledby="souv-h">
+  <div class="wrap">
+    <div class="souv-hlava"><p class="eyebrow">Mohlo by vás zajímat</p><h2 id="souv-h">{{ h }}</h2></div>
+    <ul class="souv souv-{{ polozky|length }}">
+      {% for t, h2 in polozky %}<li><a href="{{ url(h2) }}"><span class="souv-c">{{ '%02d'|format(loop.index) }}</span><strong>{{ t }}</strong><span class="souv-sipka">{{ ik('sipka-sikmo') }}</span></a></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{%- endmacro %}
+
+{# Závěrečná výzva – fialový pás s GIGI; tlačítka přes caller #}
+{% macro cta(h, p, eyebrow='Vaše další auto začíná tady', em=None, gigi='gigi-poradce.png', gigi_alt='GIGI se složkou s nabídkou', wa=True) -%}
+<section class="cta-obal" aria-labelledby="cta-h">
+  <div class="wrap">
+    <div class="cta">
+      <div class="cta-text">
+        <p class="eyebrow eyebrow-svetly">{{ eyebrow }}</p>
+        <h2 id="cta-h">{{ nadpis(h, em) }}</h2>
+        {% if p %}<p>{{ p }}</p>{% endif %}
+        <div class="cta-akce">{{ caller() }}</div>
+      </div>
+      <figure class="cta-gigi">{{ img(gigi, gigi_alt, sizes='(max-width: 820px) 60vw, 440px') }}</figure>
+    </div>
+    {% if wa %}{{ wa_pruh() }}{% endif %}
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro wa_pruh() -%}
+<div class="wa">
+  <span class="wa-ik">{{ ik('whatsapp') }}</span>
+  <div class="wa-text">
+    <h2>Raději píšete? Jsme na WhatsAppu.</h2>
+    <p>Pošlete nám dotaz nebo odkaz na vybrané auto. Najdete nás na čísle {{ site.whatsapp.cislo }}.</p>
+  </div>
+  <a class="tl tl-wa" href="{{ site.whatsapp.url }}" rel="noopener">{{ ik('oblacek') }}Napsat přes WhatsApp</a>
+</div>
+{%- endmacro %}
+
+{# Kroky ve stylu homepage (bílé karty s čísly); polozky [nadpis, text] #}
+{% macro kroky_seznam(polozky, ikony=['rozpocet', 'porovnat', 'klic']) -%}
+<ol class="kroky">
+  {% for t, s in polozky %}<li><span class="krok-c">{{ '%02d'|format(loop.index) }}</span><div><h3>{{ t }}</h3><p>{{ s }}</p></div><span class="krok-ik">{{ ik(ikony[loop.index0 % ikony|length]) }}</span></li>{% endfor %}
+</ol>
+{%- endmacro %}

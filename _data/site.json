@@ -46,16 +46,20 @@
       "href": "autouver"
     },
     {
-      "text": "Pojištění",
-      "href": "pojisteni-auta"
-    },
-    {
       "text": "FAQ",
       "href": "caste-otazky"
     },
     {
-      "text": "Kontakt",
-      "href": "kontakt"
+      "text": "Pojištění",
+      "href": "pojisteni-auta"
+    },
+    {
+      "text": "Pro makléře",
+      "href": "pro-maklere"
+    },
+    {
+      "text": "Blog",
+      "href": "blog"
     }
   ],
   "trasa": [
