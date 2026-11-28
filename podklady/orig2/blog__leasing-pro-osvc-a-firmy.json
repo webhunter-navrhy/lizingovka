@@ -1,0 +1,293 @@
+[
+{
+"t": "H1",
+"x": "Leasing pro OSVČ a firmy: podmínky, doklady a náklady"
+},
+{
+"t": "P",
+"x": "Podnikatelské financování auta je třeba hodnotit podle cash flow, dokladů a skutečných nákladů. Nikoli pouze podle výše splátky."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 11. 10. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "OSVČ a s.r.o. žádají o leasing auta odlišně: u OSVČ se posuzuje fyzická osoba a její podnikatelské příjmy, u s.r.o. samostatná právnická osoba, její ekonomické výsledky a osoby oprávněné jednat. Ještě před žádostí si proto ujasněte, kdo bude smluvní stranou, a připravte doklady pro svou větev. Podmínky vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "H2",
+"x": "Nejprve se rozhodněte: OSVČ, nebo s.r.o."
+},
+{
+"t": "P",
+"x": "Stejné auto může být financováno na OSVČ i na společnost, ale výsledek posouzení, doklady i smluvní postavení se liší. Vyberte větev, která odpovídá tomu, kdo bude auto používat a z čeho se bude splácet."
+},
+{
+"t": "H3",
+"x": "Větev 1: OSVČ"
+},
+{
+"t": "LI",
+"x": "Kdo žádá: fyzická osoba – podnikatel s IČO.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Co se posuzuje: daňové přiznání, příjmy a výdaje, pohyb na účtu, délka podnikání, osobní závazky.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Na co si dát pozor: obrat není volný příjem; u paušálních výdajů se základ daně může lišit od hotovosti.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Kam dál: leasing auta pro OSVČ.",
+"p": "UL",
+"a": [
+[
+"leasing auta pro OSVČ",
+"/leasing-pro-osvc"
+]
+]
+},
+{
+"t": "H3",
+"x": "Větev 2: Společnost s ručením omezeným (s.r.o.)"
+},
+{
+"t": "LI",
+"x": "Kdo žádá: společnost zastoupená jednatelem podle způsobu jednání.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Co se posuzuje: účetní závěrka, průběžné výsledky, cash flow, závazky firmy, případně ručení jednatele.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Na co si dát pozor: příjem jednatele není příjmem firmy; u nové s.r.o. chybí uzavřená období.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Kam dál: financování auta pro firmy a s.r.o..",
+"p": "UL",
+"a": [
+[
+"financování auta pro firmy a s.r.o.",
+"/financovani-auta-pro-firmy"
+]
+]
+},
+{
+"t": "H2",
+"x": "Doklady, které si připravit"
+},
+{
+"t": "P",
+"x": "Základem bývají identifikační údaje, doklady jednatele nebo OSVČ, údaje o podnikání a informace o vozidle. Podle poskytovatele mohou být potřebné výpisy, daňové přiznání, účetní výkazy nebo jiné ekonomické podklady. Připravte si také prodejní cenu, VIN a plánovanou akontaci. Pokud má společnost více jednatelů nebo specifický způsob podepisování, ověřte si předem, kdo musí smlouvu podepsat."
+},
+{
+"t": "P",
+"x": "Ne každá nabídka vyžaduje stejné doklady a pro začínající podnikatele není možné uvést jednu minimální délku podnikání platnou pro celý trh. Pokud máte kratší historii, oznamte to hned na začátku."
+},
+{
+"t": "H2",
+"x": "Akontace a podnikatelský cash flow"
+},
+{
+"t": "P",
+"x": "Nízká akontace může chránit pracovní kapitál, ale zvyšuje financovanou částku. Vyšší akontace snižuje splátku, ale může omezit hotovost potřebnou na zakázky, mzdy nebo zásoby. Správné rozhodnutí závisí na tom, jakou hodnotu má volná hotovost ve vašem podnikání – porovnání variant najdete v článku leasing bez akontace.",
+"a": [
+[
+"leasing bez akontace",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "P",
+"x": "Při plánování firemního financování se vyplatí zohlednit i investice do strojů, technologií a vybavení. Pokud řešíte širší investiční záměr, podívejte se na možnosti financování podnikatelského majetku přes Cisarius Leasing."
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a probereme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Účetnictví, DPH a daňové náklady"
+},
+{
+"t": "P",
+"x": "Daňové a účetní dopady závisí na formě financování, vlastnictví auta, režimu DPH a způsobu používání vozidla. Pravidla odpočtu DPH při financování vozidel se v posledních letech měnila, proto nepřebírejte zkušenosti ze starších smluv. U vozidla používaného i soukromě mohou být povinnosti odlišné. Konkrétní nastavení ověřte s účetním a podle aktuálních pokynů Finanční správy ČR. Rozdíl mezi finančním a operativním modelem vysvětluje článek finanční a operativní leasing.",
+"a": [
+[
+"finanční a operativní leasing",
+"/blog/financni-a-operativni-leasing-rozdil"
+]
+]
+},
+{
+"t": "H2",
+"x": "Pojištění a provozní náklady"
+},
+{
+"t": "P",
+"x": "Do měsíčního rozpočtu zahrňte povinné ručení, havarijní pojištění, servis, pneumatiky a rezervu pro případ výpadku tržeb. U více aut porovnejte celkové zatížení firmy, nikoli pouze splátku jednoho vozidla."
+},
+{
+"t": "H2",
+"x": "Modelová situace z praxe"
+},
+{
+"t": "P",
+"x": "OSVČ s obratem z podnikání chce financovat dodávku na sebe jako OSVČ, ale zakázky fakturuje už jeho nově založená s.r.o. Příjmy, z nichž se bude splácet, tak jdou do firmy, která ještě nemá uzavřený rok. Řešením není poslat žádost naslepo za oba, ale nejprve s účetním a poskytovatelem určit, která osoba je vhodnou smluvní stranou a jaké podklady umí předložit."
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Může o leasing požádat nová OSVČ?"
+},
+{
+"t": "P",
+"x": "Požádat může, ale schválení závisí na poskytovateli. Některé produkty vyžadují uzavřené zdaňovací období, jinde se individuálně hodnotí obraty, akontace, ručení a vozidlo."
+},
+{
+"t": "H3",
+"x": "Dá se financovat auto bez daňového přiznání?"
+},
+{
+"t": "P",
+"x": "U některých produktů ano, pokud poskytovatel akceptuje výpisy z podnikatelského účtu nebo jiný způsob ověření. Není to univerzální pravidlo a žádost přesto podléhá posouzení."
+},
+{
+"t": "H3",
+"x": "Je leasing automaticky daňově výhodnější?"
+},
+{
+"t": "P",
+"x": "Ne. Výsledek závisí na typu smlouvy, vlastnictví, režimu DPH, odpisování, účelu používání vozidla a aktuálních daňových pravidlech."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasing bez dokládání příjmu: co to znamená v praxi",
+"p": "UL",
+"a": [
+[
+"Leasing bez dokládání příjmu: co to znamená v praxi",
+"/blog/leasing-bez-dokladovani-prijmu"
+]
+]
+},
+{
+"t": "LI",
+"x": "Finanční a operativní leasing: rozdíly, které rozhodují",
+"p": "UL",
+"a": [
+[
+"Finanční a operativní leasing: rozdíly, které rozhodují",
+"/blog/financni-a-operativni-leasing-rozdil"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut pro podnikatele a platných právních předpisů ČR. Daňové a účetní informace jsou obecné a nenahrazují posouzení účetním nebo daňovým poradcem. Konkrétní podmínky financování určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: Finanční správa ČR, ČNB. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"Finanční správa ČR",
+"https://financnisprava.cz/"
+],
+[
+"ČNB",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

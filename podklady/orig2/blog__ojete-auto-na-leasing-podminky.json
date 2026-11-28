@@ -1,0 +1,281 @@
+[
+{
+"t": "H1",
+"x": "Ojeté auto na leasing: podmínky, stáří vozidla a rizika"
+},
+{
+"t": "P",
+"x": "Ojeté vozidlo může snížit vstupní cenu, ale bez kontroly historie a technického stavu se levnější koupě rychle prodraží."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Ojeté auto je možné financovat leasingem i úvěrem, pokud vozidlo splňuje pravidla konkrétního poskytovatele. Posuzuje se zejména stáří auta na začátku a na konci smlouvy, původ, technický stav, cena a prodejce. Před rezervací si proto ověřte financovatelnost konkrétního vozidla a jeho historii – levnější koupě bez kontroly se může rychle prodražit."
+},
+{
+"t": "H2",
+"x": "Dá se financovat ojeté auto?"
+},
+{
+"t": "P",
+"x": "Ano. Podmínky se však mohou lišit podle toho, zda auto kupujete od autorizovaného prodejce, autobazaru, firmy nebo soukromé osoby. Některé produkty financují pouze vozidla od smluvních prodejců, jiné umožňují i koupi od soukromé osoby po splnění požadavků na doklady a zajištění."
+},
+{
+"t": "H2",
+"x": "Stáří auta a délka financování"
+},
+{
+"t": "P",
+"x": "Starší vozidlo může mít kratší maximální dobu splácení. Někteří poskytovatelé posuzují stáří na začátku smlouvy, jiní sledují stáří i při jejím ukončení. Jednotný tržní limit neexistuje. Pokud plánujete delší dobu splácení, ptejte se na hranice předem. Nízká cena auta nepomůže, pokud požadované nastavení smlouvy není při daném stáří vozidla možné."
+},
+{
+"t": "H2",
+"x": "Checklist před rezervací ojetého auta"
+},
+{
+"t": "LI",
+"x": "VIN – porovnejte číslo na karoserii, v technickém průkazu a v inzerátu.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Původ – zjistěte, zda jde o české auto, nebo dovoz, a zda jsou k němu kompletní doklady.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Vlastnictví – ověřte, kdo je vlastník a kdo provozovatel, a zda na autě neváznou zástavní práva.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Kilometry a servis – servisní knížka, faktury, záznamy z technických kontrol.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Nehody – dostupné databáze historie a nezávislá prohlídka v servisu.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Financovatelnost – potvrzení, že poskytovatel akceptuje stáří, prodejce a cenu vozidla.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Rezervace – písemné podmínky vrácení zálohy při neschválení financování.",
+"p": "OL"
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Ověření technického stavu a historie"
+},
+{
+"t": "P",
+"x": "Nezávislá prohlídka před koupí bývá levnější než řešení skrytých závad po podpisu. U dovezeného auta si ověřte původ, dokumentaci, platnost registračních dokladů a stav DPH. Nejasný původ nebo chybějící dokumenty mohou zkomplikovat financování i registraci. Schválení financování není potvrzením technického stavu vozidla."
+},
+{
+"t": "H2",
+"x": "Akontace, pojištění a servisní rezerva"
+},
+{
+"t": "P",
+"x": "U ojetého vozidla se může lišit požadovaná akontace i pojistné. Havarijní pojištění může být smluvně požadováno a jeho cena se odvíjí od hodnoty a stáří auta. Více o krytí financovaného vozidla najdete v článku pojištění auta na leasing.",
+"a": [
+[
+"pojištění auta na leasing",
+"/blog/pojisteni-auta-na-leasing"
+]
+]
+},
+{
+"t": "P",
+"x": "Neplánujte rozpočet jen podle splátky. Starší auto může potřebovat pneumatiky, brzdy, servis rozvodů nebo opravu po koupi. Rezerva na údržbu je stejně důležitá jako samotné schválení. Pokud zvažujete financování bez vstupní platby, přečtěte si článek leasing bez akontace.",
+"a": [
+[
+"leasing bez akontace",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Nejčastější chyby u ojetých aut"
+},
+{
+"t": "LI",
+"x": "Výběr podle nejnižší inzertní ceny bez ověření historie.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Podpis rezervace dříve, než je potvrzeno, že vozidlo vyhovuje podmínkám financování.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Ignorování pojistného a technického stavu – pokud zdánlivě levné vozidlo vyžaduje okamžitý servis, výsledný měsíční náklad může být vyšší než u mladšího auta.",
+"p": "UL"
+},
+{
+"t": "H2",
+"x": "Jak postupovat bezpečně"
+},
+{
+"t": "P",
+"x": "Vyberte konkrétní auto, získejte jeho VIN a dokumenty, nechte si udělat orientační kalkulaci a ověřte podmínky poskytovatele. Teprve poté řešte rezervaci a finální schválení. Možnosti financování ojetého auta pro zaměstnance, živnostníky i firmy najdete na stránce auto na splátky.",
+"a": [
+[
+"auto na splátky",
+"/auto-na-splatky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Existuje jednotné maximální stáří auta?"
+},
+{
+"t": "P",
+"x": "Ne. Poskytovatelé určují vlastní limity, často posuzují stáří vozidla při koupi i při skončení splácení a zohledňují technický stav, původ a zvolenou dobu financování."
+},
+{
+"t": "H3",
+"x": "Mohu financovat auto koupené od soukromé osoby?"
+},
+{
+"t": "P",
+"x": "Záleží na poskytovateli. Některé produkty financují pouze vozidla od smluvních prodejců; jiné mohou umožnit koupi od soukromé osoby po splnění požadavků na původ, doklady a zajištění."
+},
+{
+"t": "H3",
+"x": "Je u ojetého auta potřebná akontace?"
+},
+{
+"t": "P",
+"x": "Ne vždy. U staršího vozidla, vyššího rizika nebo kratší podnikatelské historie však poskytovatel může požadovat vlastní zdroje."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Pojištění auta na leasing: povinné ručení, havarijní pojištění a škody",
+"p": "UL",
+"a": [
+[
+"Pojištění auta na leasing: povinné ručení, havarijní pojištění a škody",
+"/blog/pojisteni-auta-na-leasing"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"p": "UL",
+"a": [
+[
+"Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut, platných právních předpisů ČR a veřejně dostupných informací České národní banky. Obsah má informační charakter; konkrétní podmínky financování vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB – spotřebitelský úvěr. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB – spotřebitelský úvěr",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

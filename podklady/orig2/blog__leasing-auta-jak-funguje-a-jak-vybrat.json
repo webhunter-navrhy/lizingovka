@@ -1,0 +1,321 @@
+[
+{
+"t": "H1",
+"x": "Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku"
+},
+{
+"t": "P",
+"x": "Leasing auta je financování konkrétního vozidla, které užíváte a splácíte podle smlouvy. Nejlepší nabídku poznáte podle celkových nákladů, nikoli podle nejnižší splátky."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Leasing auta je způsob financování, při kterém vozidlo užíváte od prvního dne a jeho cenu splácíte v dohodnutých splátkách. U finančního leasingu je během splácení vlastníkem leasingová společnost a vlastnictví na vás přechází až po splnění smlouvy. Nejlepší nabídku nepoznáte podle nejnižší měsíční splátky, ale podle celkové částky, kterou zaplatíte, a podle podmínek, které vás smluvně vážou."
+},
+{
+"t": "H2",
+"x": "Co je leasing auta a jak se liší od úvěru"
+},
+{
+"t": "P",
+"x": "U finančního leasingu kupuje auto leasingová společnost a vy ho užíváte jako provozovatel. V osvědčení o registraci vozidla bývá jako vlastník uveden poskytovatel, vy jste zapsán jako provozovatel. Staráte se však o auto stejně, jako kdyby bylo vaše: platíte pojištění, servis, pneumatiky i opravy."
+},
+{
+"t": "P",
+"x": "U autoúvěru se zpravidla stáváte vlastníkem hned při koupi, vozidlo však může být zajištěno zástavním právem. Operativní leasing je dlouhodobý pronájem, při kterém se auto po skončení smlouvy zpravidla vrací. Přesná práva a povinnosti vždy určuje konkrétní smlouva, proto se nespoléhejte pouze na název produktu. Podrobné srovnání najdete v článku leasing nebo úvěr na auto.",
+"a": [
+[
+"leasing nebo úvěr na auto",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+]
+]
+},
+{
+"t": "H2",
+"x": "Jak probíhá vyřízení leasingu v praxi"
+},
+{
+"t": "LI",
+"x": "Rozpočet. Určete si měsíční částku, kterou zvládnete i s pojištěním, servisem a rezervou na výpadek příjmu.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Orientační přepočet. Zadejte cenu auta, akontaci a dobu splácení do kalkulačky. Získáte rámec, nikoli závaznou nabídku.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Výběr vozidla. U ojetého auta si ještě před rezervací ověřte, zda poskytovatel akceptuje jeho stáří, původ a prodejce.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Žádost a doklady. Poskytovatel posuzuje identitu, příjem, stávající závazky i samotné vozidlo.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Individuální nabídka. Zkontrolujte akontaci, splátky, poplatky, pojištění a případnou poslední zvýšenou splátku.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Podpis a předání. Po splnění podmínek čerpání poskytovatel uhradí auto prodejci a vy si ho převezmete s platným pojištěním.",
+"p": "OL"
+},
+{
+"t": "P",
+"x": "Délka procesu závisí zejména na úplnosti dokladů a na vozidle. Jednotnou lhůtu pro všechny žadatele není možné slíbit."
+},
+{
+"t": "H2",
+"x": "Která čísla rozhodují o skutečné ceně"
+},
+{
+"t": "P",
+"x": "Porovnávejte cenu vozidla, akontaci, měsíční splátku, počet splátek a všechny jednorázové poplatky. U spotřebitelského úvěru sledujte také RPSN a celkovou částku splatnou spotřebitelem. Nízká měsíční splátka může znamenat delší splácení nebo vyšší poslední platbu."
+},
+{
+"t": "LI",
+"x": "Celková zaplacená částka – akontace + všechny splátky + poplatky + poslední splátka.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Pojištění – zda je povinné ručení a havarijní pojištění ve splátce, nebo se platí zvlášť.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Flexibilita – podmínky předčasného splacení, změny pojišťovny a prodeje auta.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Sazba – zda je fixní po celou dobu, nebo se může měnit.",
+"p": "UL"
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Jak nastavit akontaci a dobu splácení"
+},
+{
+"t": "P",
+"x": "Vyšší akontace snižuje financovanou částku a zpravidla i měsíční splátku. Nulová nebo nízká akontace nechává více hotovosti k dispozici, ale bývá spojena s vyšší splátkou a přísnějším posuzováním. Kdy dává nulová první platba smysl, rozebíráme v článku leasing bez akontace.",
+"a": [
+[
+"leasing bez akontace",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "P",
+"x": "Delší doba splácení snižuje měsíční zatížení, ale může zvýšit celkové náklady. Praktickým pravidlem je ponechat si rezervu na pojištění, servis, pneumatiky a nečekané opravy. Financování by nemělo vyčerpat celý volný příjem domácnosti nebo firmy."
+},
+{
+"t": "H2",
+"x": "Nové nebo ojeté vozidlo"
+},
+{
+"t": "P",
+"x": "Nové auto nabízí snáze ověřitelnou historii, záruku a předvídatelnější servis. Ojeté vozidlo má nižší vstupní cenu, ale může mít vyšší servisní náklady a omezení stáří při schvalování financování. U ojetého auta ověřte původ, servisní historii, najeté kilometry a technický stav – postup najdete v článku ojeté auto na leasing.",
+"a": [
+[
+"ojeté auto na leasing",
+"/blog/ojete-auto-na-leasing-podminky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Tři nejčastější chyby z praxe"
+},
+{
+"t": "LI",
+"x": "Rezervace auta před ověřením financování. Klient zaplatí nevratnou zálohu a teprve potom zjistí, že vozidlo nesplňuje podmínky poskytovatele, například kvůli stáří nebo původu. Nejprve ověřte vozidlo, teprve poté podepisujte rezervaci.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Srovnání nabídek s různými parametry. Jedna nabídka má 10 % akontaci a 60 měsíců, druhá 20 % a 48 měsíců. Takové srovnání není férové. Vyžádejte si stejný scénář.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Rozpočet jen podle splátky. Havarijní pojištění, servis a pneumatiky vedou k tomu, že reálný měsíční náklad auta bývá citelně vyšší než samotná splátka.",
+"p": "OL"
+},
+{
+"t": "H2",
+"x": "Kdy požádat o individuální nabídku"
+},
+{
+"t": "P",
+"x": "Individuální posouzení se vyplácí, pokud máte vybrané konkrétní vozidlo, příjem ze zahraničí, podnikáte nebo porovnáváte více akontací. Možnosti financování nového i ojetého auta přehledně najdete na stránce leasing na auto. Dobrá nabídka vysvětluje nejen splátku, ale také to, z čeho se skládá.",
+"a": [
+[
+"leasing na auto",
+"/leasing-na-auto"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Je leasing auta vhodný i pro fyzickou osobu?"
+},
+{
+"t": "P",
+"x": "Ano, některé produkty jsou dostupné zaměstnancům, důchodcům i jiným fyzickým osobám. Posuzuje se pravidelný příjem, závazky, vybrané vozidlo a pravidla poskytovatele."
+},
+{
+"t": "H3",
+"x": "Je pojištění vždy součástí splátky?"
+},
+{
+"t": "P",
+"x": "Ne. Povinné ručení, havarijní pojištění nebo GAP mohou být zahrnuty ve splátce, placeny samostatně, nebo vůbec nemusejí být součástí produktu. Ověřte, která pojištění jsou povinná."
+},
+{
+"t": "H3",
+"x": "Mohu financovat i ojeté auto?"
+},
+{
+"t": "P",
+"x": "Ano, pokud poskytovatel akceptuje stáří, původ, technický stav, hodnotu a způsob prodeje vozidla. Některé společnosti financují pouze auta od smluvních prodejců."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"p": "UL",
+"a": [
+[
+"Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasingová kalkulačka: jak správně vypočítat splátku auta",
+"p": "UL",
+"a": [
+[
+"Leasingová kalkulačka: jak správně vypočítat splátku auta",
+"/blog/leasingova-kalkulacka-vypocet-splatky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing nebo úvěr na auto: co se více vyplatí",
+"p": "UL",
+"a": [
+[
+"Leasing nebo úvěr na auto: co se více vyplatí",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut, platných právních předpisů ČR a veřejně dostupných informací České národní banky. Obsah má informační charakter a není individuálním finančním, daňovým ani právním poradenstvím. Konkrétní podmínky financování vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB – spotřebitelský úvěr, RPSN kalkulačka ČNB. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB – spotřebitelský úvěr",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

@@ -1,0 +1,10 @@
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce532f38_Colla.png |  | 20
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce532f36_mail.svg |  | 20
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305b_Logo%20Dark.svg |  | 278
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a0_gigi-hero-compact-right-v1.png | Maskot Lízingovky, partnerský průvodce pro finanční makléře. | 1024
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a9_Krok%201%20%E2%80%93%20rozpo%C4%8Det%20na%20auto | Komunikace s klientem | 1254
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330ab_Krok%203%20%E2%80%93%20schv%C3%A1len%C3%A9%20rie%C5%A1enie | Porovnání možností | 1254
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce533054_Check%20Purple.svg | Dotažení případu | 43
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305c_Logo%20Light.svg |  | 405
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500

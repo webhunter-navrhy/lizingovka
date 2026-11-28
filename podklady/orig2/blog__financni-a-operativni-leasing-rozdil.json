@@ -1,0 +1,283 @@
+[
+{
+"t": "H1",
+"x": "Finanční a operativní leasing: rozdíly, které rozhodují"
+},
+{
+"t": "P",
+"x": "Finanční leasing směřuje k nabytí auta, operativní spíše k jeho užívání. Rozdíly ve službách a rizicích jsou zásadní."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Finanční leasing směřuje k tomu, že auto po splnění smlouvy nabudete do vlastnictví. Operativní leasing je dlouhodobý pronájem: auto používáte za měsíční platbu, často se službami, a po skončení ho zpravidla vracíte. Rozhoduje, zda chcete auto vlastnit, kolik najedete a zda vám více vyhovuje flexibilita, nebo nižší celkové náklady za dlouhé období."
+},
+{
+"t": "P",
+"x": "Upozornění: Lizingovka.cz aktuálně nezprostředkovává operativní leasing. Článek slouží k porovnání obou modelů, abyste si uměli vybrat správný typ financování."
+},
+{
+"t": "H2",
+"x": "Jak funguje finanční leasing"
+},
+{
+"t": "P",
+"x": "Finanční leasing je zaměřen na dlouhodobější financování konkrétního vozidla. Smlouva určuje akontaci, dobu splácení, pojištění a podmínky přechodu vlastnictví po splnění závazků. Klient si auto po skončení financování zpravidla ponechá, proto řeší i jeho technický stav a budoucí hodnotu."
+},
+{
+"t": "H2",
+"x": "Jak funguje operativní leasing"
+},
+{
+"t": "P",
+"x": "Operativní leasing je dlouhodobý pronájem, jehož hlavním cílem je užívání vozidla. Součástí měsíční platby mohou být servis, pojistky, výměna pneumatik či další služby, vždy však záleží na konkrétním balíčku. Po skončení smlouvy se auto zpravidla vrací. Možnost odkoupení není automatická."
+},
+{
+"t": "H2",
+"x": "Porovnání v bodech"
+},
+{
+"t": "LI",
+"x": "Vlastnictví – finanční: po splnění smlouvy přechází na vás; operativní: zůstává poskytovateli.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Akontace – finanční: běžná, někdy i nulová; operativní: často nízká nebo žádná.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Servis a pneumatiky – finanční: hradíte sami; operativní: podle balíčku mohou být v platbě.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Kilometry – finanční: bez limitu; operativní: dohodnutý nájezd, nad limit doplatek.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Konec smlouvy – finanční: auto je vaše; operativní: vrácení a vyhodnocení opotřebení.",
+"p": "UL"
+},
+{
+"t": "H2",
+"x": "Modelový příklad: limit kilometrů"
+},
+{
+"t": "P",
+"x": "Smlouva operativního leasingu počítá s nájezdem 20 000 km ročně na 4 roky, celkem 80 000 km. Řidič při změně práce najede 30 000 km ročně a na konci má 120 000 km. Překročení o 40 000 km se při vrácení vyúčtuje podle sazby za kilometr uvedené ve smlouvě. U finančního leasingu by vyšší nájezd snížil hodnotu auta, které však zůstává vám – bez doplatku poskytovateli."
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Co obsahuje měsíční splátka"
+},
+{
+"t": "P",
+"x": "Finanční leasing může obsahovat zejména splátku financování a vybrané pojištění. U operativního leasingu bývá častěji zahrnut servisní balíček. Rozdíl ve splátce proto sám o sobě nevypovídá o výhodnosti. Porovnejte stejné vozidlo, stejný nájezd, stejné pojištění a stejný rozsah služeb."
+},
+{
+"t": "H2",
+"x": "Pro koho je který model vhodný"
+},
+{
+"t": "P",
+"x": "Finanční leasing může vyhovovat klientovi, který chce auto dlouhodobě používat a následně vlastnit. Operativní leasing může dávat smysl firmě nebo jednotlivci, který preferuje pravidelnou obnovu vozidla a servisní pohodlí. Při podnikání je třeba posuzovat také účetní a daňové dopady podle typu smlouvy a režimu DPH; individuální nastavení ověřte s účetním."
+},
+{
+"t": "P",
+"x": "Pokud směřujete k vlastnictví auta, porovnejte finanční leasing i autoúvěr – pomůže článek leasing nebo úvěr na auto. Možnosti finančního leasingu nového i ojetého vozidla najdete na stránce leasing na auto.",
+"a": [
+[
+"leasing nebo úvěr na auto",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+],
+[
+"leasing na auto",
+"/leasing-na-auto"
+]
+]
+},
+{
+"t": "H2",
+"x": "Otázky před podpisem"
+},
+{
+"t": "LI",
+"x": "Jaký je limit kilometrů a sazba za překročení?",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Jak se vyhodnocuje opotřebení při vrácení?",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Co přesně obsahuje servisní balíček?",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Jaká je poslední platba a podmínky odkoupení u finančního leasingu?",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Kolik stojí předčasné ukončení? Postup u finančního leasingu popisuje článek předčasné splacení leasingu.",
+"p": "UL",
+"a": [
+[
+"předčasné splacení leasingu",
+"/blog/predcasne-splaceni-leasingu"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Stává se auto po operativním leasingu automaticky mým?"
+},
+{
+"t": "P",
+"x": "Ne. Operativní leasing je zpravidla pronájem a vozidlo se po skončení vrací. Případný odkup je možný jen tehdy, pokud jej poskytovatel nabízí a podmínky jsou výslovně dohodnuty."
+},
+{
+"t": "H3",
+"x": "Obsahuje operativní leasing vždy servis?"
+},
+{
+"t": "P",
+"x": "Ne vždy. Servis, pojištění, pneumatiky, asistence a náhradní vozidlo závisejí na konkrétním balíčku."
+},
+{
+"t": "H3",
+"x": "Který leasing je lepší pro firmu?"
+},
+{
+"t": "P",
+"x": "Záleží na tom, zda firma potřebuje vozidlo vlastnit, jak dlouho jej plánuje používat, kolik najede a zda chce mít ve splátce servis. Důležité jsou také cash flow a daňově-účetní dopady."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasing nebo úvěr na auto: co se více vyplatí",
+"p": "UL",
+"a": [
+[
+"Leasing nebo úvěr na auto: co se více vyplatí",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+]
+]
+},
+{
+"t": "LI",
+"x": "Předčasné splacení leasingu: poplatky, postup a rizika",
+"p": "UL",
+"a": [
+[
+"Předčasné splacení leasingu: poplatky, postup a rizika",
+"/blog/predcasne-splaceni-leasingu"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut a platných právních předpisů ČR. Modelový příklad je ilustrační. Obsah má informační charakter a není daňovým ani právním poradenstvím; konkrétní podmínky určuje poskytovatel a smlouva."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB – spotřebitelský úvěr. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB – spotřebitelský úvěr",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

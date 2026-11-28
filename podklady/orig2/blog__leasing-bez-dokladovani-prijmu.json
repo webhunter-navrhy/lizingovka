@@ -1,0 +1,252 @@
+[
+{
+"t": "H1",
+"x": "Leasing bez dokládání příjmu: co to znamená v praxi"
+},
+{
+"t": "P",
+"x": "Bez dokládání příjmu neznamená bez prověřování. Rozlišujte mezi menším počtem dokumentů a skutečným posouzením bonity."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Leasing „bez dokládání příjmu“ zpravidla znamená, že poskytovatel nevyžaduje konkrétní papírový doklad, například potvrzení od zaměstnavatele. Neznamená to, že se schopnost splácet neověřuje: příjem se může prověřit elektronicky, z výpisů nebo jiných podkladů. Menší množství papírů není zárukou schválení."
+},
+{
+"t": "H2",
+"x": "Co znamená financování bez dokládání příjmu"
+},
+{
+"t": "P",
+"x": "Výraz může označovat situaci, kdy poskytovatel nevyžaduje určitý dokument, například potvrzení o příjmu nebo daňové přiznání. Ověření může probíhat přes výpisy, dostupné registry, obchodní údaje nebo jinou dokumentaci. Konkrétní pravidla se liší podle produktu a typu žadatele."
+},
+{
+"t": "H2",
+"x": "Proč poskytovatel prověřuje bonitu"
+},
+{
+"t": "P",
+"x": "Odpovědné financování vyžaduje posouzení, zda žadatel zvládne měsíční splátky. U spotřebitelských produktů jsou povinnosti poskytovatele určeny právními předpisy a dohledem nad finančním trhem. Pokud někdo slibuje schválení bez jakéhokoli prověřování, je třeba být obezřetný."
+},
+{
+"t": "H2",
+"x": "Alternativy ověření příjmu v praxi"
+},
+{
+"t": "LI",
+"x": "Elektronické ověření – u zaměstnanců může poskytovatel se souhlasem žadatele využít údaje z ČSSZ.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Výpisy z účtu – pravidelné příjmy a výdaje za období určené poskytovatelem.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Podnikatelské podklady – daňové přiznání, obraty na podnikatelském účtu, průběžné výsledky.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Vyšší akontace – snižuje financovanou částku, ale sama o sobě nenahrazuje posouzení.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Spolužadatel nebo ručitel – pokud to produkt připouští; jde o závazek pro další osobu.",
+"p": "UL"
+},
+{
+"t": "P",
+"x": "Jaká kombinace je možná, závisí na poskytovateli. Žádnou z nich nelze považovat za způsob, jak posouzení obejít."
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a probereme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Kdo může mít individuální možnosti"
+},
+{
+"t": "P",
+"x": "Odlišná pravidla mohou platit pro zaměstnance, OSVČ, firmy nebo lidi s příjmem ze zahraničí. Podnikatelé najdou rozdělení podle OSVČ a s.r.o. v článku leasing pro OSVČ a firmy. To, co je dostupné pro jednoho klienta, nemusí být schváleno jinému.",
+"a": [
+[
+"leasing pro OSVČ a firmy",
+"/blog/leasing-pro-osvc-a-firmy"
+]
+]
+},
+{
+"t": "H2",
+"x": "Rizika, která nesmíte přehlédnout"
+},
+{
+"t": "P",
+"x": "Jednodušší dokládání může být spojeno s vyšší akontací, limitem financované částky, vyšší splátkou nebo specifickým pojištěním. Porovnání vlivu akontace najdete v článku leasing bez akontace. Nepodepisujte financování, jehož splátku dokážete uhradit pouze při optimistickém scénáři.",
+"a": [
+[
+"leasing bez akontace",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Jak získat realistické posouzení"
+},
+{
+"t": "P",
+"x": "Připravte cenu vozidla, informaci o příjmu, výši plánované akontace a přibližnou dobu splácení. Otevřeně vysvětlete, který dokument nemůžete předložit. Cílem není obcházet posouzení, ale zjistit, zda existuje jiný přijatelný způsob ověření. Možnosti financování podle vaší situace najdete na stránce auto na splátky.",
+"a": [
+[
+"auto na splátky",
+"/auto-na-splatky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Znamená bez dokládání příjmu automatické schválení?"
+},
+{
+"t": "P",
+"x": "Ne. Poskytovatel musí posoudit schopnost splácet a může prověřovat příjem, výdaje, úvěrové registry, zaměstnání nebo podnikání."
+},
+{
+"t": "H3",
+"x": "Dá se příjem ověřit i jinak než potvrzením?"
+},
+{
+"t": "P",
+"x": "Ano, podle produktu může poskytovatel využít údaje z ČSSZ, výpisy z účtu, daňové přiznání nebo obraty podnikání."
+},
+{
+"t": "H3",
+"x": "Je taková nabídka vždy dražší?"
+},
+{
+"t": "P",
+"x": "Ne automaticky. Mohou se však lišit úrok, RPSN, maximální částka, požadovaná akontace a pojištění. Posuzujte celkové náklady a konkrétní smlouvu."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"p": "UL",
+"a": [
+[
+"Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing pro OSVČ a firmy: podmínky, doklady a náklady",
+"p": "UL",
+"a": [
+[
+"Leasing pro OSVČ a firmy: podmínky, doklady a náklady",
+"/blog/leasing-pro-osvc-a-firmy"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut, platných právních předpisů ČR a veřejně dostupných informací České národní banky. Obsah má informativní charakter; konkrétní podmínky financování vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

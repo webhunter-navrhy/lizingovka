@@ -1,0 +1,281 @@
+[
+{
+"t": "H1",
+"x": "Leasingová kalkulačka: jak správně vypočítat splátku auta"
+},
+{
+"t": "P",
+"x": "Kalkulačka je užitečná, jen když porovnáváte stejné podmínky. Zjistěte, které vstupy rozhodují o splátce auta."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Leasingová kalkulačka vypočítá orientační splátku z ceny auta, akontace a doby splácení. Výsledek je užitečný pro nastavení rozpočtu a porovnání variant, není však závaznou nabídkou: skutečná splátka závisí na úroku, poplatcích, pojištění a individuálním posouzení. Klíčové je vědět, co konkrétní kalkulačka do výpočtu zahrnuje."
+},
+{
+"t": "H2",
+"x": "Jaké údaje leasingová kalkulačka potřebuje"
+},
+{
+"t": "P",
+"x": "Základními vstupy jsou cena vozidla, výše akontace a doba splácení. Některé kalkulačky doplňují zbytkovou hodnotu, pojistné, úrokovou sazbu nebo typ klienta. Čím přesnější údaje zadáte, tím lépe poslouží výsledek k orientaci."
+},
+{
+"t": "H2",
+"x": "Co orientační výpočet zahrnuje a co ne"
+},
+{
+"t": "P",
+"x": "Naše leasingová kalkulačka pracuje s cenou auta, procentem akontace a počtem měsíců. Ukáže výši akontace, financovanou částku a její rozdělení na měsíční splátky.",
+"a": [
+[
+"leasingová kalkulačka",
+"/kalkulacka"
+]
+]
+},
+{
+"t": "LI",
+"x": "Zahrnuje: cenu vozidla, akontaci v korunách, financovanou částku a její rozložení na zvolený počet měsíců.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "Nezahrnuje: úrok, zpracovatelský poplatek, povinné ručení, havarijní pojištění, GAP, poplatek za převod vlastnictví ani poslední zvýšenou splátku.",
+"p": "UL"
+},
+{
+"t": "P",
+"x": "Proto je výsledek spodní hranicí rozpočtu, nikoli cenou financování. Přesnou nabídku připravuje poskytovatel až po posouzení žadatele i vozidla."
+},
+{
+"t": "H2",
+"x": "Cena auta a akontace"
+},
+{
+"t": "P",
+"x": "Při výpočtu používejte skutečnou cenu konkrétního vozidla včetně toho, co budete reálně financovat. Akontaci porovnávejte nejen jako procento, ale i jako konkrétní částku v korunách. Vyšší první platba zpravidla snižuje měsíční splátku, nevybírejte však maximální akontaci za cenu úplného vyčerpání rezervy. Rozdíl mezi nulovou a vyšší akontací vysvětluje článek leasing bez akontace.",
+"a": [
+[
+"leasing bez akontace",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "H2",
+"x": "Doba splácení a celková zaplacená částka"
+},
+{
+"t": "P",
+"x": "Prodloužení splácení obvykle sníží měsíční splátku, ale může zvýšit celkové náklady. Porovnejte více délek splatnosti a sledujte součet všech plateb, nikoli pouze rozdíl v měsíční částce. Pokud produkt obsahuje poslední zvýšenou splátku, musí být zahrnuta do porovnání."
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Pojištění, poplatky a RPSN"
+},
+{
+"t": "P",
+"x": "Zkontrolujte, zda výpočet zahrnuje povinné ručení, havarijní pojištění, zpracovatelský poplatek a další povinné služby. Pokud ne, připočtěte je samostatně k měsíčnímu nebo celkovému rozpočtu."
+},
+{
+"t": "P",
+"x": "U spotřebitelského úvěru je důležitým porovnávacím ukazatelem RPSN. Česká národní banka nabízí RPSN kalkulačku, do které můžete zadat údaje z konkrétní smluvní nabídky a ověřit uvedenou hodnotu. Stejná úroková sazba ještě neznamená stejnou celkovou cenu."
+},
+{
+"t": "H2",
+"x": "Jak porovnat dvě nabídky bez zkreslení"
+},
+{
+"t": "LI",
+"x": "Použijte identickou cenu auta, stejnou akontaci a stejný počet měsíců.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Sjednoťte rozsah pojištění nebo jeho cenu vyčíslete samostatně.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Porovnejte celkovou splatnou částku, poplatky a případnou zbytkovou platbu.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "U spotřebitelského úvěru porovnejte RPSN.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Přečtěte si podmínky předčasného splacení a změny sazby.",
+"p": "OL"
+},
+{
+"t": "P",
+"x": "Pokud se nabídky liší typem produktu, pomůže vám článek leasing nebo úvěr na auto.",
+"a": [
+[
+"leasing nebo úvěr na auto",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Je výsledek online kalkulačky závazný?"
+},
+{
+"t": "P",
+"x": "Ne. Výsledek je orientační a závisí na rozsahu údajů použitých v kalkulačce. Jednoduchý přepočet bez úroku, poplatků a pojištění není skutečnou splátkou."
+},
+{
+"t": "H3",
+"x": "Co nejvíce ovlivňuje měsíční splátku?"
+},
+{
+"t": "P",
+"x": "Cena vozidla, výše akontace, doba splácení, úroková sazba, poplatky, pojištění a případná zvýšená poslední splátka."
+},
+{
+"t": "H3",
+"x": "Stačí porovnávat pouze výši splátky?"
+},
+{
+"t": "P",
+"x": "Ne. Sledujte celkovou částku k zaplacení, RPSN u spotřebitelského úvěru, povinné služby, pojištění, akontaci a podmínky předčasného splacení."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"p": "UL",
+"a": [
+[
+"Leasing bez akontace: kdy je 0 % opravdu výhodných",
+"/blog/leasing-bez-akontace-podminky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing nebo úvěr na auto: co se více vyplatí",
+"p": "UL",
+"a": [
+[
+"Leasing nebo úvěr na auto: co se více vyplatí",
+"/blog/leasing-nebo-uver-na-auto-porovnani"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku",
+"p": "UL",
+"a": [
+[
+"Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku",
+"/blog/leasing-auta-jak-funguje-a-jak-vybrat"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut, platných právních předpisů ČR a veřejně dostupných informací České národní banky. Obsah má informační charakter; konkrétní podmínky financování vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB – spotřebitelský úvěr, RPSN kalkulačka ČNB. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB – spotřebitelský úvěr",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisejí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

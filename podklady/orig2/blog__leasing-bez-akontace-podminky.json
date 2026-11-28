@@ -1,0 +1,286 @@
+[
+{
+"t": "H1",
+"x": "Leasing bez akontace: kdy je 0 % opravdu výhodné"
+},
+{
+"t": "P",
+"x": "Nulová akontace znamená menší vstupní platbu, nikoli automaticky levnější auto. Podívejte se, co prověřit před podpisem."
+},
+{
+"t": "P",
+"x": "Publikováno: 24. 8. 2026 · Aktualizováno: 17. 9. 2026 · Redakce Lizingovka.cz"
+},
+{
+"t": "P",
+"x": "Leasing bez akontace znamená, že na začátku neplatíte vstupní část z ceny auta a financuje se celá kupní cena. Není to automaticky levnější: vyšší financovaná částka zpravidla zvyšuje měsíční splátku i celkové náklady a schválení závisí na individuálním posouzení. Vyplatí se zejména tehdy, když si potřebujete ponechat rezervu s jasným účelem."
+},
+{
+"t": "H2",
+"x": "Co znamená nulová akontace"
+},
+{
+"t": "P",
+"x": "Akontace je vstupní částka, kterou uhradíte na začátku financování. Při nulové akontaci se financuje celá cena vozidla nebo podstatně větší část ceny než u běžného modelu. Neznamená to, že nezaplatíte nic: samostatně se mohou objevit registrační, administrativní nebo pojistné náklady."
+},
+{
+"t": "P",
+"x": "Nabídka s nulovou akontací je vždy vázána na individuální schválení. Poskytovatel posuzuje příjem, stávající závazky, typ vozidla a další okolnosti. Marketingové označení „0 %“ proto není příslibem schválení pro každého."
+},
+{
+"t": "H2",
+"x": "Modelové srovnání: 0 %, 10 % a 20 %"
+},
+{
+"t": "P",
+"x": "Pro auto za 625 000 Kč a stejnou dobu splácení 60 měsíců vypadá rozdělení ceny takto:"
+},
+{
+"t": "LI",
+"x": "0 % akontace – vlastní platba 0 Kč, financuje se 625 000 Kč.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "10 % akontace – vlastní platba 62 500 Kč, financuje se 562 500 Kč.",
+"p": "UL"
+},
+{
+"t": "LI",
+"x": "20 % akontace – vlastní platba 125 000 Kč, financuje se 500 000 Kč.",
+"p": "UL"
+},
+{
+"t": "P",
+"x": "Jde o rozdělení kupní ceny, nikoli o nabídku ani výpočet splátky. Bez úroku, poplatků a pojištění by financování 625 000 Kč na 60 měsíců představovalo samotnou jistinu přibližně 10 400 Kč měsíčně, u 500 000 Kč přibližně 8 300 Kč. Reálná splátka bude vyšší o cenu financování, kterou určí konkrétní nabídka. Rozdíl mezi variantami vám ukáže, kolik vás stálo to, že jste si nechali hotovost."
+},
+{
+"t": "H2",
+"x": "Kdy je leasing bez akontace rozumný"
+},
+{
+"t": "P",
+"x": "Smysl může dávat tehdy, když potřebujete ponechat finanční rezervu pro domácnost nebo provoz firmy. Podnikatel může volné peníze využít na zásoby, zakázku či sezónní výkyvy. Soukromá osoba si může zachovat rezervu na pojištění, servis a nepředvídané výdaje."
+},
+{
+"t": "P",
+"x": "Pokud však nulová akontace pouze zakrývá skutečnost, že auto je pro váš rozpočet příliš drahé, jde o zbytečné riziko. Pak je lepší zvážit levnější vozidlo."
+},
+{
+"t": "H3",
+"x": "Chcete zjistit svou splátku?"
+},
+{
+"t": "P",
+"x": "Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti."
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+]
+},
+{
+"t": "H2",
+"x": "Podmínky, které si ověřte"
+},
+{
+"t": "P",
+"x": "Ptejte se na minimální příjem, potřebné dokumenty, podmínky pro OSVČ, maximální stáří vozidla a požadované pojištění. U ojetého auta mohou být podmínky odlišné od financování nového vozidla."
+},
+{
+"t": "P",
+"x": "Ověřte také, zda je v nabídce poslední zvýšená splátka, zda je havarijní pojištění povinné a jaké jsou možnosti předčasného splacení. U produktů spadajících pod pravidla spotřebitelského úvěru si vyžádejte také RPSN a celkovou částku k zaplacení. Při menším počtu dokladů si přečtěte také článek leasing bez dokládání příjmu.",
+"a": [
+[
+"leasing bez dokládání příjmu",
+"/blog/leasing-bez-dokladovani-prijmu"
+]
+]
+},
+{
+"t": "H2",
+"x": "Praktický postup před rozhodnutím"
+},
+{
+"t": "LI",
+"x": "Určete si měsíční limit včetně pojistek a servisu.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Stanovte, jakou rezervu si musíte nechat po koupi (například 3 měsíční výdaje domácnosti).",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Zadejte cenu auta do leasingové kalkulačky a porovnejte 0 %, 10 % a 20 %.",
+"p": "OL",
+"a": [
+[
+"leasingové kalkulačky",
+"/blog/leasingova-kalkulacka-vypocet-splatky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Vyžádejte si individuální nabídku pro stejný scénář a sledujte celkovou částku.",
+"p": "OL"
+},
+{
+"t": "LI",
+"x": "Rozhodněte se až po porovnání, kolik vás stála ponechaná hotovost.",
+"p": "OL"
+},
+{
+"t": "P",
+"x": "Možnosti financování s různou výší akontace najdete také na stránce leasing na auto.",
+"a": [
+[
+"leasing na auto",
+"/leasing-na-auto"
+]
+]
+},
+{
+"t": "H2",
+"x": "Často kladené otázky"
+},
+{
+"t": "H3",
+"x": "Znamená 0 % akontace, že při koupi nic neplatím?"
+},
+{
+"t": "P",
+"x": "Ne nutně. Akontace 0 % znamená nulovou vstupní splátku z ceny vozidla, ale mohou vzniknout poplatky, pojistné, registrační náklady nebo jiné výdaje podle konkrétní nabídky."
+},
+{
+"t": "H3",
+"x": "Dostane nulovou akontaci každý žadatel?"
+},
+{
+"t": "P",
+"x": "Ne. Schválení závisí na příjmu, bonitě, úvěrových registrech, podnikatelské historii a samotném vozidle."
+},
+{
+"t": "H3",
+"x": "Je nulová akontace levnější než vyšší akontace?"
+},
+{
+"t": "P",
+"x": "Ne automaticky. Bez akontace financujete větší část ceny, což může zvýšit měsíční splátku i celkové náklady. Výhodnost posuzujte podle úroku, RPSN a celkové ceny."
+},
+{
+"t": "H2",
+"x": "Související články"
+},
+{
+"t": "LI",
+"x": "Leasingová kalkulačka: jak správně vypočítat splátku auta",
+"p": "UL",
+"a": [
+[
+"Leasingová kalkulačka: jak správně vypočítat splátku auta",
+"/blog/leasingova-kalkulacka-vypocet-splatky"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku",
+"p": "UL",
+"a": [
+[
+"Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku",
+"/blog/leasing-auta-jak-funguje-a-jak-vybrat"
+]
+]
+},
+{
+"t": "LI",
+"x": "Leasing bez dokládání příjmu: co to znamená v praxi",
+"p": "UL",
+"a": [
+[
+"Leasing bez dokládání příjmu: co to znamená v praxi",
+"/blog/leasing-bez-dokladovani-prijmu"
+]
+]
+},
+{
+"t": "H2",
+"x": "Redakce a zdroje"
+},
+{
+"t": "P",
+"x": "Odborný obsah Lizingovka.cz. Článek připravila redakce Lizingovka.cz na základě praktických zkušeností z vyřizování financování aut, platných právních předpisů ČR a veřejně dostupných informací České národní banky. Modelové výpočty jsou zjednodušené a nezahrnují úrok, poplatky ani pojištění. Obsah má informační charakter; konkrétní podmínky financování vždy určuje poskytovatel po individuálním posouzení."
+},
+{
+"t": "P",
+"x": "Zdroje: ČNB – spotřebitelský úvěr, RPSN kalkulačka ČNB. ČNB není autorem ani schvalovatelem tohoto článku.",
+"a": [
+[
+"ČNB – spotřebitelský úvěr",
+"https://www.cnb.cz/"
+]
+]
+},
+{
+"t": "H3",
+"x": "Připraveni vyřešit financování auta?",
+"h": 1
+},
+{
+"t": "P",
+"x": "Vyberte si způsob kontaktu, který vám vyhovuje. Podmínky financování závisí na individuálním posouzení.",
+"h": 1
+},
+{
+"t": "P",
+"x": "Spočítat splátku · Ověřit financování · Zavolat: +420 604 887 950",
+"a": [
+[
+"Spočítat splátku",
+"/kalkulacka"
+],
+[
+"Ověřit financování",
+"/nabidka#LP-form"
+],
+[
+"Zavolat: +420 604 887 950",
+"tel:+420604887950"
+]
+],
+"h": 1
+},
+{
+"t": "H2",
+"x": "Pojďme vyřešit vaše auto."
+},
+{
+"t": "P",
+"x": "Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně."
+},
+{
+"t": "H2",
+"x": "Zjistěte svou splátku."
+},
+{
+"t": "P",
+"x": "Nezávazně, online a bez zbytečného čekání."
+}
+]

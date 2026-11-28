@@ -1,0 +1,4 @@
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305b_Logo%20Dark.svg |  | 278
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305c_Logo%20Light.svg |  | 405
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500

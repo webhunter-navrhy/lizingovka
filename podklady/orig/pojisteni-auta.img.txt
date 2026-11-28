@@ -1,0 +1,10 @@
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce532f38_Colla.png |  | 20
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce532f36_mail.svg |  | 20
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305b_Logo%20Dark.svg |  | 278
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a7_gigi-protection-v1.png | Maskot Lízingovky, průvodce pojištěním auta. | 1024
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305f_benefit%201.svg | Ikona povinného ručení | 89
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305d_benefit%202.svg | Ikona havarijního pojištění | 89
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305e_benefit%203.svg | Ikona pojištění finanční ztráty GAP | 89
+https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305c_Logo%20Light.svg |  | 405
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500
+https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png | GIGI | 500
