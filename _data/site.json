@@ -1,0 +1,99 @@
+{
+  "slug": "lizingovka",
+  "nazev": "Lízingovka",
+  "url": "https://webhunter-navrhy.github.io/lizingovka/",
+  "base": "/lizingovka/",
+  "lang": "cs",
+  "popis": "Financování auta přehledně: porovnáme leasing a autoúvěr od více poskytovatelů, pomůžeme s pojištěním. Pro zaměstnance, OSVČ i firmy, nová i ojetá auta.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "hero-noc.png",
+  "logo": "logo-dark.svg",
+  "theme_color": "#19191E",
+  "typ": "FinancialService",
+  "ico": "14078589",
+  "firma": "Network vision s.r.o.",
+  "sp_zn": "Zapsána v obchodním rejstříku vedeném Krajským soudem v Brně, sp. zn. C 151434.",
+  "kontakt": {
+    "email": "info@lizingovka.cz",
+    "telefon": "+420 604 887 950",
+    "adresa": {
+      "ulice": "Újezd 166",
+      "psc": "763 25",
+      "mesto": "Újezd",
+      "zeme": "CZ"
+    }
+  },
+  "oteviraci_doba": [],
+  "sameas": [],
+  "cenove_rozpeti": "",
+  "formular": {
+    "endpoint": "",
+    "demo": true,
+    "predmet": "Poptávka z webu Lízingovka"
+  },
+  "nav": [
+    {
+      "text": "Auto na splátky",
+      "href": "auto-na-splatky"
+    },
+    {
+      "text": "Leasing",
+      "href": "leasing-na-auto"
+    },
+    {
+      "text": "Autoúvěr",
+      "href": "autouver"
+    },
+    {
+      "text": "Pojištění",
+      "href": "pojisteni-auta"
+    },
+    {
+      "text": "FAQ",
+      "href": "caste-otazky"
+    },
+    {
+      "text": "Kontakt",
+      "href": "kontakt"
+    }
+  ],
+  "trasa": [
+    {
+      "text": "Úvod",
+      "href": ""
+    },
+    {
+      "text": "Auto na splátky",
+      "href": "auto-na-splatky"
+    },
+    {
+      "text": "Leasing",
+      "href": "leasing-na-auto"
+    },
+    {
+      "text": "Autoúvěr",
+      "href": "autouver"
+    },
+    {
+      "text": "Pojištění",
+      "href": "pojisteni-auta"
+    },
+    {
+      "text": "Kalkulačka",
+      "href": "kalkulacka"
+    },
+    {
+      "text": "FAQ",
+      "href": "caste-otazky"
+    },
+    {
+      "text": "Kontakt",
+      "href": "kontakt"
+    }
+  ],
+  "whatsapp": {
+    "url": "https://wa.me/421918497489",
+    "cislo": "+421 918 497 489"
+  }
+}

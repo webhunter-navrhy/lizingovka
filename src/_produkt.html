@@ -1,0 +1,101 @@
+{% extends "_base.html" %}
+{% from "_kalkulacka.html" import silnice_mala, kc %}
+{% block telo %}str-pod{% endblock %}
+{% block obsah %}
+<section class="pod-hero">
+  <div class="pod-hero-text">
+    <p class="nadtitul">{{ p.eyebrow }}</p>
+    <h1>{{ p.h1 }}</h1>
+    <p class="perex">{{ p.lead }}</p>
+    <div class="akce">
+      <a class="tl" href="{{ url('kalkulacka') }}?cena={{ p.model.cena }}&amp;akontace={{ p.model.akontace }}&amp;doba={{ p.model.doba }}">{{ p.btn1 }} <span aria-hidden="true">→</span></a>
+      <a class="tl tl-obrys" href="{{ url('kalkulacka') }}#poptavka">{{ p.btn2 }}</a>
+    </div>
+    <p class="drobne">{{ p.pozn }}</p>
+  </div>
+  <figure class="pod-hero-foto">{{ img(p.foto, p.foto_alt, sizes='(max-width: 820px) 100vw, 50vw', eager=true) }}</figure>
+</section>
+<div class="wrap">{% include "_trasa.html" %}</div>
+
+<section class="sekce-uzka" aria-label="V kostce">
+  <div class="wrap">
+    <dl class="znacky">
+      {% for t, s in p.chips %}<div><dt>{{ t }}</dt><dd>{{ s }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="jak-h">
+  <div class="wrap">
+    <div class="hlava">
+      <h2 id="jak-h">{{ p.jak_h }}</h2>
+      <p>{{ p.jak_intro }}</p>
+    </div>
+    <ol class="zastavky zastavky-vodorovne">
+      {% for t, s in p.kroky %}<li><h3>{{ t }}</h3><p>{{ s }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sekce sekce-pisek"{% if p.get("stred_id") %} id="{{ p.stred_id }}"{% endif %} aria-labelledby="stred-h">
+  <div class="wrap stred-mrizka">
+    <div>
+      <h2 id="stred-h">{{ p.stred_h }}</h2>
+      {% if p.stred_p %}<p class="stred-p">{{ p.stred_p }}</p>{% endif %}
+      {% if p.seznam_h %}<h3 class="seznam-h">{{ p.seznam_h }}</h3>{% endif %}
+      <ul class="carky carky-velke">{% for s in p.seznam %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+    <div class="poznamky">
+      {% for n in p.poznamky %}<article id="{{ n.id }}" class="poznamka"><h3>{{ n.h }}</h3><p>{{ n.p }}</p></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce" aria-labelledby="model-h">
+  <div class="wrap model-mrizka">
+    <div>
+      <p class="nadtitul">Modelový příklad</p>
+      <h2 id="model-h">{{ p.model.h }}</h2>
+      <p class="drobne">{{ p.model.pozn }}</p>
+      <a class="tl" href="{{ url('kalkulacka') }}?cena={{ p.model.cena }}&amp;akontace={{ p.model.akontace }}&amp;doba={{ p.model.doba }}">{{ p.model.odkaz }} <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="model">
+      <dl class="model-radky">
+        {% for l, v in p.model.radky %}<div><dt>{{ l }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+      </dl>
+      {% set fin = p.model.cena - p.model.cena * p.model.akontace // 100 %}
+      {{ silnice_mala(p.model.doba, p.model.akontace) }}
+      <p class="model-vysl"><span>{{ p.model.doba }} čárek po</span> <strong>{{ kc((fin / p.model.doba)|round) }} Kč</strong> <span>orientační základ bez úroku</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce-pisek" aria-labelledby="faq-h">
+  <div class="wrap faq-mrizka">
+    <div class="faq-hlava">
+      <h2 id="faq-h">{{ p.faq_h }}</h2>
+      <a class="tl-text tl-text-tmavy" href="{{ url('caste-otazky') }}">Další otázky <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="faq-seznam">
+      {% for q, a in p.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce pod-zaver" aria-labelledby="zaver-h">
+  <div class="wrap">
+    <nav class="souvisejici" aria-label="{{ p.souv_h }}">
+      <p class="nadtitul">{{ p.souv_h }}</p>
+      <ul>{% for t, h in p.souv %}<li><a href="{{ url(h) }}">{{ t }} <span aria-hidden="true">→</span></a></li>{% endfor %}</ul>
+    </nav>
+    <div class="cta-pruh cta-fial">
+      <h2 id="zaver-h">{{ p.cta.h }}</h2>
+      <p>{{ p.cta.p }}</p>
+      <div class="akce">
+        <a class="tl" href="{{ url(p.cta.href) }}">{{ p.cta.btn }} <span aria-hidden="true">→</span></a>
+        <a class="tl tl-obrys" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat {{ site.kontakt.telefon }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

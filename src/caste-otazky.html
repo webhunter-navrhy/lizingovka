@@ -1,0 +1,66 @@
+{% extends "_base.html" %}
+{% set cesta = 'caste-otazky/' %}
+{% set titulek = 'Časté otázky o leasingu a financování auta | Lízingovka' %}
+{% set popis = 'Leasing, akontace, doklady, schválení i pojištění vysvětlené přehledně. Podmínky se mezi poskytovateli liší – ukážeme, na co si dát pozor.' %}
+{% block telo %}str-pod str-faq{% endblock %}
+{% block head %}
+{% set vse = [] %}{% for g in data.faq.skupiny %}{% for i, q, a in g.otazky %}{% set _ = vse.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}) %}{% endfor %}{% endfor %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": vse}|tojson }}</script>
+{% endblock %}
+{% block obsah %}
+<section class="pod-hero">
+  <div class="pod-hero-text">
+    <p class="nadtitul">Odpovědi bez zbytečného poučování</p>
+    <h1>Časté otázky o&nbsp;financování vašeho auta.</h1>
+    <p class="perex">Přehledně vysvětlujeme leasing, akontaci, doklady, schválení i pojištění. Podmínky se mezi poskytovateli liší – ukážeme vám, na co si dát pozor.</p>
+    <div class="akce">
+      <a class="tl" href="{{ url('kalkulacka') }}">Zjistit orientační splátku <span aria-hidden="true">→</span></a>
+      <a class="tl tl-obrys" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat</a>
+    </div>
+  </div>
+  <figure class="pod-hero-foto">{{ img('alej-vesnice.jpg', 'Alej podél silnice u vesnice v létě', sizes='(max-width: 820px) 100vw, 50vw', eager=true) }}</figure>
+</section>
+<div class="wrap">{% include "_trasa.html" %}</div>
+
+<section class="sekce faq-stranka" aria-labelledby="vse-h">
+  <div class="wrap faq-stranka-mrizka">
+    <aside class="faq-bok">
+      <p class="nadtitul">Financování, doklady i pojištění</p>
+      <h2 id="vse-h" class="h3">Všechno důležité na jednom místě.</h2>
+      <nav aria-label="Skupiny otázek"><ol class="faq-zastavky">
+        {% for g in data.faq.skupiny %}<li><a href="#{{ g.id }}">{{ g.nazev }} <span>{{ g.otazky|length }}</span></a></li>{% endfor %}
+        <li><a href="#dalsi">Další otázky <span>{{ data.faq.dalsi|length }}</span></a></li>
+      </ol></nav>
+    </aside>
+    <div>
+      {% for g in data.faq.skupiny %}
+      <section class="faq-skupina" id="{{ g.id }}" aria-labelledby="sk-{{ g.id }}">
+        <h3 id="sk-{{ g.id }}">{{ g.nazev }}</h3>
+        <div class="faq-seznam">
+          {% for i, q, a in g.otazky %}<details id="{{ i }}"><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+      <section class="faq-skupina" id="dalsi" aria-labelledby="sk-dalsi">
+        <h3 id="sk-dalsi">Další otázky</h3>
+        <div class="faq-seznam">
+          {% for q, a in data.faq.dalsi %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="sekce pod-zaver" aria-labelledby="zaver-h">
+  <div class="wrap">
+    <div class="cta-pruh cta-fial">
+      <p class="nadtitul">Zeptejte se přímo</p>
+      <h2 id="zaver-h">Ozvěte se. Vaši situaci vám rádi vysvětlíme jednoduše a&nbsp;bez závazků.</h2>
+      <div class="akce">
+        <a class="tl" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat {{ site.kontakt.telefon }}</a>
+        <a class="tl tl-obrys" href="mailto:{{ site.kontakt.email }}">Napsat e-mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,6 @@
+{# Pás trasy: zastávky webu spojené čárkami, aktuální zastávka zvýrazněná. #}
+<nav class="trasa" aria-label="Kde jste na trase">
+  <ol>
+    {% for t in site.trasa %}{% set tu = (cesta or '') == (t.href ~ '/' if t.href else '') %}<li{% if tu %} class="je-tu"{% endif %}>{% if tu %}<span aria-current="page">{{ t.text }}</span>{% else %}<a href="{{ url(t.href) }}">{{ t.text }}</a>{% endif %}</li>{% endfor %}
+  </ol>
+</nav>

@@ -1,0 +1,403 @@
+{
+ "auto-na-splatky": {
+  "titulek": "Auto na splátky – kalkulačka a možnosti | Lízingovka",
+  "popis": "Auto na splátky bez zbytečného obíhání. Porovnáme financování nového i ojetého auta pro zaměstnance, OSVČ i firmy.",
+  "eyebrow": "Auto na splátky",
+  "h1": "Auto na splátky bez zbytečného obíhání.",
+  "lead": "Pomůžeme vám porovnat možnosti financování nového i ojetého auta. Nastavíte cenu vozidla, akontaci a dobu splácení, potom spolu prověříme řešení pro zaměstnance, OSVČ nebo firmu.",
+  "btn1": "Spočítat orientační splátku",
+  "btn2": "Požádat o nabídku",
+  "pozn": "Nezávazná kalkulace · Individuální posouzení · Nová i ojetá vozidla",
+  "foto": "alej-vesnice.jpg",
+  "foto_alt": "Alej vedoucí k vesnici v letní krajině",
+  "chips": [
+   [
+    "Od 0 % akontace",
+    "Podle produktu a schválení"
+   ],
+   [
+    "Více možností",
+    "Leasing i autoúvěr"
+   ],
+   [
+    "Online kalkulace",
+    "První odhad bez závazku"
+   ],
+   [
+    "Jedna komunikace",
+    "Podmínky projdeme společně"
+   ]
+  ],
+  "jak_h": "Jak funguje koupě auta na splátky",
+  "jak_intro": "„Auto na splátky“ není jeden konkrétní produkt. Může jít o finanční leasing, autoúvěr nebo jinou formu financování. Rozhoduje vlastnictví vozidla, akontace, celkové náklady a podmínky předčasného ukončení.",
+  "kroky": [
+   [
+    "Zvolíte auto a rozpočet",
+    "Potřebujeme cenu vozidla, informaci, zda je nové, nebo ojeté, a představu o první platbě a měsíčním rozpočtu."
+   ],
+   [
+    "Prověříme možnosti",
+    "Podmínky se liší podle příjmu, historie podnikání, vozidla a poskytovatele. Samotná nízká splátka nestačí."
+   ],
+   [
+    "Porovnáte celkové náklady",
+    "Porovnejte akontaci, počet splátek, poplatky, pojištění, poslední splátku a podmínky předčasného splacení."
+   ]
+  ],
+  "stred_h": "Co ovlivňuje schválení",
+  "stred_p": "Financování podléhá individuálnímu posouzení. Poskytovatel může prověřovat příjem nebo obrat, stávající závazky, historii splácení, typ vozidla a výši akontace.",
+  "seznam_h": "Připravte si zejména",
+  "seznam": [
+   "doklad totožnosti a kontaktní údaje,",
+   "cenu, značku, model a rok výroby vozidla,",
+   "údaje o příjmu nebo podnikání,",
+   "představu o akontaci a délce splácení,",
+   "doklady k vozidlu, pokud je již vybráno."
+  ],
+  "poznamky": [
+   {
+    "id": "ojete",
+    "h": "Nové, nebo ojeté auto",
+    "p": "U ojetého vozidla může poskytovatel zohlednit stáří, původ, technický stav a prodávajícího. Koupě z autobazaru a od soukromé osoby nemusí mít stejný postup."
+   }
+  ],
+  "model": {
+   "h": "Modelový rámec kalkulace",
+   "cena": 500000,
+   "akontace": 20,
+   "doba": 48,
+   "radky": [
+    [
+     "Cena vozidla",
+     "500 000 Kč"
+    ],
+    [
+     "Akontace 20 %",
+     "100 000 Kč"
+    ],
+    [
+     "Financovaná částka",
+     "400 000 Kč"
+    ],
+    [
+     "Doba splácení",
+     "48 měsíců"
+    ]
+   ],
+   "pozn": "Skutečná splátka závisí na úroku, RPSN, poplatcích, pojištění, bonitě a konkrétním produktu. Tento příklad není závaznou nabídkou.",
+   "odkaz": "Nastavit vlastní rozpočet"
+  },
+  "faq_h": "Nejčastější otázky",
+  "faq": [
+   [
+    "Dá se koupit auto na splátky bez akontace?",
+    "U některých produktů může být možná i nulová akontace. Neznamená to automaticky nejlevnější financování. Zvyšuje se financovaná částka a výsledek závisí na bonitě, vozidle a poskytovateli."
+   ],
+   [
+    "Mohu financovat ojeté auto?",
+    "Ano. Rozhodující může být stáří auta, jeho hodnota, původ, technický stav a způsob prodeje."
+   ],
+   [
+    "Je havarijní pojištění povinné?",
+    "U některých forem financování ho poskytovatel vyžaduje, u jiných může být dobrovolné. Je třeba ověřit, zda je pojistné zahrnuto ve splátce."
+   ],
+   [
+    "Jak rychle se financování schválí?",
+    "Jednoduché případy mohou být posouzeny rychle, ale chybějící doklady nebo specifický profil proces prodlouží. Rychlost nelze zaručit bez posouzení žádosti."
+   ]
+  ],
+  "souv_h": "Porovnejte související možnosti",
+  "souv": [
+   [
+    "Leasing auta",
+    "leasing-na-auto"
+   ],
+   [
+    "Autoúvěr a úvěr na auto",
+    "autouver"
+   ],
+   [
+    "Pojištění auta",
+    "pojisteni-auta"
+   ]
+  ],
+  "cta": {
+   "h": "Nejprve si nastavte rozpočet. Poté řešte konkrétní nabídku.",
+   "p": "Orientační kalkulačka vám ukáže rámec. Přesné podmínky získáte až po individuálním posouzení.",
+   "btn": "Zjistit orientační splátku",
+   "href": "kalkulacka"
+  }
+ },
+ "leasing-na-auto": {
+  "titulek": "Leasing na auto – kalkulačka | Lízingovka",
+  "popis": "Leasing na auto s jasným porovnáním podmínek: akontace, vlastnictví vozidla, splátky a pojištění. Nová i ojetá auta.",
+  "eyebrow": "Leasing na auto",
+  "h1": "Leasing na auto s jasným porovnáním podmínek.",
+  "lead": "Zjistěte, jak funguje akontace, vlastnictví vozidla, splátky a pojištění. Lízingovka vám pomůže porovnat možnosti financování nového nebo ojetého auta podle vaší situace.",
+  "btn1": "Zjistit orientační splátku",
+  "btn2": "Prověřit možnosti",
+  "pozn": "Podmínky vždy závisí na konkrétním produktu a poskytovateli.",
+  "foto": "alej-louka.jpg",
+  "foto_alt": "Silnice lemovaná stromy mezi loukami",
+  "chips": [
+   [
+    "Nová i ojetá auta",
+    "Podle stáří a podmínek"
+   ],
+   [
+    "Akontace individuálně",
+    "Ne vždy znamená 20 %"
+   ],
+   [
+    "Vlastnictví podle smlouvy",
+    "Prověřte držitele a vlastníka"
+   ],
+   [
+    "Pojištění v porovnání",
+    "Povinné ručení, havarijní a GAP"
+   ]
+  ],
+  "jak_h": "Jak finanční leasing funguje",
+  "jak_intro": "U finančního leasingu bývá vlastníkem vozidla po dobu trvání smlouvy leasingová společnost. Klient vozidlo užívá a po splnění smluvních podmínek může následovat převod vlastnictví. Přesný postup určuje konkrétní smlouva.",
+  "kroky": [
+   [
+    "Akontace",
+    "První zvýšená platba snižuje financovanou částku. Nulová akontace může chránit hotovost, ale nemusí být dostupná ani nejvýhodnější pro každého."
+   ],
+   [
+    "Pravidelné splátky",
+    "Výši ovlivňuje cena auta, akontace, doba splácení, úrok, poplatky, pojištění a případná zbytková hodnota."
+   ],
+   [
+    "Ukončení a vlastnictví",
+    "Ověřte si převod vlastnictví, poslední splátku, předčasné ukončení, prodej vozidla a související poplatky."
+   ]
+  ],
+  "stred_h": "Kdy může leasing dávat smysl",
+  "stred_p": "",
+  "seznam_h": "",
+  "seznam": [
+   "když vám vyhovuje smluvní nastavení vlastnictví vozidla,",
+   "když potřebujete přizpůsobit akontaci vlastní hotovosti,",
+   "když chcete řešit financování a pojištění v jednom procesu,",
+   "když jako OSVČ nebo firma hodnotíte i dopad na cash flow."
+  ],
+  "poznamky": [
+   {
+    "id": "porovnat",
+    "h": "Co porovnat před podpisem",
+    "p": "Nedívejte se jen na měsíční splátku. Porovnejte celkovou zaplacenou částku, poplatky, povinné pojištění, zbytkovou platbu a podmínky převodu vozidla."
+   },
+   {
+    "id": "versus",
+    "h": "Leasing versus autoúvěr",
+    "p": "Největší rozdíl bývá ve vlastnictví vozidla během splácení a ve smluvních podmínkách. Autoúvěr může klientovi umožnit být vlastníkem od začátku, ale záleží na konkrétním produktu."
+   }
+  ],
+  "model": {
+   "h": "Modelový rámec leasingu",
+   "cena": 750000,
+   "akontace": 20,
+   "doba": 60,
+   "radky": [
+    [
+     "Cena vozidla",
+     "750 000 Kč"
+    ],
+    [
+     "Akontace 20 %",
+     "150 000 Kč"
+    ],
+    [
+     "Financovaná částka",
+     "600 000 Kč"
+    ],
+    [
+     "Doba splácení",
+     "60 měsíců"
+    ]
+   ],
+   "pozn": "Příklad nezahrnuje konkrétní úrok, poplatky, pojištění ani poslední splátku. Slouží pouze k vysvětlení mechanismu.",
+   "odkaz": "Nastavit vlastní rozpočet"
+  },
+  "faq_h": "Nejčastější otázky o leasingu",
+  "faq": [
+   [
+    "Kdo je vlastníkem auta během leasingu?",
+    "U finančního leasingu bývá vlastníkem leasingová společnost a klient je držitelem nebo uživatelem vozidla. Rozhoduje smlouva a údaje v dokladech vozidla."
+   ],
+   [
+    "Je možné získat leasing bez akontace?",
+    "U některých produktů ano, ale závisí to na bonitě, vozidle a poskytovateli. Nulová akontace zvyšuje financovanou částku."
+   ],
+   [
+    "Dá se leasing předčasně splatit?",
+    "Možnost a cena předčasného ukončení závisejí na smlouvě. Vyžádejte si vyčíslení zůstatku, poplatků a podmínek převodu vozidla."
+   ],
+   [
+    "Je havarijní pojištění povinné?",
+    "Velmi často je podmínkou financování, ale rozsah, spoluúčast a způsob placení se liší. Pojistné je třeba zahrnout do celkových nákladů."
+   ],
+   [
+    "Jak funguje leasing na auto?",
+    "U finančního leasingu zaplatíte dohodnutou akontaci a následně pravidelné splátky. Během smlouvy bývá vlastníkem leasingová společnost; převod po jejím skončení závisí na konkrétní smlouvě."
+   ],
+   [
+    "Jak vyřídit leasing na auto?",
+    "Připravte údaje o vozidle, doklad totožnosti a doklady o příjmu nebo podnikání. Po posouzení dostanete konkrétní nabídku s akontací, splátkami, celkovými náklady, pojištěním a podmínkami vlastnictví."
+   ]
+  ],
+  "souv_h": "Související možnosti financování",
+  "souv": [
+   [
+    "Auto na splátky",
+    "auto-na-splatky"
+   ],
+   [
+    "Autoúvěr versus leasing",
+    "autouver#porovnani"
+   ],
+   [
+    "Leasing pro OSVČ",
+    "leasing-pro-osvc"
+   ]
+  ],
+  "cta": {
+   "h": "Porovnejte leasing podle celkových nákladů, ne jen podle splátky.",
+   "p": "Připravte cenu vozidla, akontaci a dobu splácení. Následně prověříme konkrétní možnosti.",
+   "btn": "Požádat o nabídku",
+   "href": "kalkulacka#poptavka"
+  }
+ },
+ "autouver": {
+  "titulek": "Autoúvěr a úvěr na auto – porovnání | Lízingovka",
+  "popis": "Autoúvěr s vlastnictvím a náklady vysvětlenými předem. Porovnáme vlastnictví vozidla, akontaci, RPSN, pojištění a předčasné splacení.",
+  "eyebrow": "Autoúvěr a úvěr na auto",
+  "h1": "Autoúvěr s vlastnictvím a náklady vysvětlenými předem.",
+  "lead": "Úvěr na auto může být vhodnou alternativou k leasingu. Porovnáme vlastnictví vozidla, akontaci, RPSN, pojištění a podmínky předčasného splacení.",
+  "btn1": "Zjistit orientační splátku",
+  "btn2": "Prověřit autoúvěr",
+  "pozn": "Dostupnost a konečné podmínky závisejí na individuálním posouzení klienta a vozidla.",
+  "foto": "alej-udoli.jpg",
+  "foto_alt": "Silnice údolím mezi stromy a poli",
+  "chips": [
+   [
+    "Vlastnictví vozidla",
+    "Ověřte si údaje ve smlouvě"
+   ],
+   [
+    "RPSN a poplatky",
+    "Porovnejte celkovou cenu"
+   ],
+   [
+    "Předčasné splacení",
+    "Zkontrolujte podmínky"
+   ],
+   [
+    "Pojištění",
+    "Nemusí být nastaveno vždy stejně"
+   ]
+  ],
+  "jak_h": "Jak funguje autoúvěr",
+  "jak_intro": "Autoúvěr je úvěr určený k financování vozidla. U více produktů je klient vlastníkem a držitelem auta od začátku, ale zajištění úvěru a zápis v dokladech se mohou lišit.",
+  "kroky": [
+   [
+    "Vyberete vozidlo",
+    "Nové, nebo ojeté auto, cena, prodávající a technické údaje ovlivní dostupné možnosti a požadované dokumenty."
+   ],
+   [
+    "Posoudí se klient",
+    "Poskytovatel hodnotí příjem nebo podnikání, stávající závazky, úvěrovou historii a schopnost splácet."
+   ],
+   [
+    "Porovnáte nabídku",
+    "Sledujte RPSN, celkovou částku, poplatky, zajištění, pojištění a pravidla při prodeji nebo předčasném splacení."
+   ]
+  ],
+  "stred_h": "Autoúvěr, nebo leasing?",
+  "stred_id": "porovnani",
+  "stred_p": "Jedno řešení není automaticky lepší pro každého. Rozhoduje, zda chcete být vlastníkem vozidla od začátku, jakou máte hotovost a jaké podmínky nabízí konkrétní poskytovatel.",
+  "seznam_h": "U autoúvěru prověřujte",
+  "seznam": [
+   "RPSN a celkovou částku, kterou zaplatíte,",
+   "výši a počet splátek,",
+   "zpracovatelské a další poplatky,",
+   "požadavky na povinné ručení a havarijní pojištění,",
+   "zajištění úvěru a vlastnictví vozidla,",
+   "možnost předčasného splacení nebo prodeje auta."
+  ],
+  "poznamky": [
+   {
+    "id": "splatka",
+    "h": "Pozor na nízkou měsíční splátku",
+    "p": "Delší splácení může snížit měsíční výdaj, ale zvýšit celkové náklady. Nízká splátka může být způsobena i poslední zvýšenou platbou."
+   }
+  ],
+  "model": {
+   "h": "Modelový rámec autoúvěru",
+   "cena": 625000,
+   "akontace": 20,
+   "doba": 60,
+   "radky": [
+    [
+     "Cena vozidla",
+     "625 000 Kč"
+    ],
+    [
+     "Vlastní zdroje",
+     "125 000 Kč"
+    ],
+    [
+     "Výše úvěru",
+     "500 000 Kč"
+    ],
+    [
+     "Doba splácení",
+     "60 měsíců"
+    ]
+   ],
+   "pozn": "Bez konkrétní úrokové sazby, RPSN, poplatků a pojištění nelze určit skutečnou splátku ani celkové náklady.",
+   "odkaz": "Odhadnout měsíční rozpočet"
+  },
+  "faq_h": "Nejčastější otázky o autoúvěru",
+  "faq": [
+   [
+    "Jsem u autoúvěru vlastníkem auta?",
+    "U mnoha produktů ano, ale poskytovatel může použít zajištění nebo specifický zápis v dokladech. Rozhoduje úvěrová dokumentace."
+   ],
+   [
+    "Potřebuji u autoúvěru akontaci?",
+    "Některé autoúvěry umožňují financovat celou cenu, u jiných jsou vlastní zdroje podmínkou nebo zlepší parametry. Výsledek závisí na klientovi a vozidle."
+   ],
+   [
+    "Mohu auto během splácení prodat?",
+    "Záleží na zajištění úvěru a smluvních podmínkách. Před prodejem si vyžádejte souhlas nebo vyčíslení zůstatku, pokud ho poskytovatel vyžaduje."
+   ],
+   [
+    "Je autoúvěr výhodnější než leasing?",
+    "Nedá se to určit jen podle názvu produktu. Je třeba porovnat stejnou cenu auta, vlastní zdroje, dobu splácení, pojištění, poplatky a celkovou částku."
+   ]
+  ],
+  "souv_h": "Porovnejte další možnosti",
+  "souv": [
+   [
+    "Leasing na auto",
+    "leasing-na-auto"
+   ],
+   [
+    "Auto na splátky",
+    "auto-na-splatky"
+   ],
+   [
+    "Autoúvěr pro firmu",
+    "financovani-auta-pro-firmy"
+   ]
+  ],
+  "cta": {
+   "h": "Ověřte si autoúvěr na konkrétním vozidle.",
+   "p": "Stačí cena auta, základní údaje o příjmu nebo podnikání a představa o vlastních zdrojích.",
+   "btn": "Ověřit financování",
+   "href": "kalkulacka#poptavka"
+  }
+ }
+}

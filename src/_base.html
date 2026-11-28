@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ titulek or (site.nazev ~ ' – financování auta, leasing a autoúvěr') }}</title>
+<meta name="description" content="{{ popis or site.popis }}">
+{% if site.navrh or noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta name="theme-color" content="{{ site.theme_color }}">
+<link rel="canonical" href="{{ site.url }}{{ cesta or '' }}">
+<link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="{{ titulek or site.nazev }}">
+<meta property="og:description" content="{{ popis or site.popis }}">
+<meta property="og:url" content="{{ site.url }}{{ cesta or '' }}">
+{% if og_url %}<meta property="og:image" content="{{ og_url }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
+<link rel="preload" href="{{ base }}fonts/FunnelDisplay-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ base }}fonts/FunnelSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('css/fonts.css') }}">
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+{% block head %}{% endblock %}
+{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}
+</head>
+<body class="{% block telo %}{% endblock %}">
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<header class="hlavicka">
+  <div class="wrap hlavicka-in">
+    <a href="{{ url('') }}" class="logo" aria-label="{{ site.nazev }} – úvod"><img src="{{ asset('logo-dark.svg') }}" alt="{{ site.nazev }}" width="278" height="44"></a>
+    <nav class="nav" aria-label="Hlavní">
+      {% for n in site.nav %}<a href="{{ url(n.href) }}"{% if cesta and cesta.startswith(n.href ~ '/') %} aria-current="page"{% endif %}>{{ n.text }}</a>{% endfor %}
+    </nav>
+    <a class="cedulka" href="{{ url('kalkulacka') }}" data-cedulka>
+      <span class="cedulka-k" data-cedulka-k>Orientační splátka</span>
+      <span class="cedulka-v" data-cedulka-v>Spočítat&nbsp;→</span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger-car" aria-hidden="true"></span><span class="burger-t">Menu</span></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Trasa webem">
+    <ol class="menu-trasa">
+      {% for t in site.trasa %}<li{% if (cesta or '') == (t.href ~ '/' if t.href else '') %} class="je-tu"{% endif %}><a href="{{ url(t.href) }}">{{ t.text }}</a></li>{% endfor %}
+    </ol>
+  </nav>
+  <p class="menu-kontakt"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>
+</div>
+<main id="obsah">
+{% block obsah %}{% endblock %}
+</main>
+<footer class="paticka">
+  <div class="wrap">
+    <nav class="paticka-trasa" aria-label="Mapa webu">
+      <ol>
+        {% for t in site.trasa %}<li><a href="{{ url(t.href) }}">{{ t.text }}</a></li>{% endfor %}
+        <li><a href="{{ url('leasing-pro-zamestnance') }}">Pro zaměstnance</a></li>
+        <li><a href="{{ url('leasing-pro-osvc') }}">Pro OSVČ</a></li>
+        <li><a href="{{ url('financovani-auta-pro-firmy') }}">Pro firmy</a></li>
+      </ol>
+    </nav>
+    <div class="paticka-mrizka">
+      <div class="paticka-znacka">
+        <img src="{{ asset('logo-dark.svg') }}" alt="{{ site.nazev }}" width="278" height="44" loading="lazy">
+        <p>Financování auta přehledně. Leasing, autoúvěr a pojištění pro zaměstnance, OSVČ i firmy.</p>
+      </div>
+      <div class="paticka-kontakt">
+        <p class="paticka-nadpis">Ozvěte se</p>
+        <p><a class="paticka-tel" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><br>
+        <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>
+        <p class="paticka-mala">Na novou poptávku reagujeme obvykle do 30 minut během pracovní doby.</p>
+      </div>
+      <div class="paticka-pravni">
+        <p class="paticka-nadpis">Provozovatel</p>
+        <p>{{ site.firma }}, {{ site.kontakt.adresa.ulice }}, {{ site.kontakt.adresa.psc }} {{ site.kontakt.adresa.mesto }}, IČO 140 78 589. {{ site.sp_zn }}</p>
+        <p class="paticka-mala">Kalkulace na webu jsou orientační a nejsou nabídkou. Konečné podmínky vždy určuje konkrétní poskytovatel po posouzení žádosti.</p>
+      </div>
+    </div>
+    <p class="paticka-spodek"><span>© 2026 {{ site.firma }}</span><span>Lízingovka.cz · lizingovka.sk</span></p>
+  </div>
+</footer>
+<script src="{{ asset('js/main.js') }}" defer></script>
+</body>
+</html>

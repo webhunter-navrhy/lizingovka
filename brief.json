@@ -1,0 +1,633 @@
+{
+ "slug": "lizingovka",
+ "zdroj_url": "https://lizingovka.cz",
+ "firma": "Lízingovka",
+ "obor": [
+  "finanční zprostředkování – leasing a úvěr na auto, pojištění vozidel"
+ ],
+ "ico": "14078589",
+ "ares": {
+  "nazev": "Network vision s.r.o.",
+  "ico": "14078589",
+  "sidlo": "č.p. 166, 763 25 Újezd",
+  "spisova_znacka": "C 151434 vedená u Krajského soudu v Brně",
+  "dic": null,
+  "zdroj": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/14078589"
+ },
+ "kontakty": {
+  "emaily": [
+   "info@lizingovka.cz",
+   "office@lizingovka.sk"
+  ],
+  "telefony": [
+   "+420 604 887 950"
+  ],
+  "adresa": "Újezd 166, 763 25 Újezd (sídlo dle ARES a patičky webu)",
+  "socialni_site": [],
+  "zdroj": "https://www.lizingovka.cz/kontakt + patička webu"
+ },
+ "logo": {
+  "soubor": "static/logo-dark.svg",
+  "svetle": "static/logo-light.svg",
+  "zdroj": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305b_Logo-Dark.svg",
+  "zdroj_svetle": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53305c_Logo-Light.svg",
+  "rozmery": [
+   278,
+   44
+  ],
+  "pozn": "text #1C1C1C, G v #9B00FF; nepřekresleno"
+ },
+ "barvy": {
+  "css_promenne": {
+   "primary": "#9b00ff",
+   "secondary": "#c4f432"
+  },
+  "z_css": [
+   "#9b00ff",
+   "#743af5",
+   "#19191e",
+   "#232629",
+   "#160042",
+   "#c5ed39"
+  ],
+  "z_loga": [],
+  "theme_color": null,
+  "doporucene": [
+   "#9b00ff",
+   "#c4f432",
+   "#743af5"
+  ],
+  "pouzite": {
+   "brand": "#9B00FF",
+   "akcent": "#C4F432",
+   "sekundarni": "#743AF5",
+   "pozadi": "#F6F1EA (teplý krém – náš návrh)",
+   "inkoust": "#1C1C1C (z loga)"
+  }
+ },
+ "fotky": [
+  {
+   "soubor": "podklady/foto/foto-01.png",
+   "url": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce53309f_gigi-hero-concept-v1.png",
+   "sirka": 1024,
+   "vyska": 1536,
+   "alt": "Maskot Lízingovky, průvodce financováním auta."
+  },
+  {
+   "soubor": "podklady/foto/foto-02.png",
+   "url": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a5_gigi-document-advisor-v1.png",
+   "sirka": 1024,
+   "vyska": 1536,
+   "alt": "Povinné ručení"
+  },
+  {
+   "soubor": "podklady/foto/foto-03.png",
+   "url": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a7_gigi-protection-v1.png",
+   "sirka": 1024,
+   "vyska": 1536,
+   "alt": "Havarijní pojištění vozidla"
+  },
+  {
+   "soubor": "podklady/foto/foto-04.png",
+   "url": "https://cdn.prod.website-files.com/6aea28ed33f971c6ce532c72/6aea28ed33f971c6ce5330a8_GIGI%20%E2%80%93%20porad%C5%88a%20financovania%20auta",
+   "sirka": 1536,
+   "vyska": 1024,
+   "alt": "Vozidlá financované cez Lízingovku"
+  },
+  {
+   "soubor": "podklady/foto/foto-05.png",
+   "url": "https://s3.amazonaws.com/webflow-prod-assets/66ddf147d72eb33f27fc6272/6ac2984e6c88a65b17886a31_gigi-form-welcome-v1-p-500.png",
+   "sirka": 500,
+   "vyska": 414,
+   "alt": "GIGI"
+  }
+ ],
+ "fakta": [
+  {
+   "typ": "h1",
+   "text": "Financování auta, které dává smysl.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "do 30 min.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Spočítejte si orientační splátku",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Pojištění vyřídíme společně s financováním.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Povinné ručení",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Havarijní pojištění",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "K autu vyřídíme i pojištění.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Povinné ručení",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Havarijní pojištění",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Pošlete VIN a připravíme první nabídku.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Zkušenosti našich klientů",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Auto na splátky. Jasně a bez komplikací.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Pro zaměstnance",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Pro OSVČ",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Pro firmy",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "K financování ve třech krocích.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Nastavíte si rozpočet",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Porovnáme možnosti",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Vyberete si řešení",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Jedno zadání. Více možností.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Časté otázky o financování auta",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Další důležité otázky před financováním auta",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Dá se financovat auto bez akontace?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Dá se financovat auto bez dokládání příjmu?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Mohu žádat i se záznamem v registru?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Je financování možné ve zkušební době?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Může žádat nový OSVČ nebo firma?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Lze financovat ojeté auto nebo koupi od soukromé osoby?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Na jak dlouho lze auto financovat?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Co ovlivňuje výslednou splátku a celkovou cenu?",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Vyberte si cestu k novému autu.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Auto na splátky",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Leasing auta",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Autoúvěr",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Rozhodujte se o autě s lepšími informacemi.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Rozhodujte se s lepšími informacemi.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Jak funguje leasing a podle čeho vybrat nabídku",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Kdy je leasing bez akontace opravdu výhodný",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h3",
+   "text": "Podmínky a doklady při financování pro podnikatele",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "h2",
+   "text": "Udělejte první krok. Zbytek vyřešíme společně.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Porovnáme možnosti leasingu a autoúvěru. Obvykle se ozveme do 30 minut během pracovní doby.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Orientační výpočet bez registrace • Nabídka podle vaší situace",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Výpočet představuje financovanou částku rozdělenou na počet měsíců. Nezahrnuje úroky, poplatky ani pojištění; skutečnou splátku určí konkrétní poskytovatel.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Povinné ručení, havarijní pojištění i GAP v jedné nabídce.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pojištění odpovědnosti za škodu při provozu vozidla.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ochrana vozidla při nehodě, krádeži či živelní události.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ochrana před finanční ztrátou při totální škodě nebo krádeži.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Přesný rozsah ochrany, výluky a cena závisí na konkrétním produktu a pojišťovně.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pomůžeme i s povinným ručením, havarijním pojištěním a GAP.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pojištění odpovědnosti za škodu způsobenou provozem vašeho vozidla.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ochrana vozidla při nehodě, krádeži, živelní události nebo dalších sjednaných rizicích.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ochrana před finanční ztrátou při totální škodě nebo krádeži podle podmínek pojistky.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Přesný rozsah ochrany, výluky a cena závisí na konkrétním produktu a pojišťovně.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Stačí jméno, kontakt a VIN. Doklady či další údaje si vyžádáme, až bude mít smysl pokračovat.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Odesláním formuláře berete na vědomí, že vaše údaje zpracovává Network vision s.r.o. za účelem vyřízení vaší žádosti. Více v Zásadách ochrany osobních údajů.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Zkušenosti zákazníků, kteří s námi řešili financování svého vozidla.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "„Potřeboval jsem rychle řešit nový vůz a Lízingovka byla perfektní volba. Rychlý proces, skvělé podmínky.“",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "„Profesionální přístup a vše vyřízené bez starostí. Jednoznačně doporučuji!“",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pomůžeme najít možnosti financování, které dávají smysl právě vám.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Financování auta pro každodenní život. Srozumitelně a podle vašich možností.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Řešení pro podnikatele, kteří potřebují auto do práce i k osobnímu využití.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Financování vozidla podle potřeb vaší společnosti a individuálního posouzení.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Víte, co se děje od prvního výpočtu až po výběr vhodné nabídky.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Vyplníte údaje o sobě a autu. My prověříme možnosti.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Nemusíte sami obcházet poskytovatele ani porovnávat podmínky bez kontextu.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "U finančního leasingu bývá vlastníkem vozidla poskytovatel až do splnění podmínek smlouvy. U autoúvěru můžete být vlastníkem od začátku, vozidlo však může být zajištěno zástavním právem, zajišťovacím převodem nebo jiným omezením. Rozhodují konkrétní smlouva a údaje v evidenci vozidel. Porovnáme možnosti leasingu i autoúvěru. Schválení a konečné podmínky vždy určuje konkrétní poskytovatel po posouzení vaší situace.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Povinné ručení je zákonnou povinností při provozu vozidla. Havarijní pojištění může být povinnou podmínkou finančního leasingu i některých autoúvěrů, u jiných produktů může být dobrovolné. Pojištění schopnosti splácet a GAP závisí na konkrétní nabídce. Před podpisem si ověřte, která pojištění jsou povinná a zda jsou zahrnuta ve splátce.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Při kompletních podkladech může rozhodnutí přijít v řádu desítek minut až jednoho pracovního dne. U podnikatelů, při ověřování příjmu, záznamu v registru nebo u specifického vozidla může posouzení trvat déle. Čas ani schválení nelze předem zaručit.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Předčasné splacení bývá možné po vyžádání písemného vyčíslení a podle podmínek smlouvy. U spotřebitelského úvěru se uplatňují zákonná pravidla; u finančního leasingu a firemního financování se postup liší. Prodej vozidla během splácení může vyžadovat souhlas vlastníka nebo financující společnosti a vypořádání závazku.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Obvykle potřebujete občanský průkaz, žádost a údaje o vozidle či prodejci. Poskytovatel může příjem ověřit elektronicky nebo si vyžádat potvrzení o příjmu, výpisy z účtu či daňové přiznání. U OSVČ a firem se doplňují údaje o podnikání a oprávněné osobě. Řidičský průkaz není univerzálně povinný; přesné doklady závisí na poskytovateli.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Některé bankovní i nebankovní produkty umožňují akontaci od 0 %. Neznamená to automatické schválení ani nulové vedlejší náklady. Posuzuje se příjem, stávající závazky, cena, stáří vozidla a požadavky konkrétního poskytovatele.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Někdy není potřeba papírové potvrzení od zaměstnavatele, pokud si poskytovatel příjem ověří elektronicky nebo z jiných podkladů. Neznamená to financování bez prověření schopnosti splácet.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Záznam v registru neznamená vždy stejný výsledek. Záleží na jeho typu, aktuálnosti, výši závazků a pravidlech poskytovatele. Aktivní prodlení, exekuce nebo vážné problémy se splácením mohou vést k zamítnutí.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Možnost závisí na poskytovateli. Někteří požadují ukončenou zkušební dobu nebo minimální čas u zaměstnavatele; jiní hodnotí příjem, předchozí pracovní historii, akontaci a celkovou bonitu.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ano, žádost podat lze, ale pravidla nejsou jednotná. Někde se vyžaduje uzavřené zdaňovací období nebo i delší podnikatelská historie, jinde rozhodují obraty, výpisy, akontace či další zajištění.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Ojeté vozidlo lze financovat, pokud ho poskytovatel akceptuje podle stáří, stavu, původu a kupní ceny. Koupě od soukromé osoby není dostupná u každého produktu; některé společnosti spolupracují pouze se smluvními prodejci.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Doba splácení se liší podle poskytovatele, typu produktu a stáří vozidla. Na trhu existují produkty přibližně od 6 do 96 měsíců, některé však nabízejí například jen 24 až 84 měsíců. Delší splatnost může snížit splátku, ale zvýšit celkové náklady.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Zejména cena vozidla, akontace, doba splácení, úrok, poplatky, pojištění a případná poslední zvýšená splátka. U spotřebitelského úvěru sledujte také RPSN a celkovou částku k zaplacení. Online kalkulace bez úroku je jen orientační základ.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Porovnejte auto na splátky, leasing a autoúvěr podle vlastnictví vozidla, akontace a celkových nákladů.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Praktický přehled financování nového i ojetého auta pro zaměstnance, OSVČ a firmy.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Vysvětlení akontace, vlastnictví, splátek a podmínek u finančního leasingu vozidla.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Úvěr na auto s jasným porovnáním vlastnictví, dokladů, pojištění a předčasného splacení.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Praktické odpovědi o leasingu, splátkách a financování auta bez zbytečného poučování.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Praktické odpovědi na otázky, které klienti řeší před financováním auta.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Vyplňte údaje o sobě a autu. Připravíme vám konkrétní nabídku.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Network vision s.r.o., Újezd 166, 763 25 Újezd, IČO 140 78 589. Zapsána v obchodním rejstříku vedeném Krajským soudem v Brně, sp. zn. C 151434.",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "fakt",
+   "text": "Na novou poptávku reagujeme do 30 minut během pracovní doby",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "fakt",
+   "text": "Zpracování žádosti 0 Kč",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "fakt",
+   "text": "Doba financování 12–96 měsíců",
+   "zdroj": "https://www.lizingovka.cz/ + /kalkulacka"
+  },
+  {
+   "typ": "fakt",
+   "text": "Akontace od 0 %",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "fakt",
+   "text": "Kalkulačka = financovaná částka / počet měsíců, bez úroků, poplatků a pojištění",
+   "zdroj": "https://www.lizingovka.cz/ (blok kalkulačky)"
+  },
+  {
+   "typ": "fakt",
+   "text": "Pro zaměstnance, OSVČ i firmy; nová i ojetá vozidla",
+   "zdroj": "https://www.lizingovka.cz/"
+  },
+  {
+   "typ": "fakt",
+   "text": "Podstránky: auto-na-splatky, leasing-na-auto, autouver, pojisteni-auta, leasing-pro-zamestnance, leasing-pro-osvc, financovani-auta-pro-firmy, caste-otazky, kalkulacka, kontakt",
+   "zdroj": "https://www.lizingovka.cz/ (navigace)"
+  }
+ ],
+ "chybi": [
+  "skutečné fotky klientů / předaných aut (zatím CC0 ilustrační + maskot GIGI)",
+  "seznam spolupracujících poskytovatelů (leasingové společnosti, banky, pojišťovny)",
+  "registrace ČNB jako zprostředkovatel (povinná informace pro úvěry) – na webu nenalezena",
+  "DIČ (ARES neuvádí)",
+  "rozpor adres: patička Újezd 166 vs. Plzeň v návrhu zásad ochrany údajů",
+  "endpoint formulářů (zatím demo režim)",
+  "úrokové sazby / RPSN záměrně neuvádíme – kalkulačka jen orientační základ jako na původním webu",
+  "otevírací / pracovní doba (zmiňují „během pracovní doby“, ale neuvádí ji)"
+ ],
+ "popis_webu": "Porovnáme možnosti financování nového i ojetého auta. Leasing, autoúvěr, orientační kalkulačka a individuální posouzení na jednom místě.",
+ "recenze": [
+  {
+   "text": "Skvělá práce, vše proběhlo hladce. Děkuji.",
+   "autor": "Jan Maruška",
+   "vuz": "Mercedes GLC",
+   "zdroj": "lizingovka.cz"
+  },
+  {
+   "text": "Potřeboval jsem rychle řešit nový vůz a Lízingovka byla perfektní volba. Rychlý proces, skvělé podmínky.",
+   "autor": "Jiří Pospíšil",
+   "vuz": "Tesla Model 3",
+   "zdroj": "lizingovka.cz"
+  },
+  {
+   "text": "Profesionální přístup a vše vyřízené bez starostí. Jednoznačně doporučuji!",
+   "autor": "Zuzana Mihálová",
+   "vuz": "Audi A4",
+   "zdroj": "lizingovka.cz"
+  }
+ ],
+ "fotky_navrh": [
+  {
+   "soubor": "img/alej-hory.jpg",
+   "zdroj": "Wikimedia Commons – Backplates Sunny Country Road 12, Grzegorz Wronkowski / Poly Haven, CC0"
+  },
+  {
+   "soubor": "img/alej-louka.jpg",
+   "zdroj": "Commons – Sunny Country Road 10, Poly Haven, CC0"
+  },
+  {
+   "soubor": "img/alej-vesnice.jpg",
+   "zdroj": "Commons – Sunny Country Road 01, Poly Haven, CC0"
+  },
+  {
+   "soubor": "img/alej-udoli.jpg",
+   "zdroj": "Commons – Sunny Country Road 09, Poly Haven, CC0"
+  },
+  {
+   "soubor": "img/ridicka.jpg",
+   "zdroj": "StockSnap DNN9Y40MVO, CC0"
+  },
+  {
+   "soubor": "img/predani-klicu.jpg",
+   "zdroj": "StockSnap F2QIF4C8DI, CC0"
+  },
+  {
+   "soubor": "img/gigi-*.png",
+   "zdroj": "maskot GIGI z lizingovka.cz (Webflow CDN)"
+  }
+ ]
+}

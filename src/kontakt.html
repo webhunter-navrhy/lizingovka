@@ -1,0 +1,38 @@
+{% extends "_base.html" %}
+{% set cesta = 'kontakt/' %}
+{% set titulek = 'Kontakt | Lízingovka' %}
+{% set popis = 'Zavolejte nebo napište. Na novou poptávku reagujeme obvykle do 30 minut během pracovní doby. Provozovatel Network vision s.r.o.' %}
+{% block telo %}str-pod str-kontakt{% endblock %}
+{% block obsah %}
+<section class="pod-hero">
+  <div class="pod-hero-text">
+    <p class="nadtitul">Kontakt</p>
+    <h1>Zavolejte, napište, nebo rovnou pošlete poptávku.</h1>
+    <p class="perex">Na novou poptávku reagujeme obvykle do 30 minut během pracovní doby. Projdeme s vámi možnosti financování i pojištění.</p>
+    <dl class="kontakt-radky">
+      <div><dt>Telefon</dt><dd><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></dd></div>
+    </dl>
+  </div>
+  <figure class="pod-hero-foto">{{ img('alej-udoli.jpg', 'Alej stromů podél silnice v údolí', sizes='(max-width: 820px) 100vw, 50vw', eager=true) }}</figure>
+</section>
+<div class="wrap">{% include "_trasa.html" %}</div>
+
+<section class="sekce" aria-labelledby="napiste-h">
+  <div class="wrap poj-mrizka">
+    <div>
+      <h2 id="napiste-h">Napište nám</h2>
+      <p>Stačí pár slov o tom, jaké auto řešíte a jaké financování si představujete. Doklady si vyžádáme, až bude mít smysl pokračovat.</p>
+      <div class="provozovatel">
+        <p class="nadtitul">Provozovatel</p>
+        <p><strong>{{ site.firma }}</strong><br>{{ site.kontakt.adresa.ulice }}, {{ site.kontakt.adresa.psc }} {{ site.kontakt.adresa.mesto }}<br>IČO 140 78 589</p>
+        <p class="drobne">{{ site.sp_zn }}</p>
+      </div>
+      <p>Chcete rovnou spočítat splátku? <a href="{{ url('kalkulacka') }}">Otevřít kalkulačku</a>.</p>
+    </div>
+    <div class="karta-form">
+      {% with f_vin=false, f_tlacitko='Odeslat zprávu' %}{% include "_formular.html" %}{% endwith %}
+    </div>
+  </div>
+</section>
+{% endblock %}

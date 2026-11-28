@@ -1,0 +1,16 @@
+{% extends "_base.html" %}
+{% from "_kalkulacka.html" import silnice_mala %}
+{% set titulek = 'Stránka nenalezena – ' ~ site.nazev %}
+{% set noindex = true %}
+{% block telo %}str-pod{% endblock %}
+{% block obsah %}
+<section class="kalk-hero str-404">
+  <div class="wrap">
+    <p class="nadtitul">Chyba 404</p>
+    <h1>Tady silnice končí.</h1>
+    <p class="perex">Adresa možná změnila místo. Vraťte se na trasu:</p>
+    {% include "_trasa.html" %}
+    <div class="akce"><a class="tl" href="{{ url('') }}">Zpět na úvod <span aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+{% endblock %}

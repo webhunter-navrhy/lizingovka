@@ -1,0 +1,101 @@
+{% from "_ikony.html" import ik %}<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ titulek or (site.nazev ~ ' – financování auta, leasing a autoúvěr') }}</title>
+<meta name="description" content="{{ popis or site.popis }}">
+{% if site.navrh or noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta name="theme-color" content="{{ site.theme_color }}">
+<link rel="canonical" href="{{ site.url }}{{ cesta or '' }}">
+<link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="{{ titulek or site.nazev }}">
+<meta property="og:description" content="{{ popis or site.popis }}">
+<meta property="og:url" content="{{ site.url }}{{ cesta or '' }}">
+{% if og_url %}<meta property="og:image" content="{{ og_url }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
+<link rel="preload" href="{{ base }}fonts/Onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ base }}fonts/Onest-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('css/lz.css') }}">
+{% block head %}{% endblock %}
+{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<div class="lista">
+  <div class="wrap lista-in">
+    <p class="lista-motto"><strong>Lízingovka.</strong> Financování auta přehledně.</p>
+    <ul class="lista-kontakt">
+      <li><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ ik('telefon') }}{{ site.kontakt.telefon }}</a></li>
+      <li><a href="mailto:{{ site.kontakt.email }}">{{ ik('mail') }}{{ site.kontakt.email }}</a></li>
+      <li><a class="lista-wa" href="{{ site.whatsapp.url }}" rel="noopener">{{ ik('whatsapp') }}WhatsApp</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="hlava" data-hlava>
+  <div class="wrap hlava-in">
+    <a href="{{ url('') }}" class="logo" aria-label="{{ site.nazev }} – úvod"><img src="{{ asset('logo-dark.svg') }}" alt="{{ site.nazev }}" width="278" height="44"></a>
+    <nav class="nav" aria-label="Hlavní">
+      {% for n in site.nav %}<a href="{{ url(n.href) }}">{{ n.text }}</a>{% endfor %}
+    </nav>
+    <a class="tl tl-lime tl-hlava" href="{{ url('') }}#kalkulacka">{{ ik('kalkulacka') }}Kalkulačka</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mobilmenu" aria-label="Menu">{{ ik('menu', 'ik ik-otevrit') }}{{ ik('zavrit', 'ik ik-zavrit') }}</button>
+  </div>
+  <div class="mobilmenu" id="mobilmenu" hidden>
+    <nav aria-label="Menu">
+      {% for n in site.nav %}<a href="{{ url(n.href) }}">{{ n.text }}{{ ik('sipka') }}</a>{% endfor %}
+    </nav>
+    <a class="tl tl-lime" href="{{ url('') }}#kalkulacka">{{ ik('kalkulacka') }}Spočítat splátku</a>
+    <p class="mobilmenu-kontakt"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ ik('telefon') }}{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ ik('mail') }}{{ site.kontakt.email }}</a></p>
+  </div>
+</header>
+
+<main id="obsah">
+{% block obsah %}{% endblock %}
+</main>
+
+<footer class="pata">
+  <div class="wrap">
+    <div class="pata-mrizka">
+      <div class="pata-znacka">
+        <img src="{{ asset('logo-light.svg') }}" alt="{{ site.nazev }}" width="278" height="44" loading="lazy">
+        <p>Financování auta přehledně. Porovnáme možnosti leasingu a autoúvěru pro zaměstnance, OSVČ i firmy.</p>
+        <a class="tl tl-lime" href="{{ url('') }}#kalkulacka">Spočítat splátku{{ ik('sipka') }}</a>
+      </div>
+      <nav class="pata-sloupec" aria-label="Financování">
+        <p class="pata-nadpis">Financování</p>
+        <a href="{{ url('auto-na-splatky') }}">Auto na splátky</a>
+        <a href="{{ url('leasing-na-auto') }}">Leasing auta</a>
+        <a href="{{ url('autouver') }}">Autoúvěr</a>
+        <a href="{{ url('pojisteni-auta') }}">Pojištění</a>
+        <a href="{{ url('kalkulacka') }}">Kalkulačka</a>
+      </nav>
+      <nav class="pata-sloupec" aria-label="Pro koho">
+        <p class="pata-nadpis">Pro koho</p>
+        <a href="{{ url('leasing-pro-zamestnance') }}">Pro zaměstnance</a>
+        <a href="{{ url('leasing-pro-osvc') }}">Pro OSVČ</a>
+        <a href="{{ url('financovani-auta-pro-firmy') }}">Pro firmy</a>
+        <a href="{{ url('caste-otazky') }}">Časté otázky</a>
+      </nav>
+      <div class="pata-sloupec">
+        <p class="pata-nadpis">Kontakt</p>
+        <a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a>
+        <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>
+        <a href="{{ site.whatsapp.url }}" rel="noopener">WhatsApp {{ site.whatsapp.cislo }}</a>
+        <span class="pata-mala">Obvykle se ozveme do 30 minut během pracovní doby.</span>
+      </div>
+    </div>
+    <div class="pata-spodek">
+      <p>{{ site.firma }}, {{ site.kontakt.adresa.ulice }}, {{ site.kontakt.adresa.psc }} {{ site.kontakt.adresa.mesto }}, IČO 140 78 589. {{ site.sp_zn }}</p>
+      <p class="pata-odkazy"><a href="{{ url('kontakt') }}">Podmínky zpracování osobních údajů</a><a href="{{ url('kontakt') }}">Zásady ochrany osobních údajů</a><span>© 2026 {{ site.nazev }}</span></p>
+    </div>
+  </div>
+</footer>
+<script src="{{ asset('js/lz.js') }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{# Signature: silnice, kde každá čárka = jedna měsíční splátka. Poctivě jako originál: financovaná částka / počet měsíců, bez úroků. #}
+{% macro kalkulacka(id, akmax=50, akstep=10, dmin=36, dmax=84, dstep=12, cena=450000, ak=10, doba=60, plna=false) %}
+{% set fin = cena - (cena * ak // 100) %}
+<div class="kalk{% if plna %} kalk-plna{% endif %}" data-kalk id="{{ id }}">
+  <div class="kalk-mrizka">
+    <div class="kalk-ovl">
+      {% if plna %}
+      <fieldset class="pole pole-typ">
+        <legend>Typ vozidla</legend>
+        <div class="typy">
+          {% for t in ['Osobní', 'Motocykl', 'Užitkové', 'Jiné'] %}<label><input type="radio" name="{{ id }}-typ" value="{{ t }}" data-typ{% if loop.first %} checked{% endif %}><span>{{ t }}</span></label>{% endfor %}
+        </div>
+      </fieldset>
+      {% endif %}
+      <div class="pole">
+        <div class="pole-hlava"><label for="{{ id }}-cena">Cena vozidla s DPH</label>
+          <span class="pole-cislo"><input id="{{ id }}-cena" type="text" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(cena).replace(',', ' ') }}" data-cena><span aria-hidden="true">Kč</span></span></div>
+        <input type="range" min="0" max="1000" step="1" value="527" data-cena-r aria-label="Cena vozidla" aria-valuetext="{{ '{:,}'.format(cena).replace(',', ' ') }} Kč">
+        <div class="pole-meze" aria-hidden="true"><span>25 tis.</span><span>6 mil. Kč</span></div>
+      </div>
+      <div class="pole">
+        <div class="pole-hlava"><label for="{{ id }}-ak">Akontace</label><output for="{{ id }}-ak" data-ak-v>{{ ak }} %</output></div>
+        <input id="{{ id }}-ak" type="range" min="0" max="{{ akmax }}" step="{{ akstep }}" value="{{ ak }}" data-ak>
+        <div class="pole-meze" aria-hidden="true"><span>0 %</span><span>{{ akmax }} %</span></div>
+      </div>
+      <div class="pole">
+        <div class="pole-hlava"><label for="{{ id }}-doba">Doba splácení</label><output for="{{ id }}-doba" data-doba-v>{{ doba }} měsíců</output></div>
+        <input id="{{ id }}-doba" type="range" min="{{ dmin }}" max="{{ dmax }}" step="{{ dstep }}" value="{{ doba }}" data-doba>
+        <div class="pole-meze" aria-hidden="true"><span>{{ dmin }}</span><span>{{ dmax }} měsíců</span></div>
+      </div>
+    </div>
+    <div class="kalk-vysl">
+      <p class="kalk-vysl-k">Orientační měsíční základ</p>
+      <p class="kalk-cislo" aria-live="polite"><span data-splatka>{{ '{:,}'.format((fin / doba)|round|int).replace(',', ' ') }}</span><span class="kalk-mena">Kč měsíčně</span></p>
+      <dl class="kalk-rozpis">
+        <div><dt>Akontace</dt><dd data-akc>{{ '{:,}'.format(cena * ak // 100).replace(',', ' ') }} Kč</dd></div>
+        <div><dt>Financovaná částka</dt><dd data-fin>{{ '{:,}'.format(fin).replace(',', ' ') }} Kč</dd></div>
+      </dl>
+      <div class="kalk-akce">
+        {% if plna %}<a class="tl tl-lime" href="#poptavka" data-kalk-cta>Pokračovat k nabídce <span aria-hidden="true">→</span></a>
+        {% else %}<a class="tl tl-lime" href="{{ url('kalkulacka') }}#poptavka" data-kalk-cta>Chci přesnou nabídku <span aria-hidden="true">→</span></a>{% endif %}
+        <a class="tl-text" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">nebo zavolat {{ site.kontakt.telefon }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="silnice" data-silnice tabindex="0" role="slider" aria-label="Splátky po měsících – šipkami projdete jednotlivé měsíce" aria-valuemin="1" aria-valuemax="{{ doba }}" aria-valuenow="1">
+    <div class="silnice-najezd" data-najezd style="--ak:{{ ak }}"><span>akontace</span></div>
+    <div class="silnice-cara" data-cara>{% for r in range((doba + 11) // 12) %}<span class="rok" data-rok="{{ r + 1 }}">{% for m in range([12, doba - r * 12]|min) %}<i></i>{% endfor %}</span>{% endfor %}</div>
+  </div>
+  <p class="silnice-cteni" data-cteni>Každá čárka je jedna měsíční splátka. Najeďte na ni nebo silnici projděte šipkami.</p>
+  <p class="kalk-pozn">Výpočet představuje financovanou částku rozdělenou na počet měsíců. Nezahrnuje úroky, poplatky ani pojištění; skutečnou splátku určí konkrétní poskytovatel.</p>
+</div>
+{% endmacro %}
+
+{# Statická silnice pro modelové příklady: akontace = nájezd, čárky = měsíce. #}
+{% macro silnice_mala(doba, ak) %}
+<div class="silnice silnice-mala" aria-hidden="true">
+  <div class="silnice-najezd" style="--ak:{{ ak }}"><span>akontace</span></div>
+  <div class="silnice-cara">{% for r in range((doba + 11) // 12) %}<span class="rok" data-rok="{{ r + 1 }}">{% for m in range([12, doba - r * 12]|min) %}<i></i>{% endfor %}</span>{% endfor %}</div>
+</div>
+{% endmacro %}
+
+{% macro kc(n) %}{{ '{:,}'.format(n|int).replace(',', ' ') }}{% endmacro %}

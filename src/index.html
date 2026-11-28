@@ -1,0 +1,335 @@
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% set titulek = 'Lízingovka – financování auta, leasing a autoúvěr přehledně' %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% block obsah %}
+
+{# 1 · HERO #}
+<section class="hero-obal" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-foto">
+        {{ img('hero-noc.png', 'Auto při noční jízdě pod fialovou oblohou', sizes='(max-width: 820px) 100vw, 1360px', eager=true) }}
+      </div>
+      <div class="hero-zare" aria-hidden="true"></div>
+      <div class="hero-text">
+        <p class="cip">{{ ik('auto') }}Leasing · Autoúvěr · Pojištění</p>
+        <h1 id="hero-h">Financování auta, které <em>dává smysl.</em></h1>
+        <p class="hero-lead">Porovnáme možnosti leasingu a autoúvěru. Obvykle se ozveme do 30 minut během pracovní doby.</p>
+        <div class="hero-akce">
+          <a class="tl tl-fia tl-velke" href="#kalkulacka">Spočítat splátku{{ ik('sipka') }}</a>
+          <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+        </div>
+        <ul class="odznaky">
+          <li>{{ ik('check') }}Nabídky od více poskytovatelů</li>
+          <li>{{ ik('check') }}Možnost akontace od 0&nbsp;%</li>
+          <li>{{ ik('check') }}Pro zaměstnance, OSVČ i firmy</li>
+          <li>{{ ik('check') }}Osobní pomoc během vyřízení</li>
+          <li>{{ ik('check') }}Nová i ojetá vozidla</li>
+        </ul>
+      </div>
+      <figure class="hero-gigi">
+        <span class="hero-gigi-zare" aria-hidden="true"></span>
+        {{ img('gigi-hero.png', 'GIGI, asistentka Lízingovky, s telefonem v ruce', sizes='(max-width: 820px) 70vw, 520px') }}
+        <figcaption class="gigi-bublina"><strong>Ahoj, jsem GIGI.</strong> Orientační výpočet bez registrace · Nabídka podle vaší situace</figcaption>
+      </figure>
+    </div>
+
+    <ul class="fakta" aria-label="Lízingovka v číslech">
+      <li><span class="fakta-ik">{{ ik('mince') }}</span><strong>0&nbsp;Kč</strong><span>zpracování žádosti</span></li>
+      <li><span class="fakta-ik">{{ ik('kalendar') }}</span><strong>12–96</strong><span>měsíců splácení</span></li>
+      <li><span class="fakta-ik">{{ ik('hodiny') }}</span><strong>do 30&nbsp;min.</strong><span>reagujeme na novou poptávku během pracovní doby</span></li>
+    </ul>
+  </div>
+</section>
+
+{# 2 · KALKULAČKA #}
+<section class="sekce kalk-sekce" id="kalkulacka" aria-labelledby="kalk-h">
+  <div class="wrap kalk-mrizka">
+    <div class="kalk-uvod">
+      <p class="eyebrow">Začněte bez zbytečného čekání</p>
+      <h2 id="kalk-h">Spočítejte si orientační splátku</h2>
+      <p class="sub">Zadejte cenu auta, akontaci a dobu splácení.</p>
+      <ol class="kalk-kroky">
+        <li><span>1</span>Nastavíte parametry</li>
+        <li><span>2</span>Podíváte se na splátku</li>
+        <li><span>3</span>Požádáte o nabídku</li>
+      </ol>
+      <p class="kalk-pozn">{{ ik('blesk') }}Splátku si spočítáte hned, bez registrace.</p>
+    </div>
+
+    <form class="kalk" data-kalk onsubmit="return false" aria-label="Kalkulačka splátky">
+      <div class="kalk-pole">
+        <div class="pole">
+          <div class="pole-hlava"><label for="k-cena">Cena vozidla</label><span class="pole-hodnota"><input id="k-cena-v" data-cislo="cena" inputmode="numeric" value="450 000" aria-label="Cena vozidla v korunách"><span>Kč</span></span></div>
+          <input type="range" id="k-cena" data-posuvnik="cena" min="100000" max="3000000" step="10000" value="450000">
+          <div class="pole-meze"><span>100 tis.</span><span>3 mil. Kč</span></div>
+        </div>
+        <div class="pole">
+          <div class="pole-hlava"><label for="k-ako">Akontace</label><span class="pole-hodnota"><output data-vystup="akontace">10</output><span>%</span></span></div>
+          <input type="range" id="k-ako" data-posuvnik="akontace" min="0" max="50" step="5" value="10">
+          <div class="pole-meze"><span>0&nbsp;%</span><span>50&nbsp;%</span></div>
+        </div>
+        <div class="pole">
+          <div class="pole-hlava"><label for="k-doba">Doba splácení</label><span class="pole-hodnota"><output data-vystup="doba">60</output><span>měsíců</span></span></div>
+          <input type="range" id="k-doba" data-posuvnik="doba" min="12" max="96" step="12" value="60">
+          <div class="pole-meze"><span>12 měsíců</span><span>96 měsíců</span></div>
+        </div>
+      </div>
+
+      <div class="kalk-vysledek" aria-live="polite">
+        <p class="kv-stitek">Orientační měsíční základ</p>
+        <p class="kv-castka"><strong data-vysledek="splatka">6 750</strong> <span>Kč<br>měsíčně</span></p>
+        <div class="kv-pomer" aria-hidden="true"><span data-pomer></span></div>
+        <dl class="kv-radky">
+          <div><dt><i class="tecka tecka-lime"></i>Akontace</dt><dd data-vysledek="akontace">45 000 Kč</dd></div>
+          <div><dt><i class="tecka tecka-fia"></i>Financovaná částka</dt><dd data-vysledek="financovano">405 000 Kč</dd></div>
+        </dl>
+        <p class="kv-disclaimer">{{ ik('info') }}<span>Výpočet představuje financovanou částku rozdělenou na počet měsíců. Nezahrnuje úroky, poplatky ani pojištění; skutečnou splátku určí konkrétní poskytovatel.</span></p>
+        <div class="kv-akce">
+          <a class="tl tl-lime" href="{{ url('kontakt') }}">Chci přesnou nabídku{{ ik('sipka') }}</a>
+          <a class="tl tl-obrys-svetly" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+{# 3 · POJIŠTĚNÍ #}
+<section class="sekce poj-sekce" id="pojisteni" aria-labelledby="poj-h">
+  <div class="wrap">
+    <div class="poj-hlava">
+      <div>
+        <p class="eyebrow">Pojištění k autu</p>
+        <h2 id="poj-h">Pojištění vyřídíme společně s financováním.</h2>
+        <p class="sub">Povinné ručení, havarijní pojištění i GAP v jedné nabídce.</p>
+      </div>
+      <figure class="poj-gigi">{{ img('gigi-ochrana.png', 'GIGI se štítem a klíči od auta', sizes='(max-width: 820px) 60vw, 380px') }}</figure>
+    </div>
+    <div class="poj-karty">
+      {% set poj_ik = {'povinne': 'stit', 'havarijni': 'auto', 'gap': 'mince'} %}
+      {% set poj_zkr = {'povinne': 'POV', 'havarijni': 'HAV', 'gap': 'GAP'} %}
+      {% for p in data.pojisteni.typy %}
+      <article class="poj-karta{% if loop.index == 2 %} poj-karta-hlavni{% endif %}">
+        <div class="poj-karta-vrch"><span class="ik-box">{{ ik(poj_ik[p.id]) }}</span><span class="poj-zkr">{{ poj_zkr[p.id] }}</span></div>
+        <p class="poj-stitek">{{ p.stitek }}</p>
+        <h3>{{ p.nazev }}</h3>
+        <p>{{ p.kratce }}</p>
+        <ul>{% for b in p.body %}<li>{{ ik('check') }}{{ b }}</li>{% endfor %}</ul>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="poj-pata">
+      <a class="tl tl-tmavy" href="{{ url('pojisteni-auta') }}">Chci nabídku pojištění{{ ik('sipka') }}</a>
+      <a class="tl tl-obrys" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+      <p>{{ ik('info') }}Přesný rozsah ochrany, výluky a cena závisí na konkrétním produktu a pojišťovně.</p>
+    </div>
+  </div>
+</section>
+
+{# 4 · ZKUŠENOSTI #}
+<section class="sekce rec-sekce" aria-labelledby="rec-h">
+  <div class="wrap">
+    <div class="rec-hlava">
+      <div>
+        <p class="eyebrow">Zkušenosti klientů</p>
+        <h2 id="rec-h">Zkušenosti našich klientů</h2>
+        <p class="sub">Zkušenosti zákazníků, kteří s námi řešili financování svého vozidla.</p>
+      </div>
+      <figure class="rec-palec">{{ img('palec.webp', 'Zdvižený palec', sizes='200px') }}</figure>
+    </div>
+    <div class="rec-karty">
+      {% for i in [1, 0, 2] %}{% set r = data.recenze[i] %}
+      <figure class="rec-karta">
+        <div class="rec-vrch"><span class="rec-tag">{{ ik('check') }}Pozitivní zkušenost</span><span class="rec-auto">{{ ik('auto') }}{{ r.auto }}</span></div>
+        <blockquote>„{{ r.text }}“</blockquote>
+        <figcaption><span class="avatar">{{ r.jmeno.split(' ')[0][0] }}{{ r.jmeno.split(' ')[-1][0] }}</span>{{ r.jmeno }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# 5 · PRO KOHO #}
+<section class="sekce koho-sekce" aria-labelledby="koho-h">
+  <div class="wrap">
+    <div class="sekce-hlava">
+      <p class="eyebrow">Financování podle vaší situace</p>
+      <h2 id="koho-h">Auto na splátky. Jasně a bez komplikací.</h2>
+      <p class="sub">Pomůžeme najít možnosti financování, které dávají smysl právě vám.</p>
+    </div>
+    <div class="koho-karty">
+      {% for k in [
+        ('01', 'Pro zaměstnance', 'Financování auta pro každodenní život. Srozumitelně a podle vašich možností.', 'leasing-pro-zamestnance', 'uzivatel'),
+        ('02', 'Pro OSVČ', 'Řešení pro podnikatele, kteří potřebují auto do práce i k osobnímu využití.', 'leasing-pro-osvc', 'kufr'),
+        ('03', 'Pro firmy', 'Financování vozidla podle potřeb vaší společnosti a individuálního posouzení.', 'financovani-auta-pro-firmy', 'budova')] %}
+      <a class="koho-karta" href="{{ url(k[3]) }}">
+        <span class="koho-c">{{ k[0] }}</span>
+        <span class="ik-box ik-box-velky">{{ ik(k[4]) }}</span>
+        <h3>{{ k[1] }}</h3>
+        <p>{{ k[2] }}</p>
+        <span class="odkaz">Zjistit možnosti{{ ik('sipka') }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# 6 · 3 KROKY #}
+<section class="sekce kroky-sekce" aria-labelledby="kroky-h">
+  <div class="wrap kroky-mrizka">
+    <figure class="kroky-foto">
+      <span class="kroky-foto-zare" aria-hidden="true"></span>
+      {{ img('gigi-poradna-auto.png', 'GIGI s tabletem u fialového auta', sizes='(max-width: 820px) 90vw, 600px') }}
+    </figure>
+    <div>
+      <p class="eyebrow">Jednoduchý postup</p>
+      <h2 id="kroky-h">K financování ve třech krocích.</h2>
+      <p class="sub">Víte, co se děje od prvního výpočtu až po výběr vhodné nabídky.</p>
+      <ol class="kroky">
+        <li><span class="krok-c">01</span><div><h3>Nastavíte si rozpočet</h3><p>Splátku si spočítáte hned, bez registrace.</p></div><span class="krok-ik">{{ ik('rozpocet') }}</span></li>
+        <li><span class="krok-c">02</span><div><h3>Porovnáme možnosti</h3><p>Vyplníte údaje o sobě a autu. My prověříme možnosti.</p></div><span class="krok-ik">{{ ik('porovnat') }}</span></li>
+        <li><span class="krok-c">03</span><div><h3>Vyberete si řešení</h3><p>Vyberete si nabídku. S vyřízením vám pomůžeme.</p></div><span class="krok-ik">{{ ik('klic') }}</span></li>
+      </ol>
+      <a class="tl tl-fia" href="#kalkulacka">Začít výpočtem{{ ik('sipka') }}</a>
+    </div>
+  </div>
+</section>
+
+{# 7 · PROČ LÍZINGOVKA #}
+<section class="sekce proc-sekce" aria-labelledby="proc-h">
+  <div class="wrap">
+    <div class="proc">
+      <div class="proc-uvod">
+        <p class="eyebrow eyebrow-svetly">Proč Lízingovka</p>
+        <h2 id="proc-h">Jedno zadání. Více možností.</h2>
+        <p class="sub">Nemusíte sami obcházet poskytovatele ani porovnávat podmínky bez kontextu.</p>
+      </div>
+      <div class="proc-srovnani">
+        <div class="proc-sloupec proc-my">
+          <p class="proc-nadpis"><img src="{{ asset('logo-dark.svg') }}" alt="" width="139" height="22" loading="lazy"><span class="sr">S Lízingovkou</span></p>
+          <ul>
+            <li>{{ ik('check') }}Více možností na jednom místě</li>
+            <li>{{ ik('check') }}Osobní pomoc podle vaší situace</li>
+            <li>{{ ik('check') }}Jasné vysvětlení dalšího postupu</li>
+            <li>{{ ik('check') }}Jednoduchý kontakt během vyřizování</li>
+          </ul>
+        </div>
+        <div class="proc-sloupec proc-sami">
+          <p class="proc-nadpis">Když řešíte vše sami</p>
+          <ul>
+            <li>{{ ik('zavrit') }}Oslovujete poskytovatele jednotlivě</li>
+            <li>{{ ik('zavrit') }}Podmínky porovnáváte vlastními silami</li>
+            <li>{{ ik('zavrit') }}Každý poskytovatel má vlastní proces</li>
+            <li>{{ ik('zavrit') }}Komunikace probíhá na více místech</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# 8 · FAQ #}
+<section class="sekce faq-sekce" aria-labelledby="faq-h">
+  <div class="wrap faq-mrizka">
+    <div class="faq-bok">
+      <p class="eyebrow">Otázky a odpovědi</p>
+      <h2 id="faq-h">Časté otázky o financování auta</h2>
+      <nav class="faq-odkazy" aria-label="Další otázky">
+        <a href="{{ url('caste-otazky') }}">Další otázky a odpovědi{{ ik('sipka') }}</a>
+        <a href="{{ url('leasing-pro-zamestnance') }}">Pro zaměstnance{{ ik('sipka') }}</a>
+        <a href="{{ url('leasing-pro-osvc') }}">Pro OSVČ{{ ik('sipka') }}</a>
+        <a href="{{ url('financovani-auta-pro-firmy') }}">Pro firmy{{ ik('sipka') }}</a>
+      </nav>
+      <a class="faq-kontakt" href="tel:{{ tel }}">
+        <span class="ik-box">{{ ik('telefon') }}</span>
+        <span><small>Nenašli jste odpověď?</small><strong>{{ site.kontakt.telefon }}</strong></span>
+      </a>
+    </div>
+    <div class="faq">
+      {% for o in data.faq.uvod %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary><span class="faq-c">{{ '%02d'|format(loop.index) }}</span><span class="faq-o">{{ o[0] }}</span><span class="faq-plus">{{ ik('plus') }}</span></summary>
+        <div class="faq-odp"><p>{{ o[1] }}</p></div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# 9 · MOŽNOSTI FINANCOVÁNÍ #}
+<section class="sekce moz-sekce" aria-labelledby="moz-h">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava-radek">
+      <div>
+        <p class="eyebrow">Možnosti financování</p>
+        <h2 id="moz-h">Vyberte si cestu k novému autu.</h2>
+      </div>
+      <p class="sub">Porovnejte auto na splátky, leasing a autoúvěr podle vlastnictví vozidla, akontace a celkových nákladů.</p>
+    </div>
+    <div class="moz-karty">
+      {% for m in [
+        ('01', 'Auto na splátky', 'Praktický přehled financování nového i ojetého auta pro zaměstnance, OSVČ a firmy.', 'auto-na-splatky', 'Zjistit možnosti', 'kalkulacka'),
+        ('02', 'Leasing auta', 'Vysvětlení akontace, vlastnictví, splátek a podmínek u finančního leasingu vozidla.', 'leasing-na-auto', 'Jak funguje leasing', 'dokument'),
+        ('03', 'Autoúvěr', 'Úvěr na auto s jasným porovnáním vlastnictví, dokladů, pojištění a předčasného splacení.', 'autouver', 'Porovnat autoúvěr', 'uver')] %}
+      <a class="moz-karta{% if loop.index == 2 %} moz-karta-fia{% endif %}" href="{{ url(m[3]) }}">
+        <div class="moz-vrch"><span class="ik-box ik-box-velky">{{ ik(m[5]) }}</span><span class="moz-c">{{ m[0] }}</span></div>
+        <h3>{{ m[1] }}</h3>
+        <p class="moz-h1">{{ data.produkty[m[3]].h1 }}</p>
+        <p>{{ m[2] }}</p>
+        <span class="odkaz">{{ m[4] }}{{ ik('sipka') }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# 10 · BLOG / PORADNA #}
+<section class="sekce blog-sekce" aria-labelledby="blog-h">
+  <div class="wrap blog-mrizka">
+    <div>
+      <p class="eyebrow">Poradna Lízingovky</p>
+      <h2 id="blog-h">Rozhodujte se o autě s lepšími informacemi.</h2>
+      <p class="sub">Praktické odpovědi o leasingu, splátkách a financování auta bez zbytečného poučování.</p>
+      <a class="tl tl-obrys" href="https://www.lizingovka.cz/blog" rel="noopener">Zobrazit všechny články{{ ik('sipka') }}</a>
+    </div>
+    <ol class="blog">
+      {% for b in [('Financování auta', 'Jak funguje leasing a podle čeho vybrat nabídku'), ('Akontace', 'Kdy je leasing bez akontace opravdu výhodný'), ('OSVČ a firmy', 'Podmínky a doklady při financování pro podnikatele')] %}
+      <li><a href="https://www.lizingovka.cz/blog" rel="noopener">
+        <span class="blog-c">{{ '%02d'|format(loop.index) }}</span>
+        <span class="blog-t"><small>{{ b[0] }}</small><strong>{{ b[1] }}</strong><em>Přečíst článek</em></span>
+        <span class="blog-sipka">{{ ik('sipka-sikmo') }}</span>
+      </a></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{# 11 · CTA #}
+<section class="cta-obal" aria-labelledby="cta-h">
+  <div class="wrap">
+    <div class="cta">
+      <div class="cta-text">
+        <p class="eyebrow eyebrow-svetly">Vaše další auto začíná tady</p>
+        <h2 id="cta-h">Udělejte první krok. <em>Zbytek vyřešíme společně.</em></h2>
+        <p>Vyplňte údaje o sobě a autu. Připravíme vám konkrétní nabídku.</p>
+        <div class="cta-akce">
+          <a class="tl tl-lime tl-velke" href="#kalkulacka">Spočítat splátku{{ ik('sipka') }}</a>
+          <a class="tl tl-bily tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+        </div>
+      </div>
+      <figure class="cta-gigi">{{ img('gigi-poradce.png', 'GIGI se složkou s nabídkou', sizes='(max-width: 820px) 60vw, 440px') }}</figure>
+    </div>
+
+    {# 12 · WHATSAPP #}
+    <div class="wa">
+      <span class="wa-ik">{{ ik('whatsapp') }}</span>
+      <div class="wa-text">
+        <h2>Raději píšete? Jsme na WhatsAppu.</h2>
+        <p>Pošlete nám dotaz nebo odkaz na vybrané auto. Najdete nás na čísle {{ site.whatsapp.cislo }}.</p>
+      </div>
+      <a class="tl tl-wa" href="{{ site.whatsapp.url }}" rel="noopener">{{ ik('oblacek') }}Napsat přes WhatsApp</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{# Kontaktní formulář. Endpoint a demo režim z _data/site.json. Parametry: f_nadpis, f_vin (bool), f_tlacitko #}
+<form class="formular" method="post" {% if site.formular.endpoint and not site.formular.demo %}action="{{ site.formular.endpoint }}"{% endif %} data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+  <div class="formular-radek">
+    <label>Jméno a příjmení <input name="jmeno" autocomplete="name" required></label>
+    <label>Telefon <input name="telefon" type="tel" autocomplete="tel" required></label>
+  </div>
+  <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
+  {% if f_vin %}<label>VIN vozidla <span class="volitelne">17 znaků z technického průkazu</span><input name="vin" autocomplete="off" maxlength="17" pattern="[A-HJ-NPR-Za-hj-npr-z0-9]{17}" title="VIN má 17 znaků (bez písmen I, O a Q)" class="vin"></label>
+  {% else %}<label>Zpráva <span class="volitelne">nepovinné</span><textarea name="zprava" rows="4"></textarea></label>{% endif %}
+  <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <input type="hidden" name="_subject" value="{{ site.formular.predmet }}">
+  <button class="tl" type="submit">{{ f_tlacitko }} <span aria-hidden="true">→</span></button>
+  <p class="formular-souhlas">Odesláním formuláře berete na vědomí, že vaše údaje zpracovává {{ site.firma }} za účelem vyřízení vaší žádosti.</p>
+  <p class="formular-stav" role="status" aria-live="polite"></p>
+</form>

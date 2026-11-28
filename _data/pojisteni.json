@@ -1,0 +1,80 @@
+{
+ "typy": [
+  {
+   "id": "povinne",
+   "stitek": "Zákonná povinnost",
+   "nazev": "Povinné ručení",
+   "kratce": "Pojištění odpovědnosti za škodu způsobenou provozem vašeho vozidla.",
+   "text": "Povinné ručení kryje odpovědnost za škodu způsobenou provozem vozidla jiným osobám. Při provozu vozidla je ze zákona povinné.",
+   "body": [
+    "Škody způsobené jiným osobám nebo jejich majetku.",
+    "Výše pojistného závisí na vozidle, držiteli a nabídce pojišťovny.",
+    "Rozsah a limity určuje konkrétní pojistná smlouva."
+   ]
+  },
+  {
+   "id": "havarijni",
+   "stitek": "Ochrana vašeho auta",
+   "nazev": "Havarijní pojištění",
+   "kratce": "Ochrana vozidla při nehodě, krádeži, živelní události nebo dalších sjednaných rizicích.",
+   "text": "Havarijní pojištění může chránit vaše vozidlo při nehodě, krádeži, živelní události nebo vandalismu podle sjednaného krytí.",
+   "body": [
+    "Rozsah rizik a spoluúčast se liší podle produktu.",
+    "U některého financování ho může poskytovatel vyžadovat.",
+    "U jiných produktů může být dobrovolné."
+   ]
+  },
+  {
+   "id": "gap",
+   "stitek": "Ochrana finanční ztráty",
+   "nazev": "GAP pojištění",
+   "kratce": "Ochrana před finanční ztrátou při totální škodě nebo krádeži podle podmínek pojistky.",
+   "text": "GAP může krýt finanční ztrátu při totální škodě nebo krádeži vozidla, když běžné pojistné plnění nepokryje sjednanou referenční hodnotu.",
+   "body": [
+    "Přesný způsob výpočtu závisí na konkrétním typu GAP.",
+    "Krytí má limity, časová omezení a výluky.",
+    "Největší význam má u vozidel s vyšší ztrátou hodnoty."
+   ]
+  }
+ ],
+ "kroky": [
+  [
+   "Řeknete nám základní údaje",
+   "Jaké máte vozidlo a zda potřebujete povinné ručení, havarijní pojištění, GAP nebo jejich kombinaci."
+  ],
+  [
+   "Projdeme vhodné možnosti",
+   "Vysvětlíme rozsah ochrany, spoluúčast, limity a souvislost s vaším financováním."
+  ],
+  [
+   "Vyberete si řešení",
+   "Rozhodnete se podle konkrétní nabídky, pojistných podmínek a vlastních priorit."
+  ]
+ ],
+ "faq": [
+  [
+   "Musím mít povinné ručení?",
+   "Ano. Při provozu motorového vozidla musí být splněna zákonná povinnost pojištění odpovědnosti."
+  ],
+  [
+   "Je havarijní pojištění při financování povinné?",
+   "Ne vždy. U některých leasingových nebo úvěrových produktů může být podmínkou poskytovatele, u jiných je dobrovolné."
+  ],
+  [
+   "Co přesně kryje GAP?",
+   "Záleží na typu GAP a pojistných podmínkách. Zpravidla řeší sjednanou finanční ztrátu při totální škodě nebo krádeži, v rámci limitů a výluk."
+  ],
+  [
+   "Mohu pojištění řešit i bez nového financování?",
+   "Ano. Kontaktujte nás a prověříme možnosti pojištění podle vašeho vozidla, požadovaného krytí a konkrétního produktu."
+  ],
+  [
+   "Je pojištění vždy součástí měsíční splátky?",
+   "Ne. Podle produktu může být pojistné zahrnuto ve splátce nebo placeno samostatně. Před podpisem si ověřte celkové náklady."
+  ],
+  [
+   "Jaké údaje budu potřebovat?",
+   "Zpravidla údaje o vozidle a pojistníkovi. Přesný rozsah závisí na typu pojištění a požadavcích konkrétní pojišťovny."
+  ]
+ ]
+}

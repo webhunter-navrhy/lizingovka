@@ -1,0 +1,94 @@
+{% extends "_base.html" %}
+{% from "_kalkulacka.html" import kalkulacka %}
+{% set cesta = 'kalkulacka/' %}
+{% set titulek = 'Leasingová kalkulačka a autoúvěr | Lízingovka' %}
+{% set popis = 'Nezávazná online kalkulačka: nastavte cenu auta, akontaci a dobu splácení a pošlete poptávku. Výsledek je orientační, podmínky ověříme individuálně.' %}
+{% block telo %}str-pod str-kalk{% endblock %}
+{% macro volby(nazev, moznosti, pozadovano=true) %}<div class="volby">{% for v in moznosti %}<label><input type="radio" name="{{ nazev }}" value="{{ v }}"{% if pozadovano and loop.first %} required{% endif %}><span>{{ v }}</span></label>{% endfor %}</div>{% endmacro %}
+{% block obsah %}
+<section class="kalk-hero">
+  <div class="wrap">
+    {% include "_trasa.html" %}
+    <p class="nadtitul">Nezávazná online kalkulačka</p>
+    <h1>Kolik vás může stát auto?</h1>
+    <p class="perex">Nejprve si nastavte cenu, akontaci a dobu splácení. Výsledek je orientační; přesné podmínky ověříme individuálně.</p>
+  </div>
+</section>
+
+<section class="sekce blok-fial blok-fial-kalk" aria-label="Kalkulačka">
+  <div class="wrap">
+    {{ kalkulacka('plna', akmax=70, akstep=5, dmin=12, dmax=96, dstep=12, plna=true) }}
+  </div>
+</section>
+
+<section class="sekce sekce-pisek" id="poptavka" aria-labelledby="popt-h">
+  <div class="wrap popt-mrizka">
+    <div class="popt-bok">
+      <p class="nadtitul">Nezávazná poptávka</p>
+      <h2 id="popt-h">Pár otázek a&nbsp;připravíme nabídku.</h2>
+      <p>Uveďte aktuální údaje. Pomohou nám připravit nabídku podle vaší situace.</p>
+      <div class="popt-shrnuti" data-shrnuti>
+        <p class="popt-shrnuti-k">Vaše parametry</p>
+        <p class="popt-shrnuti-v" data-shrnuti-v>450 000 Kč · akontace 10 % · 60 měsíců</p>
+        <p class="popt-shrnuti-m"><strong data-shrnuti-m>6 750 Kč</strong> orientační měsíční základ</p>
+      </div>
+      <p class="drobne">Kalkulace je orientační. Pro přesnou nabídku nás prosím kontaktujte.</p>
+    </div>
+    <form class="pruvodce" data-pruvodce data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}" data-endpoint="{{ site.formular.endpoint }}" method="post" novalidate>
+      <div class="pruvodce-stav" aria-hidden="true"><span class="pruvodce-cara" data-pruvodce-cara></span><span data-pruvodce-text>Krok 1 z 6</span></div>
+      <input type="hidden" name="cena" data-skryte="cena"><input type="hidden" name="akontace" data-skryte="ak"><input type="hidden" name="doba" data-skryte="doba"><input type="hidden" name="typ" data-skryte="typ"><input type="hidden" name="splatka" data-skryte="m">
+      <input type="hidden" name="_subject" value="{{ site.formular.predmet }} – kalkulačka">
+
+      <fieldset class="krok" data-krok="vozidlo">
+        <legend>Máte už vybrané konkrétní vozidlo?</legend>
+        {{ volby('vozidlo', ['Ano!', 'Stále hledám', 'Jen se informuji']) }}
+      </fieldset>
+
+      <fieldset class="krok" data-krok="bankrot">
+        <legend>Měli jste v posledních 5 letech bankrot / konkurz / prodlení se splátkami?</legend>
+        <p class="krok-pod">Nebo máte nedoplatky u zdravotní pojišťovny či na sociálním pojištění?</p>
+        {{ volby('bankrot', ['Ne', 'Ano']) }}
+        <label class="krok-detail" data-pri-ano hidden>Uveďte, co jste měli a zda nějaký dluh přetrvává, nebo je už splacen.<textarea name="bankrot_detail" rows="3"></textarea></label>
+      </fieldset>
+
+      <fieldset class="krok" data-krok="prace">
+        <legend>Jste zaměstnaný, nebo podnikáte?</legend>
+        {{ volby('prace', ['Zaměstnaný', 'Firma s.r.o.', 'OSVČ']) }}
+      </fieldset>
+
+      <fieldset class="krok" data-krok="delka">
+        <legend data-legenda-delka>Jak dlouho jste zaměstnaný?</legend>
+        <div data-delka="Zaměstnaný">{{ volby('delka', ['1–2 měsíce', '3 a více měsíců']) }}</div>
+        <div data-delka="OSVČ">{{ volby('delka', ['1–2 měsíce', '3 a více měsíců']) }}</div>
+        <div data-delka="Firma s.r.o.">{{ volby('delka', ['1–4 měsíce', '5 a více měsíců']) }}</div>
+      </fieldset>
+
+      <fieldset class="krok" data-krok="ico">
+        <legend>Napište prosím své IČO.</legend>
+        <label class="krok-pole">IČO<input name="ico" inputmode="numeric" autocomplete="off" maxlength="8" pattern="[0-9]{8}" title="IČO má 8 číslic"></label>
+      </fieldset>
+
+      <fieldset class="krok" data-krok="kontakt">
+        <legend>Kontaktní údaje</legend>
+        <p class="krok-pod">Poslední krok – už jen kontaktní údaje, na kterých vás zastihneme.</p>
+        <label class="krok-pole">Jméno a příjmení*<input name="jmeno" autocomplete="name" required></label>
+        <div class="formular-radek">
+          <label class="krok-pole">Váš e-mail*<input name="email" type="email" autocomplete="email" required></label>
+          <label class="krok-pole">Telefon*<input name="telefon" type="tel" autocomplete="tel" required></label>
+        </div>
+        <p class="krok-otazka">Kdy plánujete koupit vozidlo?</p>
+        {{ volby('kdy', ['Čím dříve, tím lépe!', 'Jakmile najdu vhodné vozidlo', 'Ještě nevím'], pozadovano=false) }}
+        <label class="souhlas"><input type="checkbox" name="souhlas" required><span>Souhlasím se zpracováním osobních údajů společností {{ site.firma }} za účelem vyřízení poptávky.</span></label>
+        <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      </fieldset>
+
+      <div class="pruvodce-akce">
+        <button type="button" class="tl tl-obrys" data-zpet>Zpět</button>
+        <button type="button" class="tl" data-dal>Pokračovat <span aria-hidden="true">→</span></button>
+        <button type="submit" class="tl" data-odeslat>Odeslat nezávaznou nabídku <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="formular-stav" role="status" aria-live="polite" data-stav></p>
+    </form>
+  </div>
+</section>
+{% endblock %}

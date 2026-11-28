@@ -1,0 +1,148 @@
+{
+ "uvod": [
+  [
+   "Jaký je rozdíl mezi leasingem a autoúvěrem?",
+   "U finančního leasingu bývá vlastníkem vozidla poskytovatel až do splnění podmínek smlouvy. U autoúvěru můžete být vlastníkem od začátku, vozidlo však může být zajištěno zástavním právem, zajišťovacím převodem nebo jiným omezením. Rozhodují konkrétní smlouva a údaje v evidenci vozidel. Porovnáme možnosti leasingu i autoúvěru. Schválení a konečné podmínky vždy určuje konkrétní poskytovatel po posouzení vaší situace."
+  ],
+  [
+   "Je nutné auto pojistit?",
+   "Povinné ručení je zákonnou povinností při provozu vozidla. Havarijní pojištění může být povinnou podmínkou finančního leasingu i některých autoúvěrů, u jiných produktů může být dobrovolné. Pojištění schopnosti splácet a GAP závisí na konkrétní nabídce. Před podpisem si ověřte, která pojištění jsou povinná a zda jsou zahrnuta ve splátce."
+  ],
+  [
+   "Jak dlouho trvá schválení financování?",
+   "Při kompletních podkladech může rozhodnutí přijít v řádu desítek minut až jednoho pracovního dne. U podnikatelů, při ověřování příjmu, záznamu v registru nebo u specifického vozidla může posouzení trvat déle. Čas ani schválení nelze předem zaručit."
+  ],
+  [
+   "Mohu auto prodat a předčasně splatit?",
+   "Předčasné splacení bývá možné po vyžádání písemného vyčíslení a podle podmínek smlouvy. U spotřebitelského úvěru se uplatňují zákonná pravidla; u finančního leasingu a firemního financování se postup liší. Prodej vozidla během splácení může vyžadovat souhlas vlastníka nebo financující společnosti a vypořádání závazku."
+  ],
+  [
+   "Jaké dokumenty jsou potřeba ke schválení?",
+   "Obvykle potřebujete občanský průkaz, žádost a údaje o vozidle či prodejci. Poskytovatel může příjem ověřit elektronicky nebo si vyžádat potvrzení o příjmu, výpisy z účtu či daňové přiznání. U OSVČ a firem se doplňují údaje o podnikání a oprávněné osobě. Řidičský průkaz není univerzálně povinný; přesné doklady závisí na poskytovateli."
+  ]
+ ],
+ "skupiny": [
+  {
+   "id": "financovani",
+   "nazev": "Financování",
+   "otazky": [
+    [
+     "rozdil",
+     "Jaký je rozdíl mezi leasingem a úvěrem na auto?",
+     "U úvěru zpravidla kupujete auto do svého vlastnictví od začátku. U finančního leasingu bývá vlastníkem během splácení leasingová společnost a vlastnictví se převádí po splnění smluvních podmínek. Konkrétní postup vždy závisí na poskytovateli a produktu."
+    ],
+    [
+     "akontace",
+     "Je možné financování bez akontace?",
+     "Někteří poskytovatelé umožňují akontaci od 0 %, nejde však o automatický nárok. Rozhodují bonita, příjem, cena a stáří vozidla, registr i podmínky konkrétního poskytovatele. Vyšší akontace zpravidla snižuje financovanou částku."
+    ],
+    [
+     "ojete",
+     "Dá se financovat ojeté auto nebo koupě od soukromé osoby?",
+     "Ojetá auta lze financovat, pokud splňují podmínky stáří, stavu, původu a ceny. Financování koupě od soukromé osoby není dostupné u každého produktu; ověřují se doklady, vlastnictví a konkrétní prodejní postup."
+    ],
+    [
+     "splatnost",
+     "Na jak dlouho lze financování rozložit?",
+     "Dostupná splatnost závisí na produktu, poskytovateli a stáří vozidla. Na trhu existují rozdílné rozsahy; vždy vám ukážeme konkrétní možnosti u zvoleného auta. Delší splatnost může snížit měsíční splátku, ale zvýšit celkové náklady."
+    ],
+    [
+     "splatka",
+     "Co všechno obsahuje měsíční splátka?",
+     "Záleží na smlouvě. Splátka může zahrnovat jistinu a úrok, případně pojištění nebo další služby. Orientační kalkulačka nemusí zahrnovat všechny náklady. Před podpisem si zkontrolujte celkovou částku, poplatky, případné RPSN a přesný rozpis."
+    ],
+    [
+     "predcasne",
+     "Je možné předčasné splacení nebo prodej auta?",
+     "Obecně ano, postup a případné náklady však závisejí na smlouvě, typu financování a platných pravidlech. U leasingu může být potřebný souhlas vlastníka vozidla. Před prodejem doporučujeme vyžádat přesné vyčíslení závazku."
+    ]
+   ]
+  },
+  {
+   "id": "schvaleni",
+   "nazev": "Doklady a schválení",
+   "otazky": [
+    [
+     "doklady",
+     "Jaké doklady budu potřebovat?",
+     "Základem bývá doklad totožnosti a údaje o vybraném vozidle. Poskytovatel může žádat potvrzení příjmu, bankovní výpisy, daňové přiznání nebo firemní podklady. Rozsah se liší u zaměstnanců, OSVČ a firem."
+    ],
+    [
+     "jak-dlouho",
+     "Jak dlouho trvá schválení?",
+     "Čas závisí na poskytovateli, úplnosti podkladů a typu klienta. Jednoduché případy mohou být posouzeny rychle, při doplňování dokumentů nebo individuálním hodnocení může proces trvat déle. Přesný termín vám řekneme podle situace."
+    ],
+    [
+     "registry",
+     "Ověřují se úvěrové registry?",
+     "Poskytovatelé zpravidla posuzují úvěruschopnost a podle svých pravidel mohou ověřovat dostupné registry nebo další informace. Záznam nemusí mít všude stejný dosah, žádný poskytovatel však nemůže předem zaručit schválení."
+    ],
+    [
+     "zkusebni",
+     "Mohu žádat během zkušební doby?",
+     "Pravidla se mezi poskytovateli liší. Zkušební doba nebo krátké trvání pracovního poměru mohou možnosti omezit; rozhoduje typ příjmu, jeho stabilita a další parametry žádosti. Smysl má individuální prověření."
+    ],
+    [
+     "zacinajici",
+     "Může žádat začínající OSVČ nebo nová firma?",
+     "Ano, možnosti však závisejí na délce podnikání, dostupných výsledcích, akontaci a politice konkrétního poskytovatele. Někteří vyžadují uzavřené účetní období nebo daňové přiznání, jiní posuzují žádost individuálně."
+    ]
+   ]
+  },
+  {
+   "id": "pojisteni",
+   "nazev": "Pojištění",
+   "otazky": [
+    [
+     "povinne",
+     "Musím mít povinné ručení?",
+     "Povinné ručení musí mít vozidlo v případech stanovených zákonem. Kryje škody způsobené provozem vozidla jiným osobám podle pojistných podmínek. Rozsah a doplňková připojištění závisejí na vybrané pojišťovně."
+    ],
+    [
+     "havarijni",
+     "Je havarijní pojištění povinné?",
+     "Havarijní pojištění není obecně ze zákona povinné, může ho však požadovat konkrétní financující poskytovatel. Chrání vlastní vozidlo před sjednanými riziky; rozsah, spoluúčast a výluky určuje pojistná smlouva."
+    ],
+    [
+     "gap",
+     "Co je GAP a kdy dává smysl?",
+     "GAP je doplňkové pojištění, které při sjednaných pojistných událostech může pomoci překrýt rozdíl mezi pořizovací hodnotou auta a pojistným plněním či zůstatkem financování. Vždy závisí na konkrétním typu GAP, limitech a výlukách."
+    ]
+   ]
+  }
+ ],
+ "dalsi": [
+  [
+   "Dá se financovat auto bez akontace?",
+   "Některé bankovní i nebankovní produkty umožňují akontaci od 0 %. Neznamená to automatické schválení ani nulové vedlejší náklady. Posuzuje se příjem, stávající závazky, cena, stáří vozidla a požadavky konkrétního poskytovatele."
+  ],
+  [
+   "Dá se financovat auto bez dokládání příjmu?",
+   "Někdy není potřeba papírové potvrzení od zaměstnavatele, pokud si poskytovatel příjem ověří elektronicky nebo z jiných podkladů. Neznamená to financování bez prověření schopnosti splácet."
+  ],
+  [
+   "Mohu žádat i se záznamem v registru?",
+   "Záznam v registru neznamená vždy stejný výsledek. Záleží na jeho typu, aktuálnosti, výši závazků a pravidlech poskytovatele. Aktivní prodlení, exekuce nebo vážné problémy se splácením mohou vést k zamítnutí."
+  ],
+  [
+   "Je financování možné ve zkušební době?",
+   "Možnost závisí na poskytovateli. Někteří požadují ukončenou zkušební dobu nebo minimální čas u zaměstnavatele; jiní hodnotí příjem, předchozí pracovní historii, akontaci a celkovou bonitu."
+  ],
+  [
+   "Může žádat nový OSVČ nebo firma?",
+   "Ano, žádost podat lze, ale pravidla nejsou jednotná. Někde se vyžaduje uzavřené zdaňovací období nebo i delší podnikatelská historie, jinde rozhodují obraty, výpisy, akontace či další zajištění."
+  ],
+  [
+   "Lze financovat ojeté auto nebo koupi od soukromé osoby?",
+   "Ojeté vozidlo lze financovat, pokud ho poskytovatel akceptuje podle stáří, stavu, původu a kupní ceny. Koupě od soukromé osoby není dostupná u každého produktu; některé společnosti spolupracují pouze se smluvními prodejci."
+  ],
+  [
+   "Na jak dlouho lze auto financovat?",
+   "Doba splácení se liší podle poskytovatele, typu produktu a stáří vozidla. Na trhu existují produkty přibližně od 6 do 96 měsíců, některé však nabízejí například jen 24 až 84 měsíců. Delší splatnost může snížit splátku, ale zvýšit celkové náklady."
+  ],
+  [
+   "Co ovlivňuje výslednou splátku a celkovou cenu?",
+   "Zejména cena vozidla, akontace, doba splácení, úrok, poplatky, pojištění a případná poslední zvýšená splátka. U spotřebitelského úvěru sledujte také RPSN a celkovou částku k zaplacení. Online kalkulace bez úroku je jen orientační základ."
+  ]
+ ]
+}

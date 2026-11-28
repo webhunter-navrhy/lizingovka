@@ -1,0 +1,26 @@
+[
+ {
+  "cislo": "01",
+  "nazev": "Auto na splátky",
+  "text": "Praktický přehled financování nového i ojetého auta pro zaměstnance, OSVČ a firmy.",
+  "odkaz": "Zjistit možnosti",
+  "href": "auto-na-splatky",
+  "foto": "alej-vesnice.jpg"
+ },
+ {
+  "cislo": "02",
+  "nazev": "Leasing auta",
+  "text": "Vysvětlení akontace, vlastnictví, splátek a podmínek u finančního leasingu vozidla.",
+  "odkaz": "Jak funguje leasing",
+  "href": "leasing-na-auto",
+  "foto": "alej-louka.jpg"
+ },
+ {
+  "cislo": "03",
+  "nazev": "Autoúvěr",
+  "text": "Úvěr na auto s jasným porovnáním vlastnictví, dokladů, pojištění a předčasného splacení.",
+  "odkaz": "Porovnat autoúvěr",
+  "href": "autouver",
+  "foto": "alej-udoli.jpg"
+ }
+]
