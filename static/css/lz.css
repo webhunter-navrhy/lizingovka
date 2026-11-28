@@ -768,3 +768,32 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 @media (max-width:980px){.kanaly{grid-template-columns:1fr}}
 .poj-sekce-pod{margin-top:clamp(20px,3vw,40px)}
 .poj-predmet{width:clamp(170px,16vw,230px);margin:-10px 30px -60px 0}
+/* ===== ČASTÉ OTÁZKY ===== */
+.faqs-mrizka{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.faqs-bok{position:sticky;top:110px}
+.faqs-bok h2{font-size:clamp(28px,3vw,40px)}
+.faqs-nav{display:grid;gap:8px;margin-top:28px}
+.faqs-nav a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;min-height:60px;padding:8px 16px 8px 8px;border-radius:var(--r-m);background:var(--paper);font-weight:650;transition:background .25s,color .25s,box-shadow .25s}
+.faqs-nav a .ik-box{width:44px;height:44px}
+.faqs-nav-n{display:grid;place-items:center;min-width:30px;height:30px;padding:0 8px;border-radius:99px;background:#fff;font-size:13px;font-weight:700;color:var(--muted)}
+.faqs-nav a:hover{background:#F5EBFF;color:var(--fia)}
+.faqs-nav a.je-tu{background:var(--ink);color:#fff;box-shadow:var(--stin)}
+.faqs-nav a.je-tu .ik-box{background:var(--lime);color:var(--ink)}
+.faqs-nav a.je-tu .faqs-nav-n{background:var(--fia);color:#fff}
+.faqs-obsah{display:grid;gap:clamp(48px,6vw,80px)}
+.faqs-skupina{scroll-margin-top:110px}
+.faqs-skupina-h{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.faqs-skupina-h h2{font-size:clamp(26px,2.6vw,36px);margin:0}
+.faqs-skupina details{scroll-margin-top:110px}
+.faqs-dal{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:18px;padding:0 4px;font-weight:650;color:var(--fia)}
+.faqs-dal .ik{width:18px;height:18px;transition:transform .2s}
+.faqs-dal:hover .ik{transform:translateX(4px)}
+@media (max-width:980px){
+  .faqs-mrizka{grid-template-columns:1fr}
+  .faqs-bok{position:static}
+  .faqs-nav{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .faqs-nav{grid-template-columns:1fr}
+  .faqs-nav a{min-height:54px}
+}
