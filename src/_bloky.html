@@ -59,11 +59,15 @@
 {%- endmacro %}
 
 {# Kalkulačka – formulář (stejný jako na homepage), id předpona kvůli více instancím #}
-{% macro kalk_form(pref='k', cena=450000, ak=10, doba=60, akmax=50, odkaz=None, url_param=False) -%}
+{% macro kalk_form(pref='k', cena=450000, ak=10, doba=60, akmax=50, odkaz=None, url_param=False, typy=False) -%}
 {% set tel = site.kontakt.telefon|replace(' ', '') %}
 {% set fin = cena - cena * ak // 100 %}
-<form class="kalk" data-kalk{% if url_param %} data-z-url{% endif %} onsubmit="return false" aria-label="Kalkulačka splátky">
+<form class="kalk{% if typy %} kalk-plna{% endif %}" data-kalk{% if url_param %} data-z-url{% endif %} onsubmit="return false" aria-label="Kalkulačka splátky">
   <div class="kalk-pole">
+    {% if typy %}<fieldset class="pole pole-typy">
+      <legend>Typ vozidla</legend>
+      <div class="typy">{% for t in ['Osobní', 'Motocykl', 'Užitkové', 'Jiné'] %}<label><input type="radio" name="{{ pref }}-typ" value="{{ t }}" data-typ{% if loop.first %} checked{% endif %}><span>{{ t }}</span></label>{% endfor %}</div>
+    </fieldset>{% endif %}
     <div class="pole">
       <div class="pole-hlava"><label for="{{ pref }}-cena">Cena vozidla s DPH</label><span class="pole-hodnota"><input id="{{ pref }}-cena-v" data-cislo="cena" inputmode="numeric" value="{{ '{:,}'.format(cena)|replace(',', ' ') }}" aria-label="Cena vozidla v korunách"><span>Kč</span></span></div>
       <input type="range" id="{{ pref }}-cena" data-posuvnik="cena" min="100000" max="3000000" step="10000" value="{{ cena }}">
