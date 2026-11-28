@@ -1,88 +1,86 @@
-{% extends "_base.html" %}
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, pruh, faq_sekce, souvisejici, cta, kroky_seznam with context %}
 {% set cesta = 'pojisteni-auta/' %}
-{% set titulek = 'Pojištění auta – povinné ručení, havarijní a GAP | Lízingovka' %}
-{% set popis = 'Povinné ručení, havarijní pojištění i GAP na jednom místě. Vysvětlíme rozdíly a připravíme nabídku podle vašeho auta a financování.' %}
-{% block telo %}str-pod str-poj{% endblock %}
+{% set titulek = 'Pojištění auta: povinné ručení, havarijní pojištění a GAP | Lízingovka' %}
+{% set popis = 'Jedno místo pro přehled povinného ručení, havarijního pojištění i GAP. Vysvětlíme rozdíly a připravíme nabídku podle vašeho auta a potřeb.' %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% set poj = data.pojisteni %}
 {% block obsah %}
-<section class="pod-hero pod-hero-poj">
-  <div class="pod-hero-text">
-    <p class="nadtitul">Pojištění auta s Lízingovkou</p>
-    <h1>Auto financujeme. S&nbsp;pojištěním také pomůžeme.</h1>
-    <p class="perex">Jedno místo pro přehled povinného ručení, havarijního pojištění i GAP. Vysvětlíme rozdíly a připravíme nabídku podle vašeho auta a potřeb.</p>
-    <div class="akce">
-      <a class="tl" href="#vin">Chci nabídku pojištění <span aria-hidden="true">→</span></a>
-      <a class="tl tl-obrys" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat {{ site.kontakt.telefon }}</a>
-    </div>
-  </div>
-  <figure class="pod-hero-foto pod-hero-gigi">{{ img('gigi-stit.png', 'GIGI, maskotka Lízingovky, se štítem a klíčky od auta', sizes='(max-width: 820px) 70vw, 34vw', eager=true) }}</figure>
-</section>
-<div class="wrap">{% include "_trasa.html" %}</div>
 
-<section class="sekce" aria-labelledby="typy-h">
+{% call pod_hero('Pojištění auta s Lízingovkou', 'Auto financujeme. S pojištěním také pomůžeme.', 'Jedno místo pro přehled povinného ručení, havarijního pojištění i GAP. Vysvětlíme rozdíly a připravíme nabídku podle vašeho auta a potřeb.', foto='hero-noc.png', foto_alt='', gigi='gigi-stit.png', gigi_alt='GIGI se štítem', em='pomůžeme.', drobky=[('Pojištění auta', None)], ikona='stit') %}
+  <a class="tl tl-lime tl-velke" href="#nabidka">Chci nabídku pojištění{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+{{ pruh([('Povinné ručení', 'Zákonná povinnost'), ('Havarijní pojištění', 'Ochrana vašeho auta'), ('GAP pojištění', 'Ochrana finanční ztráty'), ('I bez financování', 'Prověříme podle vozidla')], ['stit', 'auto', 'mince', 'klic']) }}
+
+{# TŘI TYPY OCHRANY #}
+<section class="sekce poj-sekce poj-sekce-pod" id="typy" aria-labelledby="poj-h">
   <div class="wrap">
-    <div class="hlava">
-      <p class="nadtitul">Tři typy ochrany vozidla</p>
-      <h2 id="typy-h">Vyberte si ochranu, která dává smysl.</h2>
+    <div class="poj-hlava">
+      <div>
+        <p class="eyebrow">Tři typy ochrany vozidla</p>
+        <h2 id="poj-h">Vyberte si ochranu, která dává smysl.</h2>
+      </div>
+      <figure class="poj-gigi poj-predmet">{{ img('stit-klic.png', '', sizes='(max-width: 820px) 50vw, 320px') }}</figure>
     </div>
-    <div class="typy-poj">
-      {% for t in data.pojisteni.typy %}
-      <article class="typ-poj" id="{{ t.id }}">
-        <p class="typ-stitek">{{ t.stitek }}</p>
-        <h3>{{ t.nazev }}</h3>
-        <p class="typ-text">{{ t.text }}</p>
-        <ul class="carky">{% for b in t.body %}<li>{{ b }}</li>{% endfor %}</ul>
+    <div class="poj-karty">
+      {% set poj_ik = {'povinne': 'stit', 'havarijni': 'auto', 'gap': 'mince'} %}
+      {% set poj_zkr = {'povinne': 'POV', 'havarijni': 'HAV', 'gap': 'GAP'} %}
+      {% for p in poj.typy %}
+      <article class="poj-karta{% if loop.index == 2 %} poj-karta-hlavni{% endif %}" id="{{ p.id }}">
+        <div class="poj-karta-vrch"><span class="ik-box">{{ ik(poj_ik[p.id]) }}</span><span class="poj-zkr">{{ poj_zkr[p.id] }}</span></div>
+        <p class="poj-stitek">{{ p.stitek }}</p>
+        <h3>{{ p.nazev }}</h3>
+        <p>{{ p.text }}</p>
+        <ul>{% for b in p.body %}<li>{{ ik('check') }}{{ b }}</li>{% endfor %}</ul>
       </article>
       {% endfor %}
     </div>
-    <p class="drobne">Přesný rozsah ochrany, výluky a cena závisí na konkrétním produktu a pojišťovně.</p>
-  </div>
-</section>
-
-<section class="sekce sekce-pisek" aria-labelledby="kroky-h">
-  <div class="wrap">
-    <div class="hlava"><h2 id="kroky-h">Jak získáte nabídku pojištění</h2></div>
-    <ol class="zastavky zastavky-vodorovne">
-      {% for t, p in data.pojisteni.kroky %}<li><h3>{{ t }}</h3><p>{{ p }}</p></li>{% endfor %}
-    </ol>
-  </div>
-</section>
-
-<section class="sekce" id="vin" aria-labelledby="vin-h">
-  <div class="wrap poj-mrizka">
-    <div>
-      <p class="nadtitul">Nabídka pojištění</p>
-      <h2 id="vin-h">Pošlete VIN a&nbsp;připravíme první nabídku.</h2>
-      <p>Stačí jméno, kontakt a VIN. Doklady či další údaje si vyžádáme, až bude mít smysl pokračovat.</p>
-      <p class="drobne">VIN najdete v technickém průkazu (osvědčení o registraci vozidla), má 17 znaků.</p>
-    </div>
-    <div class="karta-form">
-      {% with f_vin=true, f_tlacitko='Poslat VIN' %}{% include "_formular.html" %}{% endwith %}
+    <div class="poj-pata">
+      <a class="tl tl-tmavy" href="#nabidka">Chci nabídku pojištění{{ ik('sipka') }}</a>
+      <a class="tl tl-obrys" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+      <p>{{ ik('info') }}Přesný rozsah ochrany, výluky a cena závisí na konkrétním produktu a pojišťovně.</p>
     </div>
   </div>
 </section>
 
-<section class="sekce sekce-pisek" aria-labelledby="faq-h">
-  <div class="wrap faq-mrizka">
-    <div class="faq-hlava">
-      <h2 id="faq-h">Nejčastější otázky o&nbsp;pojištění auta</h2>
-      <a class="tl-text tl-text-tmavy" href="{{ url('caste-otazky#pojisteni') }}">Další otázky <span aria-hidden="true">→</span></a>
+{# JAK ZÍSKÁTE NABÍDKU #}
+<section class="sekce jak-sekce" aria-labelledby="jak-h">
+  <div class="wrap jak-mrizka">
+    <div class="jak-bok">
+      <p class="eyebrow">Tři kroky</p>
+      <h2 id="jak-h">Jak získáte nabídku pojištění</h2>
+      <p class="sub">Před podpisem si ověřte celkové náklady – podle produktu může být pojistné zahrnuto ve splátce nebo placeno samostatně.</p>
+      <a class="tl tl-fia" href="#nabidka">Chci nabídku pojištění{{ ik('sipka') }}</a>
     </div>
-    <div class="faq-seznam">
-      {% for q, a in data.pojisteni.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
-    </div>
+    {{ kroky_seznam(poj.kroky, ['auto', 'porovnat', 'check']) }}
   </div>
 </section>
 
-<section class="sekce pod-zaver" aria-labelledby="zaver-h">
-  <div class="wrap">
-    <div class="cta-pruh cta-fial">
-      <h2 id="zaver-h">Chcete pojistit auto rozumně a&nbsp;přehledně?</h2>
-      <p>Zavolejte nám. Vysvětlíme vám možnosti podle auta, financování a požadované ochrany.</p>
-      <div class="akce">
-        <a class="tl" href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">Zavolat {{ site.kontakt.telefon }}</a>
-        <a class="tl tl-obrys" href="#vin">Poslat VIN</a>
+{# POPTÁVKA POJIŠTĚNÍ #}
+<section class="sekce popt-sekce" id="nabidka" aria-labelledby="nab-h">
+  <div class="wrap popt-mrizka">
+    <div class="popt-bok">
+      <p class="eyebrow">Nezávazná nabídka</p>
+      <h2 id="nab-h">Chci nabídku pojištění</h2>
+      <p class="sub">Řekněte nám, jaké máte vozidlo a jakou ochranu zvažujete. Projdeme s vámi vhodné možnosti.</p>
+      <div class="popt-shrnuti popt-shrnuti-poj">
+        <p class="popt-shrnuti-k">{{ ik('dokument') }}Co se bude hodit</p>
+        <p class="popt-shrnuti-v">Zpravidla údaje o vozidle a pojistníkovi. Přesný rozsah závisí na typu pojištění a požadavcích konkrétní pojišťovny.</p>
       </div>
+      <p class="popt-tel">{{ ik('telefon') }}<span>Raději telefonicky? <a href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a></span></p>
     </div>
+    {% with f_vin=true, f_typy=['Povinné ručení', 'Havarijní pojištění', 'GAP pojištění'], f_tlacitko='Chci nabídku pojištění', f_predmet='pojištění' %}{% include "_formular.html" %}{% endwith %}
   </div>
 </section>
+
+{{ faq_sekce('Nejčastější otázky o pojištění auta', poj.faq, odkazy=[('Další otázky a odpovědi', 'caste-otazky'), ('Leasing na auto', 'leasing-na-auto'), ('Autoúvěr', 'autouver')]) }}
+
+{{ souvisejici([('Pojištění auta na leasing: povinné ručení, havarijní pojištění a škody', 'blog/pojisteni-auta-na-leasing'), ('Leasing auta: jak funguje a podle čeho vybrat nejlepší nabídku', 'blog/leasing-auta-jak-funguje-a-jak-vybrat'), ('Leasingová kalkulačka: jak správně vypočítat splátku auta', 'blog/leasingova-kalkulacka-vypocet-splatky')], 'Než se rozhodnete') }}
+
+{% call cta('Chcete pojistit auto rozumně a přehledně?', 'Zavolejte nám. Vysvětlíme vám možnosti podle auta, financování a požadované ochrany.', eyebrow='Pojištění auta s Lízingovkou', em='přehledně?') %}
+  <a class="tl tl-lime tl-velke" href="#nabidka">Chci nabídku pojištění{{ ik('sipka') }}</a>
+  <a class="tl tl-bily tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
 {% endblock %}

@@ -1,15 +1,25 @@
-{# Kontaktní formulář. Endpoint a demo režim z _data/site.json. Parametry: f_nadpis, f_vin (bool), f_tlacitko #}
-<form class="formular" method="post" {% if site.formular.endpoint and not site.formular.demo %}action="{{ site.formular.endpoint }}"{% endif %} data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
-  <div class="formular-radek">
-    <label>Jméno a příjmení <input name="jmeno" autocomplete="name" required></label>
-    <label>Telefon <input name="telefon" type="tel" autocomplete="tel" required></label>
+{# Kontaktní formulář v novém stylu (bílá karta, pole jako průvodce). Endpoint a demo režim z _data/site.json.
+   Parametry (přes with): f_tlacitko, f_vin (bool), f_typy (seznam zaškrtávátek nebo None), f_predmet (doplněk předmětu) #}
+{% from "_ikony.html" import ik %}
+<form class="formular form-karta" method="post" novalidate data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+  <div class="krok-radek">
+    <label class="krok-pole">Jméno a příjmení*<input name="jmeno" autocomplete="name" required></label>
+    <label class="krok-pole">Telefon*<input name="telefon" type="tel" autocomplete="tel" required></label>
   </div>
-  <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
-  {% if f_vin %}<label>VIN vozidla <span class="volitelne">17 znaků z technického průkazu</span><input name="vin" autocomplete="off" maxlength="17" pattern="[A-HJ-NPR-Za-hj-npr-z0-9]{17}" title="VIN má 17 znaků (bez písmen I, O a Q)" class="vin"></label>
-  {% else %}<label>Zpráva <span class="volitelne">nepovinné</span><textarea name="zprava" rows="4"></textarea></label>{% endif %}
+  <label class="krok-pole">E-mail*<input name="email" type="email" autocomplete="email" required></label>
+  {% if f_typy is defined and f_typy %}
+  <fieldset class="form-typy">
+    <legend>O jakou ochranu máte zájem?</legend>
+    <div class="form-typy-volby">{% for t in f_typy %}<label class="form-cip"><input type="checkbox" name="pojisteni" value="{{ t }}"><span>{{ ik('check') }}{{ t }}</span></label>{% endfor %}</div>
+  </fieldset>
+  {% endif %}
+  {% if f_vin is defined and f_vin %}<label class="krok-pole"><span>VIN vozidla <span class="volitelne">nepovinné · 17 znaků z technického průkazu</span></span><input name="vin" autocomplete="off" maxlength="17" pattern="[A-HJ-NPR-Za-hj-npr-z0-9]{17}" title="VIN má 17 znaků (bez písmen I, O a Q)" class="vin"></label>{% endif %}
+  <label class="krok-pole"><span>Zpráva <span class="volitelne">nepovinné</span></span><textarea name="zprava" rows="3"></textarea></label>
   <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-  <input type="hidden" name="_subject" value="{{ site.formular.predmet }}">
-  <button class="tl" type="submit">{{ f_tlacitko }} <span aria-hidden="true">→</span></button>
-  <p class="formular-souhlas">Odesláním formuláře berete na vědomí, že vaše údaje zpracovává {{ site.firma }} za účelem vyřízení vaší žádosti.</p>
+  <input type="hidden" name="_subject" value="{{ site.formular.predmet }}{% if f_predmet is defined and f_predmet %} – {{ f_predmet }}{% endif %}">
+  <div class="form-pata">
+    <button class="tl tl-fia tl-velke" type="submit">{{ f_tlacitko }}{{ ik('sipka') }}</button>
+    <p class="formular-souhlas">Odesláním formuláře berete na vědomí, že vaše údaje zpracovává {{ site.firma }} za účelem vyřízení vaší žádosti.</p>
+  </div>
   <p class="formular-stav" role="status" aria-live="polite"></p>
 </form>

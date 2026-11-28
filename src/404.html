@@ -1,16 +1,17 @@
-{% extends "_base.html" %}
-{% from "_kalkulacka.html" import silnice_mala %}
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero with context %}
 {% set titulek = 'Stránka nenalezena – ' ~ site.nazev %}
 {% set noindex = true %}
-{% block telo %}str-pod{% endblock %}
 {% block obsah %}
-<section class="kalk-hero str-404">
+{% call pod_hero('Chyba 404', 'Tady silnice končí.', 'Adresa možná změnila místo. Vraťte se na trasu:', foto='hero-noc.png', foto_alt='', gigi='gigi-auto.png', gigi_alt='GIGI v autě', em='končí.', drobky=[('Stránka nenalezena', None)], ikona='info', varianta='hero-404') %}
+  <a class="tl tl-lime tl-velke" href="{{ url('') }}">Zpět na úvod{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="{{ url('kalkulacka') }}">{{ ik('kalkulacka') }}Kalkulačka</a>
+{% endcall %}
+<section class="sekce trasa-sekce" aria-labelledby="trasa-h">
   <div class="wrap">
-    <p class="nadtitul">Chyba 404</p>
-    <h1>Tady silnice končí.</h1>
-    <p class="perex">Adresa možná změnila místo. Vraťte se na trasu:</p>
-    {% include "_trasa.html" %}
-    <div class="akce"><a class="tl" href="{{ url('') }}">Zpět na úvod <span aria-hidden="true">→</span></a></div>
+    <h2 id="trasa-h" class="trasa-h">Kam dál?</h2>
+    <ul class="trasa-cipy">{% for t in site.trasa %}<li><a href="{{ url(t.href) }}">{{ t.text }}{{ ik('sipka-sikmo') }}</a></li>{% endfor %}</ul>
   </div>
 </section>
 {% endblock %}
