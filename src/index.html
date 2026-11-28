@@ -291,13 +291,13 @@
       <p class="eyebrow">Poradna Lízingovky</p>
       <h2 id="blog-h">Rozhodujte se o autě s lepšími informacemi.</h2>
       <p class="sub">Praktické odpovědi o leasingu, splátkách a financování auta bez zbytečného poučování.</p>
-      <a class="tl tl-obrys" href="https://www.lizingovka.cz/blog" rel="noopener">Zobrazit všechny články{{ ik('sipka') }}</a>
+      <a class="tl tl-obrys" href="{{ url('blog') }}">Zobrazit všechny články{{ ik('sipka') }}</a>
     </div>
     <ol class="blog">
-      {% for b in [('Financování auta', 'Jak funguje leasing a podle čeho vybrat nabídku'), ('Akontace', 'Kdy je leasing bez akontace opravdu výhodný'), ('OSVČ a firmy', 'Podmínky a doklady při financování pro podnikatele')] %}
-      <li><a href="https://www.lizingovka.cz/blog" rel="noopener">
-        <span class="blog-c">{{ '%02d'|format(loop.index) }}</span>
-        <span class="blog-t"><small>{{ b[0] }}</small><strong>{{ b[1] }}</strong><em>Přečíst článek</em></span>
+      {% for c in data.clanky[:3] %}
+      <li><a href="{{ url('blog/' + c.slug) }}">
+        <span class="blog-c">{{ c.c }}</span>
+        <span class="blog-t"><small>{{ c.stitek }}</small><strong>{{ c.titul }}</strong><em>Přečíst článek</em></span>
         <span class="blog-sipka">{{ ik('sipka-sikmo') }}</span>
       </a></li>
       {% endfor %}

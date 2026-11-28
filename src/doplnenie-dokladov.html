@@ -1,0 +1,118 @@
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, wa_pruh with context %}
+{% set cesta = 'doplnenie-dokladov/' %}
+{% set noindex = True %}
+{% set titulek = 'Doplnění údajů a dokladů | Lízingovka' %}
+{% set popis = 'Zkontrolujte předvyplněné údaje, doplňte údaje o žadateli a pošlete nám doklady e-mailem.' %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% macro vyber(nazev, label, volby, req=True, pozn=None) -%}
+<label class="krok-pole">{% if req %}{{ label }}*{% else %}<span>{{ label }} <span class="volitelne">nepovinné</span></span>{% endif %}<select name="{{ nazev }}"{% if req %} required{% endif %}><option value="">Vyberte…</option>{% for v in volby %}<option>{{ v }}</option>{% endfor %}</select>{% if pozn %}<small class="dd-hint">{{ pozn }}</small>{% endif %}</label>
+{%- endmacro %}
+{% macro anone(nazev, otazka, pozn=None) -%}
+<fieldset class="dd-anone"><legend>{{ otazka }}*</legend><div class="dd-anone-volby">{% for v in ['Ano', 'Ne'] %}<label class="form-cip"><input type="radio" name="{{ nazev }}" value="{{ v }}" required><span>{{ v }}</span></label>{% endfor %}</div>{% if pozn %}<small class="dd-hint">{{ ik('info') }}{{ pozn }}</small>{% endif %}</fieldset>
+{%- endmacro %}
+{% macro pole(nazev, label, typ='text', req=True, jed=None, pozn=None, extra='') -%}
+<label class="krok-pole">{% if req %}{{ label }}*{% else %}<span>{{ label }} <span class="volitelne">nepovinné</span></span>{% endif %}{% if jed %}<span class="mk-jed"><input name="{{ nazev }}" type="{{ typ }}"{% if req %} required{% endif %} {{ extra|safe }}><span>{{ jed }}</span></span>{% else %}<input name="{{ nazev }}" type="{{ typ }}"{% if req %} required{% endif %} {{ extra|safe }}>{% endif %}{% if pozn %}<small class="dd-hint">{{ pozn }}</small>{% endif %}</label>
+{%- endmacro %}
+{% block obsah %}
+
+{% call pod_hero('Doplnění údajů a dokladů', 'Poslední krok k vaší žádosti', 'Zkontrolujte předvyplněné údaje, doplňte údaje o žadateli a pošlete nám doklady e-mailem. Vyplnění zabere přibližně 2 minuty.', gigi='gigi-tablet.png', gigi_alt='GIGI s tabletem', em='vaší žádosti', drobky=[('Doplnění dokladů', None)], ikona='dokument', varianta='hero-doklady') %}
+  <a class="tl tl-lime tl-velke" href="#udaje">Doplnit údaje{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+
+<section class="sekce dd-kroky-sekce" aria-label="Jak to proběhne">
+  <div class="wrap">
+    <ol class="dd-kroky">
+      {% for t, s, i in [('Doplníte údaje', 'Údaje o vozidle máme předvyplněné.', 'dokument'), ('Pošlete doklady', 'Odpovědí na náš e-mail.', 'mail'), ('Ozveme se', 'S dalším postupem k vaší žádosti.', 'telefon')] %}
+      <li><span class="krok-c">{{ '%02d'|format(loop.index) }}</span><div><h3>{{ t }}</h3><p>{{ s }}</p></div><span class="krok-ik">{{ ik(i) }}</span></li>
+      {% endfor %}
+    </ol>
+    <p class="dd-upozorneni" data-dd-neuplny>{{ ik('info') }}<span>Odkaz je neúplný. Použijte prosím odkaz z našeho e-mailu nebo nás kontaktujte na <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>.</span></p>
+  </div>
+</section>
+
+<section class="sekce popt-sekce dd-sekce" id="udaje" aria-labelledby="udaje-h">
+  <div class="wrap popt-mrizka">
+    <div class="popt-bok">
+      <p class="eyebrow">Poslední krok</p>
+      <h2 id="udaje-h">Údaje k vaší žádosti</h2>
+      <p class="sub">Údaje o vozidle a financování jsme předvyplnili podle vaší žádosti. Zkontrolujte je a doplňte zbytek.</p>
+      <p class="dd-cas">{{ ik('hodiny') }}Přibližně 2 minuty</p>
+      <div class="popt-shrnuti dd-doklady">
+        <p class="popt-shrnuti-k">{{ ik('mail') }}Doklady pošlete e-mailem</p>
+        <ul>
+          <li>{{ ik('check') }}<span>občanský průkaz – přední i zadní strana</span></li>
+          <li>{{ ik('check') }}<span>výpisy z bankovního účtu za poslední 3 měsíce</span></li>
+          <li>{{ ik('check') }}<span>technický průkaz vozidla (osvědčení o registraci), pokud je vozidlo již registrované</span></li>
+        </ul>
+        <p class="popt-shrnuti-v">Doklady do formuláře nahrávat nemusíte. Stačí je vyfotit mobilem a poslat odpovědí na náš e-mail (nebo na <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>). Přijímáme JPG, HEIC i PDF.</p>
+      </div>
+    </div>
+    <form class="formular form-karta dd-form" method="post" novalidate data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+      <fieldset class="dd-cast">
+        <legend><span class="dd-c">01</span><span><strong>Žadatel a typ financování</strong><small>Kdo žádá o financování a jaký produkt preferujete.</small></span></legend>
+        <div class="krok-radek">
+          {{ vyber('pravni_forma', 'Právní forma', ['Fyzická osoba nepodnikatel', 'Fyzická osoba podnikatel', 'Právnická osoba']) }}
+          {{ vyber('produkt', 'Typ produktu', ['Finanční leasing', 'Úvěr', 'Zpětný leasing']) }}
+        </div>
+      </fieldset>
+      <fieldset class="dd-cast">
+        <legend><span class="dd-c">02</span><span><strong>Informace o vozidle</strong><small>Údaje najdete v technickém průkazu nebo v nabídce prodejce.</small></span></legend>
+        {{ pole('vin', 'VIN', pozn='VIN má 17 znaků a neobsahuje mezery.', extra='class="vin" maxlength="17" autocomplete="off"') }}
+        <div class="krok-radek">
+          {{ vyber('stav', 'Stav vozidla', ['Nové vozidlo', 'Ojeté vozidlo']) }}
+          {{ pole('rok', 'Rok výroby', 'number', extra='inputmode="numeric" min="1990" max="2027"') }}
+        </div>
+        <div class="krok-radek">
+          {{ pole('registrace', 'Datum první registrace', 'date', req=False) }}
+          {{ pole('najezd', 'Nájezd kilometrů', 'number', jed='km', pozn='Aktuální stav tachometru v km.', extra='inputmode="numeric" min="0"') }}
+        </div>
+      </fieldset>
+      <fieldset class="dd-cast">
+        <legend><span class="dd-c">03</span><span><strong>Parametry financování</strong><small>Zkontrolujte cenu, vlastní zdroje a délku splácení.</small></span></legend>
+        <div class="krok-radek">
+          {{ pole('cena', 'Cena vozidla s DPH', 'number', jed='Kč', extra='inputmode="numeric" min="0"') }}
+          {{ pole('akontace', 'Akontace', 'number', jed='Kč', pozn='Doporučujeme akontaci přibližně 20 % z ceny vozidla.', extra='inputmode="numeric" min="0"') }}
+        </div>
+        {{ vyber('doba', 'Doba splácení', ['12 měsíců', '24 měsíců', '36 měsíců', '48 měsíců', '60 měsíců', '72 měsíců', '84 měsíců', '96 měsíců']) }}
+      </fieldset>
+      <fieldset class="dd-cast">
+        <legend><span class="dd-c">04</span><span><strong>Údaje žadatele</strong><small>Tyto údaje potřebujeme k posouzení žádosti.</small></span></legend>
+        <div class="krok-radek">
+          {{ pole('op', 'Číslo občanského průkazu', extra='autocomplete="off"') }}
+          {{ vyber('typ_prijmu', 'Typ příjmu', ['Zaměstnanec', 'OSVČ / živnostník', 'Jednatel nebo společník s.r.o.', 'Důchodce', 'Mateřská / rodičovská dovolená', 'Příjem ze zahraničí', 'Jiný prokazatelný příjem']) }}
+        </div>
+        <div class="krok-radek">
+          {{ pole('prijem', 'Čistý měsíční příjem', 'number', req=False, jed='Kč', extra='inputmode="numeric" min="0"') }}
+          {{ vyber('delka_prijmu', 'Jak dlouho máte tento příjem', ['méně než 6 měsíců', '6–12 měsíců', '1–2 roky', 'více než 2 roky']) }}
+        </div>
+        {{ anone('jiny_uver', 'Máte jiný úvěr nebo hypotéku?') }}
+        {{ anone('prodleni', 'Měli jste za poslední 3 měsíce prodlení se splátkou?') }}
+        {{ anone('exekuce', 'Měli jste za posledních 5 let exekuci nebo bankrot?', 'Exekuce neznamená automatické zamítnutí – posoudíme vás individuálně.') }}
+      </fieldset>
+      <label class="souhlas"><input type="checkbox" name="souhlas" required><span>Souhlasím se zpracováním osobních údajů za účelem přípravy nabídky financování. <a href="{{ url('kontakt') }}">Zásady ochrany osobních údajů</a>*</span></label>
+      <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="_subject" value="{{ site.formular.predmet }} – doplnění údajů">
+      <div class="form-pata">
+        <button class="tl tl-fia tl-velke" type="submit">Odeslat údaje{{ ik('sipka') }}</button>
+        <p class="formular-souhlas">Nezávazně. Údaje používáme pouze ke zpracování vaší žádosti.</p>
+      </div>
+      <p class="formular-stav" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="sekce dd-pomoc-sekce" aria-label="Pomoc s vyplněním">
+  <div class="wrap">
+    <div class="dd-pomoc">
+      <p><strong>Potřebujete pomoc s vyplněním?</strong> Zavolejte nám nebo napište.</p>
+      <div class="dd-pomoc-akce">
+        <a class="tl tl-lime" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+        <a class="tl tl-wa" href="{{ site.whatsapp.url }}" rel="noopener">{{ ik('oblacek') }}WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

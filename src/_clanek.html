@@ -1,0 +1,75 @@
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, faq_seznam, cta with context %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": c.titul, "description": c.perex, "author": {"@type": "Organization", "name": "Redakce Lizingovka.cz"}, "publisher": {"@type": "Organization", "name": site.nazev}}|tojson }}</script>
+{% set fq = [] %}{% for q, a in c.faq %}{% set _ = fq.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}) %}{% endfor %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": fq}|tojson }}</script>
+{% endblock %}
+{% block obsah %}
+{% set n = namespace(h=0) %}
+{% call pod_hero('Rady od Lízingovky · ' ~ c.stitek, c.titul, c.perex, drobky=[('Poradna', 'blog'), (c.stitek|capitalize, None)], ikona='dokument', varianta='hero-clanek', odznaky=[c.cteni ~ ' min čtení', 'Redakce Lizingovka.cz']) %}
+  <a class="tl tl-lime tl-velke" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+
+<section class="sekce cl-sekce">
+  <div class="wrap cl-mrizka">
+    <aside class="cl-bok">
+      <nav class="cl-obsah" aria-label="Obsah článku">
+        <p>Obsah článku</p>
+        <ol>{% for b in c.bloky if b.t == 'h2' %}<li><a href="#k{{ loop.index }}">{{ b.html|striptags }}</a></li>{% endfor %}<li><a href="#otazky">Často kladené otázky</a></li></ol>
+      </nav>
+      <div class="cl-karta">
+        <p class="cl-karta-k">Řešíte právě financování auta?</p>
+        <a class="tl tl-lime" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
+        <a class="cl-karta-tel" href="tel:{{ tel }}">{{ ik('telefon') }}{{ site.kontakt.telefon }}</a>
+      </div>
+    </aside>
+    <article class="cl">
+      <p class="cl-meta">{{ c.meta }}</p>
+      <p class="cl-uvod">{{ c.uvod }}</p>
+      {% for b in c.bloky %}
+        {% if b.t == 'h2' %}{% set n.h = n.h + 1 %}<h2 id="k{{ n.h }}">{{ b.html|replace('{B}', base)|safe }}</h2>
+        {% elif b.t == 'h3' %}<h3>{{ b.html|replace('{B}', base)|safe }}</h3>
+        {% elif b.t == 'p' %}<p>{{ b.html|replace('{B}', base)|safe }}</p>
+        {% elif b.t in ('ul', 'ol') %}<{{ b.t }} class="cl-{{ b.t }}">{% for i in b['items'] %}<li>{% if b.t == 'ul' %}{{ ik('check') }}{% endif %}<span>{{ i|replace('{B}', base)|safe }}</span></li>{% endfor %}</{{ b.t }}>
+        {% elif b.t == 'cta' %}
+        <aside class="cl-cta">
+          <div><p class="cl-cta-h">Chcete zjistit svou splátku?</p><p>Podívejte se na orientační výpočet nebo nám zavolejte a projdeme vaše možnosti.</p></div>
+          <div class="cl-cta-akce">
+            <a class="tl tl-lime" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
+            <a class="tl tl-bily" href="{{ url('kalkulacka#poptavka') }}">Ověřit financování</a>
+            <a class="cl-cta-tel" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat: {{ site.kontakt.telefon }}</a>
+          </div>
+        </aside>
+        {% endif %}
+      {% endfor %}
+      <section class="cl-faq" id="otazky" aria-labelledby="otazky-h">
+        <h2 id="otazky-h">Často kladené otázky</h2>
+        {{ faq_seznam(c.faq) }}
+      </section>
+      <section class="cl-zdroje" aria-label="Redakce a zdroje">
+        <p class="cl-zdroje-k">{{ ik('info') }}Redakce a zdroje</p>
+        {% for z in c.zdroje %}<p>{{ z|safe }}</p>{% endfor %}
+      </section>
+    </article>
+  </div>
+</section>
+
+<section class="sekce souv-sekce cl-souv" aria-labelledby="souv-h">
+  <div class="wrap">
+    <div class="souv-hlava"><p class="eyebrow">Pokračujte ve čtení</p><h2 id="souv-h">Související články</h2></div>
+    <ul class="souv souv-{{ c.souv|length }}">
+      {% for t, h in c.souv %}<li><a href="{{ h|replace('{B}', base) }}"><span class="souv-c">{{ '%02d'|format(loop.index) }}</span><strong>{{ t }}</strong><span class="souv-sipka">{{ ik('sipka-sikmo') }}</span></a></li>{% endfor %}
+    </ul>
+    <a class="faqs-dal" href="{{ url('blog') }}">Všechny články poradny{{ ik('sipka') }}</a>
+  </div>
+</section>
+
+{% call cta('Pojďme vyřešit vaše auto.', 'Zjistěte orientační splátku nebo nám řekněte, jaké auto hledáte. Další postup probereme společně.', eyebrow='Potřebujete auto?', em='vaše auto.') %}
+  <a class="tl tl-lime tl-velke" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
+  <a class="tl tl-bily tl-velke" href="{{ url('kalkulacka#poptavka') }}">Ověřit financování</a>
+{% endcall %}
+{% endblock %}

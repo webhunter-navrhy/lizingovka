@@ -1,0 +1,163 @@
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, faq_sekce, cta, kroky_seznam with context %}
+{% set cesta = 'pro-maklere/' %}
+{% set titulek = 'Spolupráce pro finanční makléře a zprostředkovatele | Lízingovka' %}
+{% set popis = 'Financování auta nemusíte vyřizovat osm hodin. Spojte nás s klientem, my převezmeme komunikaci a vy získáte dohodnutou odměnu za spolupráci.' %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% block obsah %}
+
+{% call pod_hero('Pro finanční makléře a zprostředkovatele', 'Vaše provize. Náš čas.', 'Financování auta nemusíte vyřizovat osm hodin. Spojte nás s klientem, my převezmeme komunikaci a vy získáte dohodnutou odměnu za spolupráci.', gigi='gigi-ochrana.png', gigi_alt='GIGI drží ochranný štít', em='Náš čas.', drobky=[('Pro makléře', None)], ikona='kufr', bublina=('35 000 Kč / hod.', 'modelový hodinový výnos při odměně 8 750 Kč a 15 minutách'), pozn='Jasná spolupráce. Dohodnuté podmínky. Více času na vlastní klienty.', varianta='hero-makler') %}
+  <a class="tl tl-lime tl-velke" href="#spoluprace">Chci spolupracovat{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+
+{# POROVNÁNÍ #}
+<section class="sekce mk-sekce" aria-labelledby="mk-h">
+  <div class="wrap">
+    <div class="mk-hlava">
+      <p class="eyebrow">Problém není v provizi. Je v čase.</p>
+      <h2 id="mk-h">Vyšší provize nemusí znamenat lepší obchod.</h2>
+      <p class="sub">U autoúvěru vznikají telefonáty, porovnávání možností, doplňování podkladů, komunikace s poskytovateli a opakované otázky klienta. Spočítejte si, co vás to skutečně stojí.</p>
+    </div>
+    <div class="mk-srovnani">
+      <article class="mk-karta">
+        <p class="mk-karta-k">Když vyřizujete všechno sami</p>
+        <h3>Vyšší nominální provize.</h3>
+        <dl>
+          <div><dt>Modelová provize</dt><dd>22 500 Kč</dd></div>
+          <div><dt>Čas s případem</dt><dd>8 hodin</dd></div>
+          <div><dt>Telefonáty, doklady, iterace</dt><dd>Na vás</dd></div>
+        </dl>
+        <p class="mk-vynos"><span>Modelový hodinový výnos</span><strong>2 813 Kč <small>/ hod.</small></strong></p>
+      </article>
+      <article class="mk-karta mk-karta-fia">
+        <p class="mk-karta-k">Když klienta doporučíte Lízingovce</p>
+        <h3>Výrazně efektivnější čas.</h3>
+        <dl>
+          <div><dt>Modelová partnerská odměna</dt><dd>8 750 Kč</dd></div>
+          <div><dt>Předání kontaktu a spojení</dt><dd>15 minut</dd></div>
+          <div><dt>Komunikace a vyřizování</dt><dd>Na nás</dd></div>
+        </dl>
+        <p class="mk-vynos"><span>Modelový hodinový výnos</span><strong>35 000 Kč <small>/ hod.</small></strong></p>
+      </article>
+    </div>
+    <div class="mk-pomer">
+      <p><strong>12,4×</strong> <span>vyšší modelový hodinový výnos. A přibližně 7 hodin 45 minut zpět pro další klienty.</span></p>
+    </div>
+    <p class="mk-pozn">{{ ik('info') }}Jde o ilustrační příklad, nikoli o záruku odměny nebo času. Skutečná odměna, náročnost případu a podmínky spolupráce se dohadují individuálně.</p>
+  </div>
+</section>
+
+{# KALKULAČKA #}
+<section class="sekce mk-kalk-sekce" id="vypocet" aria-labelledby="mkk-h">
+  <div class="wrap">
+    <div class="mk-kalk" data-mk-kalk>
+      <div class="mk-kalk-text">
+        <p class="eyebrow">Vypočítejte si vlastní čísla</p>
+        <h2 id="mkk-h">Kolik skutečně vydělává váš čas?</h2>
+        <p class="sub">Upravte předpoklady podle své praxe. Přepočet okamžitě ukáže odměnu za hodinu i čas, který můžete věnovat dalším obchodům.</p>
+        <div class="mk-pole">
+          <label class="krok-pole">Vlastní provize při samostatném vyřízení<span class="mk-jed"><input type="number" inputmode="numeric" min="0" step="500" value="22500" data-mk="provize"><span>Kč</span></span></label>
+          <label class="krok-pole">Váš čas při samostatném vyřízení<span class="mk-jed"><input type="number" inputmode="decimal" min="0.25" step="0.5" value="8" data-mk="cas"><span>hod.</span></span></label>
+          <label class="krok-pole">Modelová partnerská odměna<span class="mk-jed"><input type="number" inputmode="numeric" min="0" step="250" value="8750" data-mk="odmena"><span>Kč</span></span></label>
+          <label class="krok-pole">Čas na doporučení klienta<span class="mk-jed"><input type="number" inputmode="numeric" min="1" step="5" value="15" data-mk="min"><span>min.</span></span></label>
+        </div>
+      </div>
+      <div class="mk-kalk-vysledek" aria-live="polite">
+        <div class="mk-v"><span>Když všechno řešíte sami</span><strong data-mk-out="a">2 813 Kč / hod.</strong></div>
+        <div class="mk-v mk-v-hl"><span>Při spolupráci s Lízingovkou</span><strong data-mk-out="b">35 000 Kč / hod.</strong></div>
+        <div class="mk-v"><span>Ušetřený čas na jednom případě</span><strong data-mk-out="cas">7 h 45 min.</strong></div>
+        <p class="mk-v-pomer">Modelově <strong data-mk-out="pomer">12,4×</strong> vyšší hodinový výnos.</p>
+        <a class="tl tl-lime tl-velke" href="#spoluprace">Spojte mě s Lízingovkou{{ ik('sipka') }}</a>
+        <p class="mk-v-pozn">Výsledek slouží pouze k porovnání zadaných modelových předpokladů. Nejde o garantovanou provizi, nabídku investice ani příslib schválení financování.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# CO PŘEVEZMEME + DALŠÍ MOŽNOSTI #}
+<section class="sekce seg-sekce mk-prevezmeme" aria-labelledby="prev-h">
+  <div class="wrap">
+    <p class="eyebrow">Co za vás převezmeme</p>
+    <h2 id="prev-h" class="mk-h2">Vy zůstanete partnerem. <em>My odmakáme případ.</em></h2>
+    <ul class="mk-tri">
+      <li><span class="ik-box">{{ ik('oblacek') }}</span><h3>Komunikaci s klientem</h3><p>Vysvětlení možností, doplňující otázky a průběžná koordinace zůstanou na našem týmu.</p></li>
+      <li><span class="ik-box">{{ ik('porovnat') }}</span><h3>Porovnání dostupných možností</h3><p>Zkoumáme dostupná řešení podle klienta, vozidla a podmínek konkrétních finančních partnerů.</p></li>
+      <li><span class="ik-box">{{ ik('dokument') }}</span><h3>Dotažení procesu</h3><p>Pomůžeme s podklady, dalším postupem a pojištěním vozidla podle reálně dostupných možností.</p></li>
+    </ul>
+    <article class="seg-karta seg-karta-tmava mk-moznosti">
+      <div>
+        <p class="eyebrow">Další možnosti pro vaše klienty</p>
+        <h2>I možnosti, ke kterým se sami nemusíte dostat.</h2>
+        <p class="mk-moznosti-p">Díky specializaci na financování vozidel pracujeme s dostupnými finančními partnery a produkty, které nemusí být součástí portfolia každého zprostředkovatele.</p>
+      </div>
+      <div>
+        <ul class="seg-body">
+          {% for t, i in [('Nová i ojetá vozidla', 'auto'), ('Zaměstnanci i podnikatelé', 'uzivatel'), ('Financování a pojištění', 'stit'), ('Individuální případy', 'klic')] %}<li><span class="seg-ik">{{ ik(i) }}</span><span>{{ t }}</span></li>{% endfor %}
+        </ul>
+        <p class="seg-pozn">{{ ik('info') }}Dostupnost poskytovatelů, produktů a schválení vždy závisí na konkrétním případě a aktuálních podmínkách.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+{# KROKY #}
+<section class="sekce jak-sekce" aria-labelledby="jak-h">
+  <div class="wrap jak-mrizka">
+    <div class="jak-bok">
+      <p class="eyebrow">Jednoduchá partnerská spolupráce</p>
+      <h2 id="jak-h">Tři kroky. Žádná zbytečná kolečka.</h2>
+      <a class="tl tl-fia" href="#spoluprace">Chci spolupracovat{{ ik('sipka') }}</a>
+    </div>
+    {{ kroky_seznam([('Spojíte nás s klientem.', 'Po vzájemné dohodě předáte kontakt nebo nás představíte svému klientovi.'), ('Převezmeme vyřizování.', 'Vysvětlíme možnosti, komunikujeme s klientem a koordinujeme další postup.'), ('Získáte dohodnutou odměnu.', 'Podmínky a odměnu nastavíme podle konkrétní partnerské dohody a výsledku případu.')], ['uzivatel', 'oblacek', 'mince']) }}
+  </div>
+</section>
+
+{# FORMULÁŘ #}
+<section class="sekce popt-sekce" id="spoluprace" aria-labelledby="spol-h">
+  <div class="wrap popt-mrizka">
+    <div class="popt-bok">
+      <p class="eyebrow">Spolupráce pro makléře</p>
+      <h2 id="spol-h">Napište nám, ozveme se vám</h2>
+      <p class="sub">Nechte nám kontakt a pár slov o tom, jak pracujete. Zpráva přijde přímo našemu týmu.</p>
+      <div class="popt-shrnuti">
+        <p class="popt-shrnuti-k">{{ ik('mail') }}Nebo napište</p>
+        <p class="popt-shrnuti-m"><strong class="mk-mail"><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></strong></p>
+        <p class="popt-shrnuti-v">Případně zavolejte na <a href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a>.</p>
+      </div>
+    </div>
+    <form class="formular form-karta" method="post" novalidate data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+      <div class="krok-radek">
+        <label class="krok-pole">Jméno a příjmení*<input name="jmeno" autocomplete="name" required></label>
+        <label class="krok-pole">Telefon*<input name="telefon" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="krok-radek">
+        <label class="krok-pole">E-mail*<input name="email" type="email" autocomplete="email" required></label>
+        <label class="krok-pole"><span>Firma / značka <span class="volitelne">nepovinné</span></span><input name="firma" autocomplete="organization"></label>
+      </div>
+      <label class="krok-pole"><span>Zpráva <span class="volitelne">nepovinné</span></span><textarea name="zprava" rows="4" placeholder="Jak pracujete, s jakými klienty a kolik případů ročně řešíte…"></textarea></label>
+      <label class="souhlas"><input type="checkbox" name="souhlas" required><span>Souhlasím se zpracováním osobních údajů za účelem navázání spolupráce. <a href="{{ url('kontakt') }}">Zásady ochrany osobních údajů</a>*</span></label>
+      <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="_subject" value="{{ site.formular.predmet }} – spolupráce makléř">
+      <div class="form-pata">
+        <button class="tl tl-fia tl-velke" type="submit">Chci spolupracovat{{ ik('sipka') }}</button>
+        <p class="formular-souhlas">Údaje zpracovává {{ site.firma }} pouze za účelem domluvy spolupráce.</p>
+      </div>
+      <p class="formular-stav" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+{{ faq_sekce('Jasné odpovědi před spoluprácí.', [
+  ('Musím celý případ vyřizovat sám?', 'Ne. Po dohodě a spojení s klientem převezmeme komunikaci, prověření možností a koordinaci dalšího postupu.'),
+  ('Je partnerská odměna pevně stanovená?', 'Ne. Uvedená čísla na stránce jsou modelová. Výše odměny a pravidla spolupráce závisejí na individuální dohodě a konkrétním případě.'),
+  ('Pracujete i s klienty, kteří mají specifickou situaci?', 'Možnosti prověřujeme individuálně podle příjmu, vozidla a pravidel dostupných poskytovatelů. Žádné financování není předem zaručeno.'),
+  ('Může klient řešit i pojištění vozidla?', 'Ano. U dostupných produktů umíme pomoci i s povinným ručením, havarijním pojištěním nebo GAP; rozsah se řídí podmínkami konkrétní pojišťovny.')
+], eyebrow='Na co se makléři ptají', odkazy=[('Pojištění auta', 'pojisteni-auta'), ('Financování pro firmy', 'financovani-auta-pro-firmy')]) }}
+
+{% call cta('Ať váš čas vydělává.', 'Řekněte nám, jak pracujete. Nastavíme partnerskou spolupráci tak, aby dávala smysl vám i vašim klientům.', eyebrow='Vaše provize nemusí stát osm hodin', em='vydělává.') %}
+  <a class="tl tl-lime tl-velke" href="#spoluprace">Chci spolupracovat{{ ik('sipka') }}</a>
+  <a class="tl tl-bily tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+{% endblock %}

@@ -1,0 +1,40 @@
+{% extends "_zaklad.html" %}
+{% from "_ikony.html" import ik %}
+{% from "_bloky.html" import pod_hero, cta with context %}
+{% set cesta = 'blog/' %}
+{% set titulek = 'Poradna Lízingovky: rady o leasingu a financování auta | Lízingovka' %}
+{% set popis = 'Srozumitelné rady o leasingu, splátkách a financování auta. Bez zbytečného poučování, s odpověďmi na otázky, které opravdu řešíte.' %}
+{% set tel = site.kontakt.telefon|replace(' ', '') %}
+{% block obsah %}
+
+{% call pod_hero('Poradna Lízingovky', 'Rozhodujte se o autě s jistotou.', 'Srozumitelné rady o leasingu, splátkách a financování auta. Bez zbytečného poučování, s odpověďmi na otázky, které opravdu řešíte.', gigi='gigi-poradna-auto.png', gigi_alt='GIGI s tabletem u fialového auta', em='s jistotou.', drobky=[('Poradna', None)], ikona='dokument', varianta='hero-poradna') %}
+  <a class="tl tl-lime tl-velke" href="{{ url('kalkulacka') }}">Spočítat splátku{{ ik('sipka') }}</a>
+  <a class="tl tl-sklo tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+
+<section class="sekce clanky-sekce" aria-labelledby="clanky-h">
+  <div class="wrap">
+    <div class="clanky-hlava">
+      <div><p class="eyebrow">Prakticky a srozumitelně</p><h2 id="clanky-h">Články a rady</h2></div>
+      <p class="clanky-pocet"><strong>{{ data.clanky|length }}</strong> článků</p>
+    </div>
+    <ul class="clanky">
+      {% for c in data.clanky %}
+      <li class="clanek-karta{% if loop.first %} clanek-karta-hlavni{% endif %}">
+        <a href="{{ url('blog/' + c.slug) }}">
+          <span class="clanek-karta-vrch"><span class="clanek-stitek">{{ c.stitek }}</span><span class="clanek-c">{{ c.c }}</span></span>
+          <strong>{{ c.titul }}</strong>
+          <span class="clanek-perex">{{ c.perex_karta }}</span>
+          <span class="clanek-dal"><span>Přečíst článek · {{ c.cteni }} min</span><span class="clanek-sipka">{{ ik('sipka-sikmo') }}</span></span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% call cta('Máte otázku k financování?', 'Ozvěte se. Pomůžeme vám porovnat možnosti a najít splátku, která dává smysl.', eyebrow='Auto nemusí čekat', em='financování?') %}
+  <a class="tl tl-lime tl-velke" href="{{ url('kalkulacka#poptavka') }}">Chci nabídku{{ ik('sipka') }}</a>
+  <a class="tl tl-bily tl-velke" href="tel:{{ tel }}">{{ ik('telefon') }}Zavolat {{ site.kontakt.telefon }}</a>
+{% endcall %}
+{% endblock %}

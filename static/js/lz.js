@@ -175,4 +175,25 @@
     const s = () => h.classList.toggle('je-dole', scrollY > 50);
     addEventListener('scroll', s, { passive: true }); s();
   }
+
+  /* Kalkulačka pro makléře */
+  document.querySelectorAll('[data-mk-kalk]').forEach(k => {
+    const v = n => parseFloat((k.querySelector(`[data-mk="${n}"]`).value || '').replace(',', '.')) || 0;
+    const o = n => k.querySelector(`[data-mk-out="${n}"]`);
+    const kc = x => Math.round(x).toLocaleString('cs-CZ').replace(/\u00a0|\s/g, '\u00a0') + '\u00a0Kč / hod.';
+    const spocti = () => {
+      const cas = v('cas'), min = v('min');
+      const a = cas > 0 ? v('provize') / cas : 0, b = min > 0 ? v('odmena') / (min / 60) : 0;
+      const usetreno = Math.max(0, Math.round(cas * 60 - min));
+      o('a').textContent = kc(a); o('b').textContent = kc(b);
+      o('cas').textContent = `${Math.floor(usetreno / 60)} h ${usetreno % 60} min.`;
+      o('pomer').textContent = a > 0 ? (b / a).toLocaleString('cs-CZ', { maximumFractionDigits: 1 }) + '×' : '–';
+    };
+    k.querySelectorAll('[data-mk]').forEach(i => i.addEventListener('input', spocti));
+    spocti();
+  });
+
+  /* Doplnění dokladů: upozornění jen bez parametrů z e-mailu */
+  const neuplny = document.querySelector('[data-dd-neuplny]');
+  if (neuplny) neuplny.hidden = !!location.search;
 })();
