@@ -222,6 +222,18 @@ def main():
         with open(vystup, "w", encoding="utf-8") as fh:
             fh.write(kod)
 
+    # články poradny: src/_clanek.html pro každý záznam v _data/clanky.json -> dist/blog/<slug>/
+    if os.path.exists(os.path.join(SRC, "_clanek.html")):
+        tpl = env.get_template("_clanek.html")
+        for c in data.get("clanky", []):
+            obr.reset()
+            cesta = "blog/" + c["slug"] + "/"
+            kod = nbsp(tpl.render(c=c, cesta=cesta, titulek=c["titul"] + " | Lízingovka", popis=c["perex"]))
+            os.makedirs(os.path.join(DIST, "blog", c["slug"]), exist_ok=True)
+            with open(os.path.join(DIST, "blog", c["slug"], "index.html"), "w", encoding="utf-8") as fh:
+                fh.write(kod)
+            stranky.append(cesta)
+
     # robots, sitemap, CNAME
     navrh = bool(site.get("navrh"))
     with open(os.path.join(DIST, "robots.txt"), "w") as fh:
